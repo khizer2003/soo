@@ -110,49 +110,49 @@ def ask_gemini(items):
     except Exception as e:
         print("Gemini failed:", e)
         return []
-    def main():
-    existing = load_existing()
-    cutoff = int(time.time()) - KEEP_DAYS * 86400
-    existing = [x for x in existing if x.get("published", 0) >= cutoff]
-    known = set(x.get("id") for x in existing)
-
-    fresh = [it for it in fetch_items()
-             if it["id"] not in known and it["published"] >= cutoff]
-    fresh.sort(key=lambda x: x["published"], reverse=True)
-    fresh = fresh[:MAX_NEW_ITEMS]
-    print("New items:", len(fresh))
-
-    if fresh:
-        judged = ask_gemini(fresh)
-        by_id = dict((j.get("id"), j) for j in judged if isinstance(j, dict))
-        for it in fresh:
-            j = by_id.get(it["id"])
-            if not j:
-                continue
-            direction = str(j.get("direction", "neutral")).lower()
-            confidence = int(j.get("confidence", 0))
-            if direction not in ("bullish", "bearish"):
-                continue
-            if confidence < MIN_CONFIDENCE:
-                continue
-            existing.append({
-                "id": it["id"],
-                "direction": direction,
-                "confidence": confidence,
-                "title": it["title"],
-                "summary": j.get("summary", ""),
-                "why": j.get("why", ""),
-                "coins": j.get("coins", []),
-                "source": it["source"],
-                "link": it["link"],
-                "published": it["published"],
-            })
-
-    existing.sort(key=lambda x: x.get("published", 0), reverse=True)
-    os.makedirs("news", exist_ok=True)
-    with open(NEWS_FILE, "w", encoding="utf-8") as f:
-        json.dump(existing, f, ensure_ascii=False, indent=2)
-    print("Saved items:", len(existing))
+ def main():
+        existing = load_existing()
+        cutoff = int(time.time()) - KEEP_DAYS * 86400
+        existing = [x for x in existing if x.get("published", 0) >= cutoff]
+        known = set(x.get("id") for x in existing)
+    
+        fresh = [it for it in fetch_items()
+                 if it["id"] not in known and it["published"] >= cutoff]
+        fresh.sort(key=lambda x: x["published"], reverse=True)
+        fresh = fresh[:MAX_NEW_ITEMS]
+        print("New items:", len(fresh))
+    
+        if fresh:
+            judged = ask_gemini(fresh)
+            by_id = dict((j.get("id"), j) for j in judged if isinstance(j, dict))
+            for it in fresh:
+                j = by_id.get(it["id"])
+                if not j:
+                    continue
+                direction = str(j.get("direction", "neutral")).lower()
+                confidence = int(j.get("confidence", 0))
+                if direction not in ("bullish", "bearish"):
+                    continue
+                if confidence < MIN_CONFIDENCE:
+                    continue
+                existing.append({
+                    "id": it["id"],
+                    "direction": direction,
+                    "confidence": confidence,
+                    "title": it["title"],
+                    "summary": j.get("summary", ""),
+                    "why": j.get("why", ""),
+                    "coins": j.get("coins", []),
+                    "source": it["source"],
+                    "link": it["link"],
+                    "published": it["published"],
+                })
+    
+        existing.sort(key=lambda x: x.get("published", 0), reverse=True)
+        os.makedirs("news", exist_ok=True)
+        with open(NEWS_FILE, "w", encoding="utf-8") as f:
+            json.dump(existing, f, ensure_ascii=False, indent=2)
+        print("Saved items:", len(existing))
 
 
 if __name__ == "__main__":
