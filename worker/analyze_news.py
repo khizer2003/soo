@@ -12,7 +12,38 @@ KEEP_DAYS = 7
 MAX_NEW_ITEMS = 25
 MIN_CONFIDENCE = 60
 MODELS = ["gemini-3.8-flash", "gemini-flash-latest"]
-MAX_TRIES = 5
+MAX_TRIES = 2
+
+# A new headline must contain at least one of these words to be sent to Gemini.
+# Add or remove words here any time. Keep them in small letters.
+KEYWORDS = [
+    # crypto
+    "bitcoin", "btc", "crypto", "ethereum", "xrp", "ripple", "cardano", "chainlink",
+    "dogecoin", "polkadot", "sui ", "uniswap", "ethena", "solana", "stablecoin", "tether",
+    "binance", "coinbase", "blockchain", "token", "altcoin", "memecoin", "defi",
+    "etf", "sec ", "halving", "whale", "liquidat", "hack", "exploit", "breach",
+    "bankrupt", "insolven", "rug pull", "delist", "outage",
+    # security and tech
+    "security", "encryption", "cryptograph", "quantum", "cyber", "nsa", "vulnerab",
+    "ransomware", "artificial intelligence", " ai ", "openai", "nvidia", "microsoft",
+    "google", "apple", "chip", "semiconductor",
+    # rates, fed, economy
+    "fed ", "federal reserve", "fomc", "powell", "interest rate", "rate cut",
+    "rate hike", "inflation", "cpi", "ppi", "jobs report", "unemployment", "payroll",
+    "gdp", "recession", "treasury", "bond yield", "yield", "central bank", "ecb",
+    "bank of japan", "bank of england", "debt ceiling", "shutdown", "default",
+    # politics and law
+    "trump", "biden", "white house", "congress", "senate", "election", "vote",
+    "tariff", "trade war", "sanction", "regulation", "lawsuit", "ban", "law ",
+    "china", "russia", "ukraine", "israel", "iran", "taiwan", "north korea",
+    # war and geopolitics
+    "war", "missile", "invasion", "ceasefire", "attack", "nuclear", "troops",
+    "escalat", "strike", "terror", "conflict", "military",
+    # markets
+    "gold", "silver", "oil", "dollar", "dxy", "nasdaq", "s&p", "dow", "stocks",
+    "wall street", "sell-off", "selloff", "crash", "plunge", "surge", "rally",
+    "record high", "market", "bank", "collapse", "crisis",
+]
 
 FEEDS = {
     "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
@@ -45,17 +76,27 @@ News items:
 """
 
 
-def load_existing():
+def load_json(path):
     try:
-        with open(NEWS_FILE, "r", encoding="utf-8") as f:
+        with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
-            return data if isinstance(data, list) else []
+            return data
     except Exception:
-        return []
+        return None
+
+
+def load_existing():
+    data = load_json(NEWS_FILE)
+    return data if isinstance(data, list) else []
 
 
 def item_id(link, title):
     return hashlib.md5((link or title).encode("utf-8")).hexdigest()[:12]
+
+
+def looks_important(it):
+    blob = (" " + it["title"] + " " + it["text"] + " ").lower()
+    return any(k in blob for k in KEYWORDS)
 
 
 def fetch_items():
@@ -115,7 +156,7 @@ def ask_gemini(items):
                 return result
         except Exception as e:
             print("Try", attempt + 1, "with", model, "failed:", e)
-        time.sleep(10 * (attempt + 1))
+        time.sleep(10)
     print("Gemini failed after all tries")
     return None
 
@@ -126,19 +167,34 @@ def main():
     existing = [x for x in existing if x.get("published", 0) >= cutoff]
     known = set(x.get("id") for x in existing)
 
-    fresh = [it for it in fetch_items()
-             if it["id"] not in known and it["published"] >= cutoff]
-    fresh.sort(key=lambda x: x["published"], reverse=True)
-    fresh = fresh[:MAX_NEW_ITEMS]
-    print("New items:", len(fresh))
+    # Items already judged and seen as neutral are remembered, so they are not asked again
+    seen_data = load_json("news/seen.json")
+    seen = set(seen_data) if isinstance(seen_data, list) else set()
 
-    if fresh:
-        judged = ask_gemini(fresh)
+    all_items = fetch_items()
+    fresh = [it for it in all_items
+             if it["id"] not in known and it["id"] not in seen
+             and it["published"] >= cutoff]
+    print("New items found:", len(fresh))
+
+    important = [it for it in fresh if looks_important(it)]
+    # Unimportant ones are marked as seen right away, so they never cost a request
+    for it in fresh:
+        if it not in important:
+            seen.add(it["id"])
+
+    important.sort(key=lambda x: x["published"], reverse=True)
+    important = important[:MAX_NEW_ITEMS]
+    print("Important by keywords:", len(important))
+
+    if important:
+        judged = ask_gemini(important)
         if judged is None:
             print("Nothing saved this run, the same items are retried next run")
         else:
             by_id = dict((j.get("id"), j) for j in judged if isinstance(j, dict))
-            for it in fresh:
+            for it in important:
+                seen.add(it["id"])
                 j = by_id.get(it["id"])
                 if not j:
                     continue
@@ -168,6 +224,9 @@ def main():
     os.makedirs("news", exist_ok=True)
     with open(NEWS_FILE, "w", encoding="utf-8") as f:
         json.dump(existing, f, ensure_ascii=False, indent=2)
+    # Keep the seen list from growing forever
+    with open("news/seen.json", "w", encoding="utf-8") as f:
+        json.dump(list(seen)[-3000:], f)
     print("Saved items:", len(existing))
 
 
