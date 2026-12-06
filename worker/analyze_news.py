@@ -110,7 +110,7 @@ def ask_gemini(items):
     except Exception as e:
         print("Gemini failed:", e)
         return []
-      def main():
+    def main():
     existing = load_existing()
     cutoff = int(time.time()) - KEEP_DAYS * 86400
     existing = [x for x in existing if x.get("published", 0) >= cutoff]
