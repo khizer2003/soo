@@ -11,7 +11,7 @@ NEWS_FILE = "news/news.json"
 KEEP_DAYS = 7
 MAX_NEW_ITEMS = 25
 MIN_CONFIDENCE = 60
-MODEL = "gemini-2.0-flash"
+MODEL = "gemini-flash-latest"
 
 FEEDS = {
     "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
