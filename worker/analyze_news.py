@@ -13,9 +13,9 @@ KEEP_DAYS = 7
 MAX_NEW_ITEMS = 25
 MIN_CONFIDENCE = 60
 
-# Groq is tried first. If you get a model not found error in the log,
-# change this name to another model from the Groq console models page.
-GROQ_MODEL = "llama-3.3-70b-versatile"
+# The Groq model name comes from the GitHub variable GROQ_MODEL.
+# If the variable is missing, this default is used.
+GROQ_MODEL = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"
 GEMINI_MODELS = ["gemini-3.8-flash", "gemini-flash-latest"]
 
 # A new headline must contain at least one of these words to be sent to the AI.
@@ -150,6 +150,7 @@ def ask_groq(prompt):
     if not key:
         print("GROQ_API_KEY missing")
         return None
+    print("Using Groq model:", GROQ_MODEL)
     for attempt in range(2):
         try:
             r = requests.post(
@@ -163,6 +164,8 @@ def ask_groq(prompt):
                 },
                 timeout=60,
             )
+            if r.status_code >= 400:
+                print("Groq error", r.status_code, r.text[:300])
             r.raise_for_status()
             text = r.json()["choices"][0]["message"]["content"]
             result = parse_result(text)
