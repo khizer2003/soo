@@ -8,14 +8,18 @@ import feedparser
 import requests
 
 NEWS_FILE = "news/news.json"
+SEEN_FILE = "news/seen.json"
 KEEP_DAYS = 7
 MAX_NEW_ITEMS = 25
 MIN_CONFIDENCE = 60
-MODELS = ["gemini-3.8-flash", "gemini-flash-latest"]
-MAX_TRIES = 2
 
-# A new headline must contain at least one of these words to be sent to Gemini.
-# Add or remove words here any time. Keep them in small letters.
+# Groq is tried first. If you get a model not found error in the log,
+# change this name to another model from the Groq console models page.
+GROQ_MODEL = "llama-3.3-70b-versatile"
+GEMINI_MODELS = ["gemini-3.8-flash", "gemini-flash-latest"]
+
+# A new headline must contain at least one of these words to be sent to the AI.
+# Add or remove words any time. Keep them in small letters.
 KEYWORDS = [
     # crypto
     "bitcoin", "btc", "crypto", "ethereum", "xrp", "ripple", "cardano", "chainlink",
@@ -66,7 +70,8 @@ Weight by category:
   about one of the 10 coins.
 - Low: small local events, routine price commentary, opinion pieces. Mark these neutral.
 
-Answer ONLY with a JSON list. One object per item, in the same order, with keys:
+Answer ONLY with a JSON object that has one key called "items", whose value is a list.
+One object per news item, in the same order, with keys:
 "id" (the id given), "direction" (bullish, bearish or neutral),
 "confidence" (integer 0 to 100), "summary" (two short lines), "why" (why it matters),
 "coins" (list of the most affected coin symbols).
@@ -79,8 +84,7 @@ News items:
 def load_json(path):
     try:
         with open(path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            return data
+            return json.load(f)
     except Exception:
         return None
 
@@ -113,10 +117,7 @@ def fetch_items():
             if not title:
                 continue
             published = entry.get("published_parsed") or entry.get("updated_parsed")
-            if published:
-                ts = calendar.timegm(published)
-            else:
-                ts = int(time.time())
+            ts = calendar.timegm(published) if published else int(time.time())
             summary = entry.get("summary", "")[:300]
             items.append({
                 "id": item_id(link, title),
@@ -129,36 +130,86 @@ def fetch_items():
     return items
 
 
-def ask_gemini(items):
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        print("GEMINI_API_KEY missing")
-        return None
+def make_prompt(items):
     lines = []
     for it in items:
         lines.append("id: %s | source: %s | title: %s | text: %s" % (
             it["id"], it["source"], it["title"], it["text"]))
+    return PROMPT + "\n".join(lines)
+
+
+def parse_result(text):
+    data = json.loads(text)
+    if isinstance(data, dict):
+        data = data.get("items", [])
+    return data if isinstance(data, list) else None
+
+
+def ask_groq(prompt):
+    key = os.environ.get("GROQ_API_KEY")
+    if not key:
+        print("GROQ_API_KEY missing")
+        return None
+    for attempt in range(2):
+        try:
+            r = requests.post(
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers={"Authorization": "Bearer " + key},
+                json={
+                    "model": GROQ_MODEL,
+                    "messages": [{"role": "user", "content": prompt}],
+                    "temperature": 0.2,
+                    "response_format": {"type": "json_object"},
+                },
+                timeout=60,
+            )
+            r.raise_for_status()
+            text = r.json()["choices"][0]["message"]["content"]
+            result = parse_result(text)
+            if result is not None:
+                print("Groq ok on try", attempt + 1)
+                return result
+        except Exception as e:
+            print("Groq try", attempt + 1, "failed:", e)
+        time.sleep(5)
+    return None
+
+
+def ask_gemini(prompt):
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        print("GEMINI_API_KEY missing")
+        return None
     body = {
-        "contents": [{"parts": [{"text": PROMPT + "\n".join(lines)}]}],
+        "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json"},
     }
-    for attempt in range(MAX_TRIES):
-        model = MODELS[attempt % len(MODELS)]
+    for model in GEMINI_MODELS:
         url = ("https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s"
                % (model, key))
         try:
-            r = requests.post(url, json=body, timeout=90)
+            r = requests.post(url, json=body, timeout=60)
             r.raise_for_status()
             text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-            result = json.loads(text)
-            if isinstance(result, list):
-                print("Gemini ok with", model, "on try", attempt + 1)
+            result = parse_result(text)
+            if result is not None:
+                print("Gemini ok with", model)
                 return result
         except Exception as e:
-            print("Try", attempt + 1, "with", model, "failed:", e)
-        time.sleep(10)
-    print("Gemini failed after all tries")
+            print("Gemini", model, "failed:", e)
+        time.sleep(5)
     return None
+
+
+def judge(items):
+    prompt = make_prompt(items)
+    result = ask_groq(prompt)
+    if result is None:
+        print("Groq failed, trying Gemini as backup")
+        result = ask_gemini(prompt)
+    if result is None:
+        print("Both Groq and Gemini failed")
+    return result
 
 
 def main():
@@ -167,18 +218,15 @@ def main():
     existing = [x for x in existing if x.get("published", 0) >= cutoff]
     known = set(x.get("id") for x in existing)
 
-    # Items already judged and seen as neutral are remembered, so they are not asked again
-    seen_data = load_json("news/seen.json")
+    seen_data = load_json(SEEN_FILE)
     seen = set(seen_data) if isinstance(seen_data, list) else set()
 
-    all_items = fetch_items()
-    fresh = [it for it in all_items
+    fresh = [it for it in fetch_items()
              if it["id"] not in known and it["id"] not in seen
              and it["published"] >= cutoff]
     print("New items found:", len(fresh))
 
     important = [it for it in fresh if looks_important(it)]
-    # Unimportant ones are marked as seen right away, so they never cost a request
     for it in fresh:
         if it not in important:
             seen.add(it["id"])
@@ -188,7 +236,7 @@ def main():
     print("Important by keywords:", len(important))
 
     if important:
-        judged = ask_gemini(important)
+        judged = judge(important)
         if judged is None:
             print("Nothing saved this run, the same items are retried next run")
         else:
@@ -224,8 +272,7 @@ def main():
     os.makedirs("news", exist_ok=True)
     with open(NEWS_FILE, "w", encoding="utf-8") as f:
         json.dump(existing, f, ensure_ascii=False, indent=2)
-    # Keep the seen list from growing forever
-    with open("news/seen.json", "w", encoding="utf-8") as f:
+    with open(SEEN_FILE, "w", encoding="utf-8") as f:
         json.dump(list(seen)[-3000:], f)
     print("Saved items:", len(existing))
 
