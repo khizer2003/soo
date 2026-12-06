@@ -11,7 +11,8 @@ NEWS_FILE = "news/news.json"
 KEEP_DAYS = 7
 MAX_NEW_ITEMS = 25
 MIN_CONFIDENCE = 60
-MODEL = "gemini-flash-latest"
+MODELS = ["gemini-3.8-flash", "gemini-flash-latest"]
+MAX_TRIES = 5
 
 FEEDS = {
     "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
@@ -91,7 +92,7 @@ def ask_gemini(items):
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         print("GEMINI_API_KEY missing")
-        return []
+        return None
     lines = []
     for it in items:
         lines.append("id: %s | source: %s | title: %s | text: %s" % (
@@ -100,17 +101,23 @@ def ask_gemini(items):
         "contents": [{"parts": [{"text": PROMPT + "\n".join(lines)}]}],
         "generationConfig": {"responseMimeType": "application/json"},
     }
-    url = ("https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s"
-           % (MODEL, key))
-    try:
-        r = requests.post(url, json=body, timeout=90)
-        r.raise_for_status()
-        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-        result = json.loads(text)
-        return result if isinstance(result, list) else []
-    except Exception as e:
-        print("Gemini failed:", e)
-        return []
+    for attempt in range(MAX_TRIES):
+        model = MODELS[attempt % len(MODELS)]
+        url = ("https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s"
+               % (model, key))
+        try:
+            r = requests.post(url, json=body, timeout=90)
+            r.raise_for_status()
+            text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            result = json.loads(text)
+            if isinstance(result, list):
+                print("Gemini ok with", model, "on try", attempt + 1)
+                return result
+        except Exception as e:
+            print("Try", attempt + 1, "with", model, "failed:", e)
+        time.sleep(10 * (attempt + 1))
+    print("Gemini failed after all tries")
+    return None
 
 
 def main():
@@ -127,29 +134,35 @@ def main():
 
     if fresh:
         judged = ask_gemini(fresh)
-        by_id = dict((j.get("id"), j) for j in judged if isinstance(j, dict))
-        for it in fresh:
-            j = by_id.get(it["id"])
-            if not j:
-                continue
-            direction = str(j.get("direction", "neutral")).lower()
-            confidence = int(j.get("confidence", 0))
-            if direction not in ("bullish", "bearish"):
-                continue
-            if confidence < MIN_CONFIDENCE:
-                continue
-            existing.append({
-                "id": it["id"],
-                "direction": direction,
-                "confidence": confidence,
-                "title": it["title"],
-                "summary": j.get("summary", ""),
-                "why": j.get("why", ""),
-                "coins": j.get("coins", []),
-                "source": it["source"],
-                "link": it["link"],
-                "published": it["published"],
-            })
+        if judged is None:
+            print("Nothing saved this run, the same items are retried next run")
+        else:
+            by_id = dict((j.get("id"), j) for j in judged if isinstance(j, dict))
+            for it in fresh:
+                j = by_id.get(it["id"])
+                if not j:
+                    continue
+                direction = str(j.get("direction", "neutral")).lower()
+                try:
+                    confidence = int(j.get("confidence", 0))
+                except Exception:
+                    confidence = 0
+                if direction not in ("bullish", "bearish"):
+                    continue
+                if confidence < MIN_CONFIDENCE:
+                    continue
+                existing.append({
+                    "id": it["id"],
+                    "direction": direction,
+                    "confidence": confidence,
+                    "title": it["title"],
+                    "summary": j.get("summary", ""),
+                    "why": j.get("why", ""),
+                    "coins": j.get("coins", []),
+                    "source": it["source"],
+                    "link": it["link"],
+                    "published": it["published"],
+                })
 
     existing.sort(key=lambda x: x.get("published", 0), reverse=True)
     os.makedirs("news", exist_ok=True)
