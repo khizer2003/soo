@@ -25,7 +25,7 @@ jobs:
 
       - name: Run news analysis
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMENI_API_KEY }}
         run: python worker/analyze_news.py
 
       - name: Commit updated news.json
