@@ -3,13 +3,12 @@ import json
 import time
 import hashlib
 import calendar
-
 import feedparser
 import requests
 
 NEWS_FILE = "news/news.json"
 SEEN_FILE = "news/seen.json"
-KEEP_DAYS = 7
+KEEP_DAYS = 10
 MAX_NEW_ITEMS = 25
 MIN_CONFIDENCE = 60
 
@@ -22,31 +21,34 @@ GEMINI_MODELS = ["gemini-3.8-flash", "gemini-flash-latest"]
 # Add or remove words any time. Keep them in small letters.
 KEYWORDS = [
     # crypto
-    "bitcoin", "btc", "crypto", "ethereum", "xrp", "ripple", "cardano", "chainlink",
-    "dogecoin", "polkadot", "sui ", "uniswap", "ethena", "solana", "stablecoin", "tether",
-    "binance", "coinbase", "blockchain", "token", "altcoin", "memecoin", "defi",
-    "etf", "sec ", "halving", "whale", "liquidat", "hack", "exploit", "breach",
-    "bankrupt", "insolven", "rug pull", "delist", "outage",
+    "bitcoin", "btc", "crypto", "ethereum", "xrp", "ripple", "cardano",
+    "chainlink", "dogecoin", "polkadot", "sui ", "uniswap", "ethena",
+    "solana", "stablecoin", "tether", "binance", "coinbase", "blockchain",
+    "token", "altcoin", "memecoin", "defi", "etf", "sec ", "halving",
+    "whale", "liquidat", "hack", "exploit", "breach", "bankrupt",
+    "insolven", "rug pull", "delist", "outage",
     # security and tech
-    "security", "encryption", "cryptograph", "quantum", "cyber", "nsa", "vulnerab",
-    "ransomware", "artificial intelligence", " ai ", "openai", "nvidia", "microsoft",
-    "google", "apple", "chip", "semiconductor",
+    "security", "encryption", "cryptograph", "quantum", "cyber", "nsa",
+    "vulnerab", "ransomware", "artificial intelligence", " ai ", "openai",
+    "nvidia", "microsoft", "google", "apple", "chip", "semiconductor",
     # rates, fed, economy
-    "fed ", "federal reserve", "fomc", "powell", "interest rate", "rate cut",
-    "rate hike", "inflation", "cpi", "ppi", "jobs report", "unemployment", "payroll",
-    "gdp", "recession", "treasury", "bond yield", "yield", "central bank", "ecb",
-    "bank of japan", "bank of england", "debt ceiling", "shutdown", "default",
+    "fed ", "federal reserve", "fomc", "powell", "interest rate",
+    "rate cut", "rate hike", "inflation", "cpi", "ppi", "jobs report",
+    "unemployment", "payroll", "gdp", "recession", "treasury",
+    "bond yield", "yield", "central bank", "ecb", "bank of japan",
+    "bank of england", "debt ceiling", "shutdown", "default",
     # politics and law
-    "trump", "biden", "white house", "congress", "senate", "election", "vote",
-    "tariff", "trade war", "sanction", "regulation", "lawsuit", "ban", "law ",
-    "china", "russia", "ukraine", "israel", "iran", "taiwan", "north korea",
+    "trump", "biden", "white house", "congress", "senate", "election",
+    "vote", "tariff", "trade war", "sanction", "regulation", "lawsuit",
+    "ban", "law ", "china", "russia", "ukraine", "israel", "iran",
+    "taiwan", "north korea",
     # war and geopolitics
-    "war", "missile", "invasion", "ceasefire", "attack", "nuclear", "troops",
-    "escalat", "strike", "terror", "conflict", "military",
+    "war", "missile", "invasion", "ceasefire", "attack", "nuclear",
+    "troops", "escalat", "strike", "terror", "conflict", "military",
     # markets
-    "gold", "silver", "oil", "dollar", "dxy", "nasdaq", "s&p", "dow", "stocks",
-    "wall street", "sell-off", "selloff", "crash", "plunge", "surge", "rally",
-    "record high", "market", "bank", "collapse", "crisis",
+    "gold", "silver", "oil", "dollar", "dxy", "nasdaq", "s&p", "dow",
+    "stocks", "wall street", "sell-off", "selloff", "crash", "plunge",
+    "surge", "rally", "record high", "market", "bank", "collapse", "crisis",
 ]
 
 FEEDS = {
@@ -58,24 +60,14 @@ FEEDS = {
     "CNBC Markets": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
 }
 
-PROMPT = """You are a crypto news analyst. For each news item below, judge the likely
-short-term effect on the crypto market, mainly BTC, XRP, UNI, ADA, LINK, ENA, WIF,
-DOGE, DOT and SUI.
+PROMPT = """You are a crypto news analyst. For each news item below, judge the likely short-term effect on the crypto market, mainly BTC, XRP, UNI, ADA, LINK, ENA, WIF, DOGE, DOT and SUI.
 
 Weight by category:
-- High: Fed and interest rates, inflation data, crypto regulation, SEC and ETF news,
-  exchange hacks or bankruptcies, big AI or quantum computing security warnings,
-  tariffs, major wars or escalations.
-- Medium: Trump statements, Nasdaq and tech stocks, gold, dollar index, big news
-  about one of the 10 coins.
+- High: Fed and interest rates, inflation data, crypto regulation, SEC and ETF news, exchange hacks or bankruptcies, big AI or quantum computing security warnings, tariffs, major wars or escalations.
+- Medium: Trump statements, Nasdaq and tech stocks, gold, dollar index, big news about one of the 10 coins.
 - Low: small local events, routine price commentary, opinion pieces. Mark these neutral.
 
-Answer ONLY with a JSON object that has one key called "items", whose value is a list.
-One object per news item, in the same order, with keys:
-"id" (the id given), "direction" (bullish, bearish or neutral),
-"confidence" (integer 0 to 100), "summary" (two short lines), "why" (why it matters),
-"coins" (list of the most affected coin symbols).
-The confidence is your own estimate, not a calculated number.
+Answer ONLY with a JSON object that has one key called "items", whose value is a list. One object per news item, in the same order, with keys: "id" (the id given), "direction" (bullish, bearish or neutral), "confidence" (integer 0 to 100), "summary" (two short lines), "why" (why it matters), "coins" (list of the most affected coin symbols), "duration" (a very short text saying how long the effect on the market is likely to last, for example "6 hours", "2 days", "1 week"; be realistic: a one-off headline fades in hours, a rate decision or regulation can last days or weeks). The confidence and the duration are your own estimates, not calculated numbers.
 
 News items:
 """
@@ -174,7 +166,7 @@ def ask_groq(prompt):
                 return result
         except Exception as e:
             print("Groq try", attempt + 1, "failed:", e)
-        time.sleep(5)
+            time.sleep(5)
     return None
 
 
@@ -200,7 +192,7 @@ def ask_gemini(prompt):
                 return result
         except Exception as e:
             print("Gemini", model, "failed:", e)
-        time.sleep(5)
+            time.sleep(5)
     return None
 
 
@@ -220,7 +212,6 @@ def main():
     cutoff = int(time.time()) - KEEP_DAYS * 86400
     existing = [x for x in existing if x.get("published", 0) >= cutoff]
     known = set(x.get("id") for x in existing)
-
     seen_data = load_json(SEEN_FILE)
     seen = set(seen_data) if isinstance(seen_data, list) else set()
 
@@ -233,7 +224,6 @@ def main():
     for it in fresh:
         if it not in important:
             seen.add(it["id"])
-
     important.sort(key=lambda x: x["published"], reverse=True)
     important = important[:MAX_NEW_ITEMS]
     print("Important by keywords:", len(important))
@@ -266,6 +256,7 @@ def main():
                     "summary": j.get("summary", ""),
                     "why": j.get("why", ""),
                     "coins": j.get("coins", []),
+                    "duration": str(j.get("duration", "")),
                     "source": it["source"],
                     "link": it["link"],
                     "published": it["published"],
