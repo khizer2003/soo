@@ -1,5 +1,52 @@
 [
   {
+    "id": "df89eded4c00",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+    "summary": "EF says Tornado Cash cryptography is no longer trustworthy.\nPrivacy‑mixing services face credibility loss.",
+    "why": "A major privacy mixer being deemed insecure raises systemic security concerns, hurting overall crypto sentiment.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796600971
+  },
+  {
+    "id": "98b5f6632f80",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+    "summary": "AI allegedly uncovers a secret NSA backdoor.\nHodler’s Digest spreads the alarm.",
+    "why": "AI‑driven security scares can trigger short‑term risk aversion across the market.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 day",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796599098
+  },
+  {
+    "id": "e3ccafcc320f",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+    "summary": "Michael Saylor says Bitcoin is quantum‑secure and hints at more buying.\nReassurance on cryptography boosts confidence.",
+    "why": "A high‑profile pro‑BTC voice defending quantum safety can attract new capital.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+    "published": 1796596741
+  },
+  {
     "id": "d07ba741fd09",
     "direction": "bearish",
     "confidence": 80,
@@ -151,5 +198,115 @@
     "source": "Decrypt",
     "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
     "published": 1796557078
+  },
+  {
+    "id": "f9dc75bfe90e",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+    "summary": "Bitcoin rebounds as OpenAI and Anthropic downplay encryption threats.\nTech giants ease quantum‑security fears.",
+    "why": "Reduced perceived risk from AI‑related crypto attacks lifts bullish sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "published": 1796493360
+  },
+  {
+    "id": "a7a4ca6de576",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+    "summary": "Ripple accelerates quantum‑safe upgrades for XRP, targeting 2027.\nQuantum readiness becomes a competitive edge.",
+    "why": "Direct improvement to XRP’s core tech reassures investors and may drive price gains.",
+    "coins": [
+      "XRP"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "published": 1796490062
+  },
+  {
+    "id": "8b0100acc181",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+    "summary": "Payward (Kraken) gets conditional OCC approval for a national trust bank.\nRegulatory win strengthens U.S. crypto infrastructure.",
+    "why": "A major exchange gaining banking status can boost confidence and liquidity across the market.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+    "published": 1796489196
+  },
+  {
+    "id": "2498589cfaf4",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+    "summary": "Iran limits withdrawals on eight crypto exchanges as rial weakens.\nLocal crackdown may spill over to global sentiment.",
+    "why": "Regulatory tightening in a large emerging market adds negative pressure to crypto prices.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "published": 1796487048
+  },
+  {
+    "id": "88008b5d9efe",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Binance announces post-quantum upgrade for blockchain security",
+    "summary": "Binance announces post‑quantum upgrade for blockchain security.\nProactive defense against future quantum attacks.",
+    "why": "A leading exchange taking quantum‑security steps reassures users and investors.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796480580
+  },
+  {
+    "id": "6084b4dfc76e",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+    "summary": "Projects from Bitcoin to Zcash fast‑track quantum‑safe upgrades.\nIndustry moves toward post‑quantum resilience.",
+    "why": "Broad technical progress reduces systemic risk, supporting a positive market outlook.",
+    "coins": [
+      "BTC",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+    "published": 1796479264
+  },
+  {
+    "id": "c4541701d8d2",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+    "summary": "Stablecoin demand pushes down U.S. Treasury yields and lifts the dollar.\nHigher dollar typically pressures crypto.",
+    "why": "A stronger dollar and lower yields make crypto less attractive relative to fiat assets.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+    "published": 1796475600
   }
 ]
