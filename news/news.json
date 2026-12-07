@@ -17,6 +17,23 @@
     "published": 1796605020
   },
   {
+    "id": "e9fe5dc3739c",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+    "summary": "China tests succession‑planning for its entrepreneurs. Signals possible slowdown in Chinese growth.",
+    "why": "Uncertainty about China’s economic trajectory can reduce risk appetite, pressuring crypto assets even without direct regulation.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+    "published": 1796604774
+  },
+  {
     "id": "df89eded4c00",
     "direction": "bearish",
     "confidence": 70,
