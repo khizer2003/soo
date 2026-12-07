@@ -12,7 +12,7 @@ KEEP_DAYS = 10
 MAX_NEW_ITEMS = 25
 MIN_CONFIDENCE = 60
 
-# NEW: only send a phone notification if confidence is at least this.
+# Only send a phone notification if confidence is at least this.
 NOTIFY_MIN_CONFIDENCE = 70
 
 # The Groq model name comes from the GitHub variable GROQ_MODEL.
@@ -209,7 +209,8 @@ def judge(items):
     return result
 
 
-# NEW: sends one notification to the phone through ntfy.
+# Sends one notification to the phone through ntfy.
+# The Click header makes the tap open the app on that news card.
 def send_notification(entry):
     topic = os.environ.get("NTFY_TOPIC")
     if not topic:
@@ -226,6 +227,7 @@ def send_notification(entry):
         "Title": title.encode("utf-8"),
         "Priority": "high",
         "Tags": "chart_with_upwards_trend" if entry["direction"] == "bullish" else "chart_with_downwards_trend",
+        "Click": "soowiged://news/" + entry["id"],
     }
     try:
         r = requests.post("https://ntfy.sh/" + topic,
@@ -258,7 +260,7 @@ def main():
     important = important[:MAX_NEW_ITEMS]
     print("Important by keywords:", len(important))
 
-    to_notify = []  # NEW: items that should trigger a phone notification
+    to_notify = []  # items that should trigger a phone notification
 
     if important:
         judged = judge(important)
@@ -294,7 +296,6 @@ def main():
                     "published": it["published"],
                 }
                 existing.append(entry)
-                # NEW: remember it for notification if confidence is high enough
                 if confidence >= NOTIFY_MIN_CONFIDENCE:
                     to_notify.append(entry)
 
@@ -306,7 +307,7 @@ def main():
         json.dump(list(seen)[-3000:], f)
     print("Saved items:", len(existing))
 
-    # NEW: send notifications after saving, so a failure here never loses news.
+    # Send notifications after saving, so a failure here never loses news.
     for entry in to_notify[:5]:
         send_notification(entry)
         time.sleep(1)
