@@ -308,5 +308,210 @@
     "source": "CoinDesk",
     "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
     "published": 1796475600
+  },
+  {
+    "id": "291061e77f4b",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+    "summary": "Twenty One Capital adds 521 BTC to its treasury.\nSecond‑largest bitcoin holder after Metaplanet.",
+    "why": "Large institutional buying signals confidence and can lift BTC price short‑term.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+    "published": 1796424641
+  },
+  {
+    "id": "7109c84ffba3",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+    "summary": "Metaplanet may sell Bitcoin to fund a stock buy‑back.\nPotential supply increase on the market.",
+    "why": "Selling pressure from a large holder can depress BTC price in the short run.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796424366
+  },
+  {
+    "id": "412256e594d1",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+    "summary": "MSTR shares tumble as Bitcoin slips below $49k.\nUnrealized BTC losses hit $23 bn.",
+    "why": "MSTR’s decline reinforces negative sentiment around BTC price weakness.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+    "published": 1796422411
+  },
+  {
+    "id": "1aafbbf748e6",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+    "summary": "Trump Media’s Bitcoin‑linked loan nears liquidation.\nIndex fell below estimated trigger level.",
+    "why": "Potential forced BTC sales could add sell pressure and heighten market fear.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+    "published": 1796421962
+  },
+  {
+    "id": "e30b8e100133",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+    "summary": "FinCEN grants MEXC a 30‑day stay on its transfer ban.\nExchange can continue moving user funds.",
+    "why": "Regulatory relief improves confidence for traders on MEXC, boosting alt‑coin activity.",
+    "coins": [
+      "LINK",
+      "DOT",
+      "SUI",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796420913
+  },
+  {
+    "id": "12753979b889",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+    "summary": "Fidelity files ETF proposals for NEAR and Hyperliquid.\nSEC filing shows growing institutional interest.",
+    "why": "ETF momentum often lifts broader crypto sentiment, especially BTC as a market barometer.",
+    "coins": [
+      "BTC",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+    "published": 1796420805
+  },
+  {
+    "id": "97406f3d70e0",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+    "summary": "Binance warns of Chrome Android password flaw.\nPotential exposure of crypto wallet credentials.",
+    "why": "Security scare can trigger short‑term sell‑offs across major coins.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "DOT"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796419132
+  },
+  {
+    "id": "2c800ada3dc0",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+    "summary": "Democrats urge revocation of World Liberty Financial’s charter.\nAction follows recent crypto turmoil.",
+    "why": "Regulatory crackdown on a crypto‑linked bank raises systemic risk concerns.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+    "published": 1796416663
+  },
+  {
+    "id": "de3daa612821",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+    "summary": "Bitcoin plunge heightens liquidation risk for Trump Media’s $200 M loan.\nPotential forced BTC sales loom.",
+    "why": "Adds further downside pressure on BTC and spreads fear across the market.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+    "published": 1796415760
+  },
+  {
+    "id": "6cd1def2ae4e",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+    "summary": "Bitcoin exchange inflows hit highest level since the FTX collapse.\nLarge net inflows suggest accumulation.",
+    "why": "Strong inflows indicate investor confidence and can support price gains.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796415303
+  },
+  {
+    "id": "0564a5419936",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+    "summary": "ARK Invest buys $37 M of crypto stocks and a Bitcoin ETF.\nMoves made as market crashes.",
+    "why": "High‑profile buying during a dip signals confidence, likely buoying BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+    "published": 1796414766
+  },
+  {
+    "id": "a25c7f34a49a",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
+    "summary": "Aptos CEO says AI threat equals or exceeds quantum risk.\nCalls for faster security upgrades.",
+    "why": "Security‑related worries can dampen investor sentiment across major coins.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+    "published": 1796413240
+  },
+  {
+    "id": "7a44fd509b1a",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+    "summary": "Bitcoin slips below $49 k, liquidations top $1 bn.\nFirst sub‑$49 k level since Feb 2024.",
+    "why": "Heavy liquidations and price break trigger panic selling.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+    "published": 1796411759
   }
 ]
