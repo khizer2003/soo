@@ -12,6 +12,9 @@ KEEP_DAYS = 10
 MAX_NEW_ITEMS = 25
 MIN_CONFIDENCE = 60
 
+# NEW: only send a phone notification if confidence is at least this.
+NOTIFY_MIN_CONFIDENCE = 70
+
 # The Groq model name comes from the GitHub variable GROQ_MODEL.
 # If the variable is missing, this default is used.
 GROQ_MODEL = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"
@@ -22,33 +25,32 @@ GEMINI_MODELS = ["gemini-3.8-flash", "gemini-flash-latest"]
 KEYWORDS = [
     # crypto
     "bitcoin", "btc", "crypto", "ethereum", "xrp", "ripple", "cardano",
-    "chainlink", "dogecoin", "polkadot", "sui ", "uniswap", "ethena",
-    "solana", "stablecoin", "tether", "binance", "coinbase", "blockchain",
-    "token", "altcoin", "memecoin", "defi", "etf", "sec ", "halving",
-    "whale", "liquidat", "hack", "exploit", "breach", "bankrupt",
-    "insolven", "rug pull", "delist", "outage",
+    "chainlink", "dogecoin", "polkadot", "sui ", "uniswap", "ethena", "solana",
+    "stablecoin", "tether", "binance", "coinbase", "blockchain", "token",
+    "altcoin", "memecoin", "defi", "etf", "sec ", "halving", "whale",
+    "liquidat", "hack", "exploit", "breach", "bankrupt", "insolven",
+    "rug pull", "delist", "outage",
     # security and tech
     "security", "encryption", "cryptograph", "quantum", "cyber", "nsa",
     "vulnerab", "ransomware", "artificial intelligence", " ai ", "openai",
     "nvidia", "microsoft", "google", "apple", "chip", "semiconductor",
     # rates, fed, economy
-    "fed ", "federal reserve", "fomc", "powell", "interest rate",
-    "rate cut", "rate hike", "inflation", "cpi", "ppi", "jobs report",
-    "unemployment", "payroll", "gdp", "recession", "treasury",
-    "bond yield", "yield", "central bank", "ecb", "bank of japan",
-    "bank of england", "debt ceiling", "shutdown", "default",
+    "fed ", "federal reserve", "fomc", "powell", "interest rate", "rate cut",
+    "rate hike", "inflation", "cpi", "ppi", "jobs report", "unemployment",
+    "payroll", "gdp", "recession", "treasury", "bond yield", "yield",
+    "central bank", "ecb", "bank of japan", "bank of england",
+    "debt ceiling", "shutdown", "default",
     # politics and law
-    "trump", "biden", "white house", "congress", "senate", "election",
-    "vote", "tariff", "trade war", "sanction", "regulation", "lawsuit",
-    "ban", "law ", "china", "russia", "ukraine", "israel", "iran",
-    "taiwan", "north korea",
+    "trump", "biden", "white house", "congress", "senate", "election", "vote",
+    "tariff", "trade war", "sanction", "regulation", "lawsuit", "ban", "law ",
+    "china", "russia", "ukraine", "israel", "iran", "taiwan", "north korea",
     # war and geopolitics
-    "war", "missile", "invasion", "ceasefire", "attack", "nuclear",
-    "troops", "escalat", "strike", "terror", "conflict", "military",
+    "war", "missile", "invasion", "ceasefire", "attack", "nuclear", "troops",
+    "escalat", "strike", "terror", "conflict", "military",
     # markets
-    "gold", "silver", "oil", "dollar", "dxy", "nasdaq", "s&p", "dow",
-    "stocks", "wall street", "sell-off", "selloff", "crash", "plunge",
-    "surge", "rally", "record high", "market", "bank", "collapse", "crisis",
+    "gold", "silver", "oil", "dollar", "dxy", "nasdaq", "s&p", "dow", "stocks",
+    "wall street", "sell-off", "selloff", "crash", "plunge", "surge", "rally",
+    "record high", "market", "bank", "collapse", "crisis",
 ]
 
 FEEDS = {
@@ -166,7 +168,7 @@ def ask_groq(prompt):
                 return result
         except Exception as e:
             print("Groq try", attempt + 1, "failed:", e)
-            time.sleep(5)
+        time.sleep(5)
     return None
 
 
@@ -192,7 +194,7 @@ def ask_gemini(prompt):
                 return result
         except Exception as e:
             print("Gemini", model, "failed:", e)
-            time.sleep(5)
+        time.sleep(5)
     return None
 
 
@@ -207,11 +209,39 @@ def judge(items):
     return result
 
 
+# NEW: sends one notification to the phone through ntfy.
+def send_notification(entry):
+    topic = os.environ.get("NTFY_TOPIC")
+    if not topic:
+        print("NTFY_TOPIC missing, skipping notification")
+        return
+    title = "%s (%d%%)" % (entry["direction"].upper(), entry["confidence"])
+    summary = entry.get("summary", "")
+    if isinstance(summary, list):
+        summary = " ".join(str(s) for s in summary)
+    body = entry["title"] + "\n" + str(summary)
+    if entry.get("duration"):
+        body += "\nEffect likely lasts: " + entry["duration"]
+    headers = {
+        "Title": title.encode("utf-8"),
+        "Priority": "high",
+        "Tags": "chart_with_upwards_trend" if entry["direction"] == "bullish" else "chart_with_downwards_trend",
+    }
+    try:
+        r = requests.post("https://ntfy.sh/" + topic,
+                          data=body.encode("utf-8"),
+                          headers=headers, timeout=20)
+        print("ntfy status:", r.status_code)
+    except Exception as e:
+        print("ntfy failed:", e)
+
+
 def main():
     existing = load_existing()
     cutoff = int(time.time()) - KEEP_DAYS * 86400
     existing = [x for x in existing if x.get("published", 0) >= cutoff]
     known = set(x.get("id") for x in existing)
+
     seen_data = load_json(SEEN_FILE)
     seen = set(seen_data) if isinstance(seen_data, list) else set()
 
@@ -227,6 +257,8 @@ def main():
     important.sort(key=lambda x: x["published"], reverse=True)
     important = important[:MAX_NEW_ITEMS]
     print("Important by keywords:", len(important))
+
+    to_notify = []  # NEW: items that should trigger a phone notification
 
     if important:
         judged = judge(important)
@@ -248,7 +280,7 @@ def main():
                     continue
                 if confidence < MIN_CONFIDENCE:
                     continue
-                existing.append({
+                entry = {
                     "id": it["id"],
                     "direction": direction,
                     "confidence": confidence,
@@ -260,7 +292,11 @@ def main():
                     "source": it["source"],
                     "link": it["link"],
                     "published": it["published"],
-                })
+                }
+                existing.append(entry)
+                # NEW: remember it for notification if confidence is high enough
+                if confidence >= NOTIFY_MIN_CONFIDENCE:
+                    to_notify.append(entry)
 
     existing.sort(key=lambda x: x.get("published", 0), reverse=True)
     os.makedirs("news", exist_ok=True)
@@ -269,6 +305,11 @@ def main():
     with open(SEEN_FILE, "w", encoding="utf-8") as f:
         json.dump(list(seen)[-3000:], f)
     print("Saved items:", len(existing))
+
+    # NEW: send notifications after saving, so a failure here never loses news.
+    for entry in to_notify[:5]:
+        send_notification(entry)
+        time.sleep(1)
 
 
 if __name__ == "__main__":
