@@ -1,5 +1,22 @@
 [
   {
+    "id": "c63a021f8587",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+    "summary": "NSA considers limiting AI-driven cryptography research.\nPotential crackdown raises security concerns for crypto.",
+    "why": "AI‑powered cryptography could weaken blockchain security; regulatory pressure scares investors.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ENA"
+    ],
+    "duration": "5 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796605020
+  },
+  {
     "id": "df89eded4c00",
     "direction": "bearish",
     "confidence": 70,
@@ -513,5 +530,84 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
     "published": 1796411759
+  },
+  {
+    "id": "cf18f35d8e1e",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "summary": "Gold spikes 3% while Bitcoin falls.\nInvestors react to fresh encryption‑risk warnings.",
+    "why": "Safe‑haven gold rally pulls capital from risk assets like Bitcoin.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "12 hours",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+    "published": 1796328293
+  },
+  {
+    "id": "a0a476ae8ca1",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+    "summary": "CFTC moves to curb prediction‑market incentives.\nRegulators tighten marketing practices.",
+    "why": "Tighter oversight on DeFi‑style prediction markets could hurt platforms using UNI and LINK.",
+    "coins": [
+      "UNI",
+      "LINK"
+    ],
+    "duration": "4 days",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+    "published": 1796324911
+  },
+  {
+    "id": "7ba0a455da55",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+    "summary": "Analysis links Bitcoin’s bear market to AI capital competition.\nWall Street focus shifts toward AI projects.",
+    "why": "Investors may reallocate funds from Bitcoin to AI‑related assets, pressuring BTC price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+    "published": 1796299201
+  },
+  {
+    "id": "7f2ed0b99ea6",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    "summary": "Warren Buffett passes away at 96.\nMarkets react to the loss of a legendary investor.",
+    "why": "Risk‑off sentiment after Buffett’s death can depress crypto assets seen as speculative.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "published": 1796173827
+  },
+  {
+    "id": "4585632dfb7f",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+    "summary": "S&P 500 enters correction; debate on recession risk.\nEquity pullback pressures risk assets.",
+    "why": "A broad market correction often leads investors to flee crypto, lowering demand.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+    "published": 1795785716
   }
 ]
