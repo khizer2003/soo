@@ -1,5 +1,113 @@
 [
   {
+    "id": "0be198537384",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "New 23-hour-a-day Wall Street trading kicks off",
+    "summary": "Wall Street now trades 23 hours a day.\nAsian investors can trade US shares longer.",
+    "why": "Extended US market hours improve liquidity and may lift crypto correlated assets.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "published": 1796644604
+  },
+  {
+    "id": "f4fbb51868e1",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Live news: bitcoin recovers from weekend rout as Tesla slides after Spacex merger talks end",
+    "summary": "Bitcoin recovers from weekend rout.\nTesla slides after SpaceX merger talks end.",
+    "why": "Price rebound signals short‑term buying pressure on BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+    "published": 1796644180
+  },
+  {
+    "id": "ee1eddc04148",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+    "summary": "Bitcoin bounces after two‑year low.\nAI firms downplay encryption threat.",
+    "why": "Reduced AI security concerns remove a bearish cloud over crypto.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+    "published": 1796643710
+  },
+  {
+    "id": "1abc90e88e19",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+    "summary": "UK sets 2028 target for permanent tokenized securities regime.\nFCA and BoE publish 18 commitments.",
+    "why": "Regulatory clarity boosts tokenized‑asset projects and related tokens.",
+    "coins": [
+      "LINK",
+      "ADA",
+      "UNI"
+    ],
+    "duration": "2 weeks",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+    "published": 1796643649
+  },
+  {
+    "id": "1ae5f84dbaae",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+    "summary": "Quantum‑exposed Bitcoin supply drops 3.7% as early miner moves $714M.\nPotential quantum risk highlighted.",
+    "why": "Quantum‑related security fears can trigger sell pressure on BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796643508
+  },
+  {
+    "id": "fec7bc8104c2",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+    "summary": "Smarter Web sells over a quarter of its Bitcoin to repay Coinbase loan.\n805 BTC sold at a discount.",
+    "why": "Large BTC liquidation adds downward pressure on price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+    "published": 1796642915
+  },
+  {
+    "id": "80e95d28aec9",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+    "summary": "Smarter Web cuts Bitcoin treasury by 28% to clear Coinbase debt.\n805 BTC sold.",
+    "why": "Another sizable BTC dump reinforces short‑term bearish sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+    "published": 1796641425
+  },
+  {
     "id": "c63a021f8587",
     "direction": "bearish",
     "confidence": 80,
