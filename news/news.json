@@ -1,0 +1,1000 @@
+[
+  {
+    "id": "28b35837a11e",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+    "summary": "Higher interest rates expected to hurt Bitcoin, AI and gold.\nAnalyst warns of rate‑driven downside.",
+    "why": "Interest‑rate outlook is a high‑weight macro factor that historically depresses risk assets like BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796736600
+  },
+  {
+    "id": "617cc6002916",
+    "direction": "bullish",
+    "confidence": 85,
+    "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+    "summary": "Institutions back Bitcoin's quantum‑defense plan.\nBTC ETFs see biggest inflows since Oct 2021.",
+    "why": "Institutional support and strong ETF inflows boost confidence and buying pressure on BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+    "published": 1796735880
+  },
+  {
+    "id": "bf10020289e3",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+    "summary": "EU proposes ban on KuCoin as part of Russia sanctions.\nExchange could be restricted in EU.",
+    "why": "Regulatory action against a major exchange creates market‑wide risk‑off sentiment.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+    "published": 1796735742
+  },
+  {
+    "id": "c968144b0bf5",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
+    "summary": "Bitkey data breach exposed 8,708 email addresses.\nAttack came via third‑party shipping provider.",
+    "why": "Security breach at a self‑custody wallet raises fear of further hacks, pressuring crypto prices.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+    "published": 1796735528
+  },
+  {
+    "id": "6ce24d80183a",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+    "summary": "Analysts split on Bitcoin outlook ahead of Fed decision.\nRecord $177 B paper losses reported.",
+    "why": "Pending Fed rate decision and inflation data are high‑weight macro events that can trigger a sell‑off.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "4 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+    "published": 1796735421
+  },
+  {
+    "id": "0ca6ee2905c9",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
+    "summary": "Bitcoin developers outline new plan to protect signatures.\nGoal: safeguard BTC if quantum attacks succeed.",
+    "why": "Technical resilience against quantum risk improves long‑term confidence in BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
+    "published": 1796734156
+  },
+  {
+    "id": "b46ad6cd1f8a",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+    "summary": "Qivalis launches euro‑stablecoin on Ethereum.\nSelect partners join the rollout.",
+    "why": "New fiat‑backed stablecoin expands Ethereum ecosystem and may boost ETH demand.",
+    "coins": [
+      "ETH"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796733191
+  },
+  {
+    "id": "e5ba81092254",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs",
+    "summary": "UBS partners with Galaxy to move wealth clients into crypto ETPs.\nInstitutional adoption gains momentum.",
+    "why": "Wealth‑management entry points increase exposure to BTC and other assets.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps",
+    "published": 1796733000
+  },
+  {
+    "id": "a8eae92e1e04",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "summary": "Pentagon may pull troops from Europe and halt Ukraine aid if US shutdown.\nPressure tactic on Congress.",
+    "why": "Potential escalation of geopolitical risk triggers risk‑off selling across crypto.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "published": 1796732291
+  },
+  {
+    "id": "191a957d4549",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+    "summary": "EU considers KuCoin ban in new Russia sanctions.\nPotential restriction for EU users.",
+    "why": "Regulatory pressure on a major exchange fuels broader market caution.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796731866
+  },
+  {
+    "id": "041a6faf76f2",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+    "summary": "EU formally proposes KuCoin ban under Russia sanctions.\nCommission cites sanctions‑evasion concerns.",
+    "why": "Official sanction proposal reinforces negative regulatory sentiment.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+    "published": 1796731169
+  },
+  {
+    "id": "f65b694b2626",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+    "summary": "Developers propose a new security upgrade.\nMarket worries about cryptography ease.",
+    "why": "A security upgrade addresses quantum‑cryptography fears, reassuring investors and supporting BTC price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+    "published": 1796693228
+  },
+  {
+    "id": "70795751067d",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+    "summary": "Tornado Cash loses $44M after Ethereum cryptography warning.\nDeFi confidence shaken.",
+    "why": "Large loss highlights vulnerability of privacy tools, spreading fear across crypto markets.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796691461
+  },
+  {
+    "id": "ca0230124284",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+    "summary": "Senate moves toward confirming new SEC/CFTC commissioners.\nPotentially crypto‑friendly leadership.",
+    "why": "A favorable regulator slate could ease future compliance pressure, lifting major coins.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+    "published": 1796685700
+  },
+  {
+    "id": "786501e731fe",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+    "summary": "Dormant BTC worth $714M moves to active wallets.\nSupply may hit exchanges soon.",
+    "why": "Reactivation of large dormant holdings raises sell‑pressure risk for Bitcoin.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+    "published": 1796682663
+  },
+  {
+    "id": "4e62288309d7",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+    "summary": "Bitcoin rebounds as investors weigh quantum risk and Fed decision.\nRisk appetite improves.",
+    "why": "Positive Fed outlook combined with confidence in quantum defenses lifts BTC sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796678508
+  },
+  {
+    "id": "4326f6cf19cb",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+    "summary": "Fed likely to raise rates again.\nHigher rates pressure risk assets.",
+    "why": "Tightening monetary policy reduces appetite for speculative assets like crypto.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "1 week",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+    "published": 1796676139
+  },
+  {
+    "id": "0be198537384",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "New 23-hour-a-day Wall Street trading kicks off",
+    "summary": "Wall Street now trades 23 hours a day.\nAsian investors can trade US shares longer.",
+    "why": "Extended US market hours improve liquidity and may lift crypto correlated assets.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "published": 1796644604
+  },
+  {
+    "id": "f4fbb51868e1",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Live news: bitcoin recovers from weekend rout as Tesla slides after Spacex merger talks end",
+    "summary": "Bitcoin recovers from weekend rout.\nTesla slides after SpaceX merger talks end.",
+    "why": "Price rebound signals short‑term buying pressure on BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+    "published": 1796644180
+  },
+  {
+    "id": "ee1eddc04148",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+    "summary": "Bitcoin bounces after two‑year low.\nAI firms downplay encryption threat.",
+    "why": "Reduced AI security concerns remove a bearish cloud over crypto.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+    "published": 1796643710
+  },
+  {
+    "id": "1abc90e88e19",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+    "summary": "UK sets 2028 target for permanent tokenized securities regime.\nFCA and BoE publish 18 commitments.",
+    "why": "Regulatory clarity boosts tokenized‑asset projects and related tokens.",
+    "coins": [
+      "LINK",
+      "ADA",
+      "UNI"
+    ],
+    "duration": "2 weeks",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+    "published": 1796643649
+  },
+  {
+    "id": "1ae5f84dbaae",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+    "summary": "Quantum‑exposed Bitcoin supply drops 3.7% as early miner moves $714M.\nPotential quantum risk highlighted.",
+    "why": "Quantum‑related security fears can trigger sell pressure on BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796643508
+  },
+  {
+    "id": "fec7bc8104c2",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+    "summary": "Smarter Web sells over a quarter of its Bitcoin to repay Coinbase loan.\n805 BTC sold at a discount.",
+    "why": "Large BTC liquidation adds downward pressure on price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+    "published": 1796642915
+  },
+  {
+    "id": "80e95d28aec9",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+    "summary": "Smarter Web cuts Bitcoin treasury by 28% to clear Coinbase debt.\n805 BTC sold.",
+    "why": "Another sizable BTC dump reinforces short‑term bearish sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+    "published": 1796641425
+  },
+  {
+    "id": "c63a021f8587",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+    "summary": "NSA considers limiting AI-driven cryptography research.\nPotential crackdown raises security concerns for crypto.",
+    "why": "AI‑powered cryptography could weaken blockchain security; regulatory pressure scares investors.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ENA"
+    ],
+    "duration": "5 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796605020
+  },
+  {
+    "id": "e9fe5dc3739c",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+    "summary": "China tests succession‑planning for its entrepreneurs. Signals possible slowdown in Chinese growth.",
+    "why": "Uncertainty about China’s economic trajectory can reduce risk appetite, pressuring crypto assets even without direct regulation.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+    "published": 1796604774
+  },
+  {
+    "id": "df89eded4c00",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+    "summary": "EF says Tornado Cash cryptography is no longer trustworthy.\nPrivacy‑mixing services face credibility loss.",
+    "why": "A major privacy mixer being deemed insecure raises systemic security concerns, hurting overall crypto sentiment.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796600971
+  },
+  {
+    "id": "98b5f6632f80",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+    "summary": "AI allegedly uncovers a secret NSA backdoor.\nHodler’s Digest spreads the alarm.",
+    "why": "AI‑driven security scares can trigger short‑term risk aversion across the market.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 day",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796599098
+  },
+  {
+    "id": "e3ccafcc320f",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+    "summary": "Michael Saylor says Bitcoin is quantum‑secure and hints at more buying.\nReassurance on cryptography boosts confidence.",
+    "why": "A high‑profile pro‑BTC voice defending quantum safety can attract new capital.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+    "published": 1796596741
+  },
+  {
+    "id": "d07ba741fd09",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+    "summary": "NSA considers restricting AI cryptography research.\nAI models uncovered internet cryptography weaknesses.",
+    "why": "Potential regulatory limits and security concerns could dampen confidence in crypto protocols.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "DOT",
+      "SUI"
+    ],
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+    "published": 1796594001
+  },
+  {
+    "id": "0992935e357a",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+    "summary": "Vitalik warns Ethereum validator cryptography is weakening.\nElliptic curve math may be compromised.",
+    "why": "Security doubts around Ethereum affect the broader ecosystem and related tokens.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK"
+    ],
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+    "published": 1796588020
+  },
+  {
+    "id": "b5abfee1a731",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+    "summary": "Deep dive into AI‑found cryptography flaws.\nImplications for blockchain security examined.",
+    "why": "Highlights systemic risk that could trigger sell‑offs across crypto assets.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "DOT"
+    ],
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+    "published": 1796585400
+  },
+  {
+    "id": "01b4b0ad16be",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+    "summary": "Ethereum Foundation flags widely used cryptography as weak.\nAdvises Tornado Cash users to withdraw.",
+    "why": "Security alert may cause panic selling of ETH‑related assets and privacy tokens.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+    "published": 1796577284
+  },
+  {
+    "id": "fd8d99601e22",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+    "summary": "Bitcoin VIX spikes past FTX‑collapse peak.\nFear index indicates heightened volatility.",
+    "why": "Rising fear metrics can pressure BTC price lower in the short term.",
+    "coins": [
+      "BTC"
+    ],
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+    "published": 1796574683
+  },
+  {
+    "id": "deae20c9dc7d",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+    "summary": "a16z‑backed project offers quantum‑proof shielding for Bitcoin.\nLaptop‑based solution announced.",
+    "why": "Mitigates a major long‑term risk, boosting investor confidence in BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+    "published": 1796572863
+  },
+  {
+    "id": "892f20d93890",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+    "summary": "Ethereum Foundation warns BN254 curve is insecure.\nTornado Cash users urged to withdraw funds.",
+    "why": "Security flaw could trigger withdrawals and sell pressure on ETH‑linked assets.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "published": 1796570300
+  },
+  {
+    "id": "063482e84141",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Payward wins conditional OCC approval for US national trust bank",
+    "summary": "Payward (Crypto.com) gets conditional OCC approval for US trust bank.\nPotentially expands fiat on‑ramps.",
+    "why": "Regulatory win could increase adoption and liquidity for major tokens.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796566080
+  },
+  {
+    "id": "d3f38e37fd9b",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "France’s DeFi liability proposal could leave platforms paying",
+    "summary": "France proposes DeFi liability rules.\nPlatforms may face heavy penalties.",
+    "why": "Regulatory pressure could hurt DeFi tokens and related projects.",
+    "coins": [
+      "UNI",
+      "LINK",
+      "ADA"
+    ],
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796565600
+  },
+  {
+    "id": "6070336a9b4a",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+    "summary": "AI firms say cryptography flaws aren't immediate threats.\nBitcoin holders lose $9 B in two days.",
+    "why": "Large short‑term losses reflect market fear over security issues.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+    "published": 1796557078
+  },
+  {
+    "id": "f9dc75bfe90e",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+    "summary": "Bitcoin rebounds as OpenAI and Anthropic downplay encryption threats.\nTech giants ease quantum‑security fears.",
+    "why": "Reduced perceived risk from AI‑related crypto attacks lifts bullish sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "published": 1796493360
+  },
+  {
+    "id": "a7a4ca6de576",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+    "summary": "Ripple accelerates quantum‑safe upgrades for XRP, targeting 2027.\nQuantum readiness becomes a competitive edge.",
+    "why": "Direct improvement to XRP’s core tech reassures investors and may drive price gains.",
+    "coins": [
+      "XRP"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+    "published": 1796490062
+  },
+  {
+    "id": "8b0100acc181",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+    "summary": "Payward (Kraken) gets conditional OCC approval for a national trust bank.\nRegulatory win strengthens U.S. crypto infrastructure.",
+    "why": "A major exchange gaining banking status can boost confidence and liquidity across the market.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+    "published": 1796489196
+  },
+  {
+    "id": "2498589cfaf4",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+    "summary": "Iran limits withdrawals on eight crypto exchanges as rial weakens.\nLocal crackdown may spill over to global sentiment.",
+    "why": "Regulatory tightening in a large emerging market adds negative pressure to crypto prices.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "published": 1796487048
+  },
+  {
+    "id": "88008b5d9efe",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Binance announces post-quantum upgrade for blockchain security",
+    "summary": "Binance announces post‑quantum upgrade for blockchain security.\nProactive defense against future quantum attacks.",
+    "why": "A leading exchange taking quantum‑security steps reassures users and investors.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796480580
+  },
+  {
+    "id": "6084b4dfc76e",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+    "summary": "Projects from Bitcoin to Zcash fast‑track quantum‑safe upgrades.\nIndustry moves toward post‑quantum resilience.",
+    "why": "Broad technical progress reduces systemic risk, supporting a positive market outlook.",
+    "coins": [
+      "BTC",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+    "published": 1796479264
+  },
+  {
+    "id": "c4541701d8d2",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+    "summary": "Stablecoin demand pushes down U.S. Treasury yields and lifts the dollar.\nHigher dollar typically pressures crypto.",
+    "why": "A stronger dollar and lower yields make crypto less attractive relative to fiat assets.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+    "published": 1796475600
+  },
+  {
+    "id": "291061e77f4b",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+    "summary": "Twenty One Capital adds 521 BTC to its treasury.\nSecond‑largest bitcoin holder after Metaplanet.",
+    "why": "Large institutional buying signals confidence and can lift BTC price short‑term.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+    "published": 1796424641
+  },
+  {
+    "id": "7109c84ffba3",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+    "summary": "Metaplanet may sell Bitcoin to fund a stock buy‑back.\nPotential supply increase on the market.",
+    "why": "Selling pressure from a large holder can depress BTC price in the short run.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796424366
+  },
+  {
+    "id": "412256e594d1",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+    "summary": "MSTR shares tumble as Bitcoin slips below $49k.\nUnrealized BTC losses hit $23 bn.",
+    "why": "MSTR’s decline reinforces negative sentiment around BTC price weakness.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+    "published": 1796422411
+  },
+  {
+    "id": "1aafbbf748e6",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+    "summary": "Trump Media’s Bitcoin‑linked loan nears liquidation.\nIndex fell below estimated trigger level.",
+    "why": "Potential forced BTC sales could add sell pressure and heighten market fear.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+    "published": 1796421962
+  },
+  {
+    "id": "e30b8e100133",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+    "summary": "FinCEN grants MEXC a 30‑day stay on its transfer ban.\nExchange can continue moving user funds.",
+    "why": "Regulatory relief improves confidence for traders on MEXC, boosting alt‑coin activity.",
+    "coins": [
+      "LINK",
+      "DOT",
+      "SUI",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796420913
+  },
+  {
+    "id": "12753979b889",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+    "summary": "Fidelity files ETF proposals for NEAR and Hyperliquid.\nSEC filing shows growing institutional interest.",
+    "why": "ETF momentum often lifts broader crypto sentiment, especially BTC as a market barometer.",
+    "coins": [
+      "BTC",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+    "published": 1796420805
+  },
+  {
+    "id": "97406f3d70e0",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+    "summary": "Binance warns of Chrome Android password flaw.\nPotential exposure of crypto wallet credentials.",
+    "why": "Security scare can trigger short‑term sell‑offs across major coins.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "DOT"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796419132
+  },
+  {
+    "id": "2c800ada3dc0",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+    "summary": "Democrats urge revocation of World Liberty Financial’s charter.\nAction follows recent crypto turmoil.",
+    "why": "Regulatory crackdown on a crypto‑linked bank raises systemic risk concerns.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+    "published": 1796416663
+  },
+  {
+    "id": "de3daa612821",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+    "summary": "Bitcoin plunge heightens liquidation risk for Trump Media’s $200 M loan.\nPotential forced BTC sales loom.",
+    "why": "Adds further downside pressure on BTC and spreads fear across the market.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+    "published": 1796415760
+  },
+  {
+    "id": "6cd1def2ae4e",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+    "summary": "Bitcoin exchange inflows hit highest level since the FTX collapse.\nLarge net inflows suggest accumulation.",
+    "why": "Strong inflows indicate investor confidence and can support price gains.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796415303
+  },
+  {
+    "id": "0564a5419936",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+    "summary": "ARK Invest buys $37 M of crypto stocks and a Bitcoin ETF.\nMoves made as market crashes.",
+    "why": "High‑profile buying during a dip signals confidence, likely buoying BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+    "published": 1796414766
+  },
+  {
+    "id": "a25c7f34a49a",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
+    "summary": "Aptos CEO says AI threat equals or exceeds quantum risk.\nCalls for faster security upgrades.",
+    "why": "Security‑related worries can dampen investor sentiment across major coins.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+    "published": 1796413240
+  },
+  {
+    "id": "7a44fd509b1a",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+    "summary": "Bitcoin slips below $49 k, liquidations top $1 bn.\nFirst sub‑$49 k level since Feb 2024.",
+    "why": "Heavy liquidations and price break trigger panic selling.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+    "published": 1796411759
+  },
+  {
+    "id": "cf18f35d8e1e",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "summary": "Gold spikes 3% while Bitcoin falls.\nInvestors react to fresh encryption‑risk warnings.",
+    "why": "Safe‑haven gold rally pulls capital from risk assets like Bitcoin.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "12 hours",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+    "published": 1796328293
+  },
+  {
+    "id": "a0a476ae8ca1",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+    "summary": "CFTC moves to curb prediction‑market incentives.\nRegulators tighten marketing practices.",
+    "why": "Tighter oversight on DeFi‑style prediction markets could hurt platforms using UNI and LINK.",
+    "coins": [
+      "UNI",
+      "LINK"
+    ],
+    "duration": "4 days",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+    "published": 1796324911
+  },
+  {
+    "id": "7ba0a455da55",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+    "summary": "Analysis links Bitcoin’s bear market to AI capital competition.\nWall Street focus shifts toward AI projects.",
+    "why": "Investors may reallocate funds from Bitcoin to AI‑related assets, pressuring BTC price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+    "published": 1796299201
+  },
+  {
+    "id": "7f2ed0b99ea6",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    "summary": "Warren Buffett passes away at 96.\nMarkets react to the loss of a legendary investor.",
+    "why": "Risk‑off sentiment after Buffett’s death can depress crypto assets seen as speculative.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "published": 1796173827
+  }
+]
