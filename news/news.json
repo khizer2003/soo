@@ -1,5 +1,185 @@
 [
   {
+    "id": "28b35837a11e",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+    "summary": "Higher interest rates expected to hurt Bitcoin, AI and gold.\nAnalyst warns of rate‑driven downside.",
+    "why": "Interest‑rate outlook is a high‑weight macro factor that historically depresses risk assets like BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796736600
+  },
+  {
+    "id": "617cc6002916",
+    "direction": "bullish",
+    "confidence": 85,
+    "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+    "summary": "Institutions back Bitcoin's quantum‑defense plan.\nBTC ETFs see biggest inflows since Oct 2021.",
+    "why": "Institutional support and strong ETF inflows boost confidence and buying pressure on BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+    "published": 1796735880
+  },
+  {
+    "id": "bf10020289e3",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+    "summary": "EU proposes ban on KuCoin as part of Russia sanctions.\nExchange could be restricted in EU.",
+    "why": "Regulatory action against a major exchange creates market‑wide risk‑off sentiment.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+    "published": 1796735742
+  },
+  {
+    "id": "c968144b0bf5",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
+    "summary": "Bitkey data breach exposed 8,708 email addresses.\nAttack came via third‑party shipping provider.",
+    "why": "Security breach at a self‑custody wallet raises fear of further hacks, pressuring crypto prices.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+    "published": 1796735528
+  },
+  {
+    "id": "6ce24d80183a",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+    "summary": "Analysts split on Bitcoin outlook ahead of Fed decision.\nRecord $177 B paper losses reported.",
+    "why": "Pending Fed rate decision and inflation data are high‑weight macro events that can trigger a sell‑off.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "4 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+    "published": 1796735421
+  },
+  {
+    "id": "0ca6ee2905c9",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
+    "summary": "Bitcoin developers outline new plan to protect signatures.\nGoal: safeguard BTC if quantum attacks succeed.",
+    "why": "Technical resilience against quantum risk improves long‑term confidence in BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
+    "published": 1796734156
+  },
+  {
+    "id": "b46ad6cd1f8a",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+    "summary": "Qivalis launches euro‑stablecoin on Ethereum.\nSelect partners join the rollout.",
+    "why": "New fiat‑backed stablecoin expands Ethereum ecosystem and may boost ETH demand.",
+    "coins": [
+      "ETH"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796733191
+  },
+  {
+    "id": "e5ba81092254",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs",
+    "summary": "UBS partners with Galaxy to move wealth clients into crypto ETPs.\nInstitutional adoption gains momentum.",
+    "why": "Wealth‑management entry points increase exposure to BTC and other assets.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps",
+    "published": 1796733000
+  },
+  {
+    "id": "a8eae92e1e04",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "summary": "Pentagon may pull troops from Europe and halt Ukraine aid if US shutdown.\nPressure tactic on Congress.",
+    "why": "Potential escalation of geopolitical risk triggers risk‑off selling across crypto.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "published": 1796732291
+  },
+  {
+    "id": "191a957d4549",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+    "summary": "EU considers KuCoin ban in new Russia sanctions.\nPotential restriction for EU users.",
+    "why": "Regulatory pressure on a major exchange fuels broader market caution.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796731866
+  },
+  {
+    "id": "041a6faf76f2",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+    "summary": "EU formally proposes KuCoin ban under Russia sanctions.\nCommission cites sanctions‑evasion concerns.",
+    "why": "Official sanction proposal reinforces negative regulatory sentiment.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+    "published": 1796731169
+  },
+  {
     "id": "f65b694b2626",
     "direction": "bullish",
     "confidence": 70,
