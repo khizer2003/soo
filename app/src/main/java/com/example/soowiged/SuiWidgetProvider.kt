@@ -6,8 +6,9 @@ import android.appwidget.AppWidgetProvider
 import android.content.Context
 import android.content.Intent
 import android.widget.RemoteViews
-import androidx.work.ExistingPeriodicWorkPolicy
+import androidx.work.ExistingWorkPolicy
 import androidx.work.OneTimeWorkRequestBuilder
+import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import java.util.concurrent.TimeUnit
@@ -22,38 +23,33 @@ class SuiWidgetProvider : AppWidgetProvider() {
         for (id in appWidgetIds) {
             val views = RemoteViews(context.packageName, R.layout.widget_layout)
 
-            // Widget par tap karne se turant refresh
+            // Tap on the widget refreshes it right away.
             val intent = Intent(context, SuiWidgetProvider::class.java).apply {
                 action = ACTION_REFRESH
             }
             val pendingIntent = PendingIntent.getBroadcast(
                 context,
-                0,
+                id,
                 intent,
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
             )
             views.setOnClickPendingIntent(R.id.chart_image, pendingIntent)
 
-            appWidgetManager.updateAppWidget(id, views)
+            // partiallyUpdate keeps the chart picture that is already showing.
+            appWidgetManager.partiallyUpdateAppWidget(id, views)
         }
 
-        // Ek baar abhi chart banao
-        WorkManager.getInstance(context).enqueue(
-            OneTimeWorkRequestBuilder<ChartWorker>().build()
-        )
+        enqueueRefresh(context)
     }
 
     override fun onReceive(context: Context, intent: Intent) {
         super.onReceive(context, intent)
         if (intent.action == ACTION_REFRESH) {
-            WorkManager.getInstance(context).enqueue(
-                OneTimeWorkRequestBuilder<ChartWorker>().build()
-            )
+            enqueueRefresh(context)
         }
     }
 
     override fun onDeleted(context: Context, appWidgetIds: IntArray) {
-        // Delete hue widget ka saved coin hata do
         val prefs = context.getSharedPreferences("widget_prefs", Context.MODE_PRIVATE)
         val editor = prefs.edit()
         for (id in appWidgetIds) {
@@ -74,6 +70,16 @@ class SuiWidgetProvider : AppWidgetProvider() {
 
     override fun onDisabled(context: Context) {
         WorkManager.getInstance(context).cancelUniqueWork("sui_chart_refresh")
+    }
+
+    // One refresh at a time: extra requests while one is waiting are dropped,
+    // so repeated taps or updates do not make the widget redraw again and again.
+    private fun enqueueRefresh(context: Context) {
+        WorkManager.getInstance(context).enqueueUniqueWork(
+            "widget_refresh_now",
+            ExistingWorkPolicy.KEEP,
+            OneTimeWorkRequestBuilder<ChartWorker>().build()
+        )
     }
 
     companion object {
