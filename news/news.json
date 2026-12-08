@@ -1,5 +1,104 @@
 [
   {
+    "id": "f65b694b2626",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+    "summary": "Developers propose a new security upgrade.\nMarket worries about cryptography ease.",
+    "why": "A security upgrade addresses quantum‑cryptography fears, reassuring investors and supporting BTC price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+    "published": 1796693228
+  },
+  {
+    "id": "70795751067d",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+    "summary": "Tornado Cash loses $44M after Ethereum cryptography warning.\nDeFi confidence shaken.",
+    "why": "Large loss highlights vulnerability of privacy tools, spreading fear across crypto markets.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796691461
+  },
+  {
+    "id": "ca0230124284",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+    "summary": "Senate moves toward confirming new SEC/CFTC commissioners.\nPotentially crypto‑friendly leadership.",
+    "why": "A favorable regulator slate could ease future compliance pressure, lifting major coins.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+    "published": 1796685700
+  },
+  {
+    "id": "786501e731fe",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+    "summary": "Dormant BTC worth $714M moves to active wallets.\nSupply may hit exchanges soon.",
+    "why": "Reactivation of large dormant holdings raises sell‑pressure risk for Bitcoin.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+    "published": 1796682663
+  },
+  {
+    "id": "4e62288309d7",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+    "summary": "Bitcoin rebounds as investors weigh quantum risk and Fed decision.\nRisk appetite improves.",
+    "why": "Positive Fed outlook combined with confidence in quantum defenses lifts BTC sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796678508
+  },
+  {
+    "id": "4326f6cf19cb",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+    "summary": "Fed likely to raise rates again.\nHigher rates pressure risk assets.",
+    "why": "Tightening monetary policy reduces appetite for speculative assets like crypto.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "1 week",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+    "published": 1796676139
+  },
+  {
     "id": "0be198537384",
     "direction": "bullish",
     "confidence": 70,
@@ -717,22 +816,5 @@
     "source": "CNBC Markets",
     "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
     "published": 1796173827
-  },
-  {
-    "id": "4585632dfb7f",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-    "summary": "S&P 500 enters correction; debate on recession risk.\nEquity pullback pressures risk assets.",
-    "why": "A broad market correction often leads investors to flee crypto, lowering demand.",
-    "coins": [
-      "BTC",
-      "ADA",
-      "DOGE"
-    ],
-    "duration": "3 days",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-    "published": 1795785716
   }
 ]
