@@ -1,5 +1,33 @@
 [
   {
+    "id": "a8f525516c1b",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+    "summary": "Bitcoin realized price fell for a month before crashing to $40.8K.\nPrice weakness may trigger sell pressure.",
+    "why": "A sharp price drop is medium‑impact news for BTC and can drive short‑term bearish sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796814316
+  },
+  {
+    "id": "1c3c913ace29",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "summary": "Houthi projectile hits Riyadh skyscraper, injuring at least 13.\nEscalation in Middle‑East conflict.",
+    "why": "Major war escalation creates risk‑off sentiment, typically bearish for risk assets like crypto.",
+    "coins": [],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+    "published": 1796812422
+  },
+  {
     "id": "6ae8a85396b2",
     "direction": "bearish",
     "confidence": 60,
