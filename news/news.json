@@ -1,5 +1,120 @@
 [
   {
+    "id": "d029dc702a9b",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
+    "summary": "NYSE selects Clear Street for tokenized stock trades.\nCompetes with Nasdaq, using Avalanche settlement.",
+    "why": "Shows growing institutional interest in tokenized assets, boosting confidence in crypto infrastructure.",
+    "coins": [
+      "UNI",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
+    "published": 1796916032
+  },
+  {
+    "id": "57fba2c93831",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
+    "summary": "Bitwise CIO sees path to new crypto highs.\nBitcoin‑Christmas‑crash bets are receding.",
+    "why": "Positive sentiment from a respected asset manager can lift BTC expectations.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+    "published": 1796914873
+  },
+  {
+    "id": "ab20418a8d5b",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
+    "summary": "Bybit plans 2027 quantum‑resistant security upgrade.\nTargets future quantum attacks.",
+    "why": "Addresses long‑term security concerns, reassuring investors in BTC and security‑focused tokens.",
+    "coins": [
+      "BTC",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
+    "published": 1796914454
+  },
+  {
+    "id": "a1f46ae56914",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+    "summary": "Fed hikes rates 25 bps and issues hawkish forward guidance.\nRisk assets face pressure.",
+    "why": "Higher rates reduce appetite for speculative assets like cryptocurrencies.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "ADA",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+    "published": 1796911900
+  },
+  {
+    "id": "4e58a7fc00be",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
+    "summary": "Nasdaq’s tokenized stock market targets 2027 launch.\nBNY and Kraken parent onboard.",
+    "why": "Signals mainstream acceptance of tokenized securities, supporting broader crypto optimism.",
+    "coins": [
+      "UNI",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+    "published": 1796910911
+  },
+  {
+    "id": "835883d91694",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "summary": "Putin declares east Ukraine conquest ‘inevitable.’\nWar likely to continue.",
+    "why": "Escalating conflict raises geopolitical risk, prompting risk‑off sentiment in crypto.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+    "published": 1796910290
+  },
+  {
+    "id": "0599d3a6e6e5",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+    "summary": "BitGo launches AI‑assisted security service for crypto firms.\nCombines AI with expert review.",
+    "why": "Improved security tooling can increase institutional confidence in crypto assets.",
+    "coins": [
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+    "published": 1796907679
+  },
+  {
     "id": "160b50cf8ffe",
     "direction": "bearish",
     "confidence": 80,
