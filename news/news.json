@@ -1,5 +1,146 @@
 [
   {
+    "id": "160b50cf8ffe",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+    "summary": "Anthropic reveals a massive elliptic‑curve attack.\nPotential losses could reach billions of dollars.",
+    "why": "A serious cryptographic break threatens ECC‑based assets, shaking confidence in BTC, XRP, ADA, LINK, DOT and other major coins.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "LINK",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796864604
+  },
+  {
+    "id": "39b4ab28736b",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Broadridge pilots stock tokenization for employee shareholders",
+    "summary": "Broadridge pilots tokenized stock shares for employees.\nShows growing institutional interest in tokenization.",
+    "why": "Tokenization pilots signal broader adoption of blockchain assets, lifting sentiment for DeFi platforms like UNI and infrastructure tokens such as LINK and DOT.",
+    "coins": [
+      "UNI",
+      "LINK",
+      "DOT"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796857825
+  },
+  {
+    "id": "06cf5030c3ec",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+    "summary": "Gundlach warns of credit deterioration as the Fed hints at more hikes.\nHigher rates pressure risk assets.",
+    "why": "Tighter monetary policy reduces liquidity for speculative assets, pulling BTC, DOGE, ADA and DOT lower.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+    "published": 1796855466
+  },
+  {
+    "id": "dcea8825f808",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+    "summary": "Fed Governor Warsh stays hawkish despite inflation relief.\nMarkets price another rate increase.",
+    "why": "A hawkish stance keeps borrowing costs high, weighing on crypto risk appetite, especially BTC, DOGE and ADA.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "ADA"
+    ],
+    "duration": "5 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796855017
+  },
+  {
+    "id": "a146ec753bc3",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+    "summary": "Sen. Lummis proposes ETF protections amid quantum‑threat worries.\nAims to safeguard crypto investors.",
+    "why": "Regulatory clarity for crypto ETFs can boost inflows into BTC and related tokens like LINK and UNI.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "UNI"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+    "published": 1796854842
+  },
+  {
+    "id": "f3890316aa04",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "summary": "Fed delivers a 0.25% rate hike; Warsh’s press conference highlights tightening.\nCrypto markets react negatively.",
+    "why": "Higher rates diminish risk‑on flows, pushing BTC, DOGE and ADA lower.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+    "published": 1796854257
+  },
+  {
+    "id": "020351f28ad7",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+    "summary": "Fed Chair says AI gains won’t stop further rate hikes.\nMonetary tightening stays on the agenda.",
+    "why": "Continued rate hikes suppress liquidity for BTC, DOGE and ADA.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+    "published": 1796852162
+  },
+  {
+    "id": "75233cfbecaf",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "summary": "Fed hikes rates and signals more rises in 2027 after Trump’s criticism.\nCrypto markets slide.",
+    "why": "Higher rates and political friction create a bearish backdrop for BTC, DOGE, ADA and DOT.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+    "published": 1796850157
+  },
+  {
     "id": "a8f525516c1b",
     "direction": "bearish",
     "confidence": 70,
