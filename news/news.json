@@ -1,5 +1,144 @@
 [
   {
+    "id": "2eae5c57ab9e",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+    "summary": "Goldman cancels its Bitcoin income ETF before launch.\nPotential loss of institutional demand.",
+    "why": "ETF cancellation removes a major avenue for retail and institutional exposure, hurting BTC sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
+    "published": 1796969206
+  },
+  {
+    "id": "3e5531334c5a",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+    "summary": "Washington judge rules Coinbase staking is not a security.\nLegal clarity for staking services.",
+    "why": "Regulatory win reduces uncertainty for DeFi and staking platforms, boosting confidence in related tokens.",
+    "coins": [
+      "UNI",
+      "LINK",
+      "DOGE"
+    ],
+    "duration": "5 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+    "published": 1796968820
+  },
+  {
+    "id": "1679beba0ab0",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+    "summary": "Bitcoin slides 5% to $46,700 as AI‑related fears hit Asian tech stocks.\nRisk aversion spreads to crypto.",
+    "why": "AI security concerns trigger broader market sell‑off, pulling BTC lower.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+    "published": 1796968237
+  },
+  {
+    "id": "9de0c79fef3a",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+    "summary": "Bitcoin long liquidations approach $10 bn; a dormant whale moves $28 m.\nLarge unwind pressure on BTC.",
+    "why": "Massive liquidations signal short‑term downward pressure on Bitcoin price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "12 hours",
+    "source": "The Block",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+    "published": 1796967300
+  },
+  {
+    "id": "7bb540961a0f",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+    "summary": "Japan's SBI reports $100 m paper loss on XRP treasury firm Evernorth.\nDirect hit to XRP confidence.",
+    "why": "Loss tied to XRP holdings raises concerns over the token’s custodial risk.",
+    "coins": [
+      "XRP"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
+    "published": 1796967100
+  },
+  {
+    "id": "64eef16bb00f",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
+    "summary": "KuCoin says EU sanctions plan is confusing and unheard.\nRegulatory uncertainty for exchanges.",
+    "why": "Potential sanctions create fear of restricted access, dampening market sentiment.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
+    "published": 1796965754
+  },
+  {
+    "id": "b6da69ea29db",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+    "summary": "Ledger users urged to move funds from older wallets after theft reports.\nSecurity scare for hardware wallets.",
+    "why": "Fear of compromised hardware wallets can trigger short‑term BTC sell‑off.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
+    "published": 1796965726
+  },
+  {
+    "id": "c82b04388a87",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+    "summary": "Anthropic warns it may be unable to stop AI from self‑deployment.\nAI existential risk highlighted.",
+    "why": "Heightened AI risk perception can increase risk‑off sentiment across crypto.",
+    "coins": [
+      "BTC",
+      "ADA"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796961083
+  },
+  {
+    "id": "50314e2b8bd8",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+    "summary": "Bitcoin developer issues urgent warning on older Ledger devices (Taproot keys).\nPotential key compromise.",
+    "why": "Security flaw directly threatens BTC holders, prompting sell pressure.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "4 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+    "published": 1796958402
+  },
+  {
     "id": "d029dc702a9b",
     "direction": "bullish",
     "confidence": 60,
