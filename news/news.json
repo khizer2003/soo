@@ -1,5 +1,137 @@
 [
   {
+    "id": "731658605757",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+    "summary": "AI models spot bugs in crypto code.\nPotential for attackers to exploit weaknesses first.",
+    "why": "High‑impact AI security warning raises vulnerability concerns across blockchain protocols.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "LINK"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+    "published": 1797087663
+  },
+  {
+    "id": "ec92867493f1",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "A 'Darwinian market' is coming, and Fed is the reason",
+    "summary": "Fed policy drives a 'Darwinian' market outlook.\nTightening expectations pressure risk assets.",
+    "why": "Federal Reserve actions are a top‑tier driver of crypto sentiment, likely dragging prices lower.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+    "published": 1797087600
+  },
+  {
+    "id": "3c0bb6b400c7",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+    "summary": "Bitcoin rallies toward $48,000.\nEnds a nine‑week slide with fresh buying.",
+    "why": "Positive price momentum for the flagship coin lifts overall market optimism.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+    "published": 1797082680
+  },
+  {
+    "id": "643d33767eb1",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "summary": "Escalating conflict in Gaza.\nGeopolitical tension dampens risk appetite.",
+    "why": "War‑related risk-off sentiment typically hurts crypto and other high‑volatility assets.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "ADA"
+    ],
+    "duration": "4 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+    "published": 1797079479
+  },
+  {
+    "id": "a08eae00aa3f",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+    "summary": "Coinbase CEO says crypto will be AI's preferred currency.\nSignals mainstream adoption potential.",
+    "why": "Executive endorsement boosts confidence in crypto’s role in emerging AI ecosystems.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797076920
+  },
+  {
+    "id": "57bfb2d4f0c6",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+    "summary": "ECB explores a digital euro with ‘crypto‑agility.’\nPotential bridge between fiat and crypto tech.",
+    "why": "Central bank interest in crypto‑friendly designs can legitimize the sector.",
+    "coins": [
+      "ETH",
+      "LINK",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797057840
+  },
+  {
+    "id": "57f22cae2e4d",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+    "summary": "Ledger flags Bitcoin app flaw; BitGo warns of Satoshi dump.\nSecurity concerns resurface for BTC holders.",
+    "why": "Technical vulnerability and dump fears can spur short‑term selling.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+    "published": 1797054000
+  },
+  {
+    "id": "d17c3e5238fc",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "Senate passes funding bill to avert US government shutdown",
+    "summary": "US Senate passes funding bill, averting shutdown.\nReduces fiscal uncertainty for investors.",
+    "why": "Political stability supports risk‑on assets, including crypto.",
+    "coins": [
+      "BTC",
+      "ETH"
+    ],
+    "duration": "4 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+    "published": 1797047654
+  },
+  {
     "id": "e4c5634cc2df",
     "direction": "bearish",
     "confidence": 65,
@@ -256,6 +388,117 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
     "published": 1797003564
+  },
+  {
+    "id": "36bd2e0bd1c9",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
+    "summary": "Lawmakers criticize Nvidia CEO after AI hearing.\nConcerns over AI hardware control affect mining sector.",
+    "why": "Potential restrictions on GPU supply could hurt mining‑heavy coins.",
+    "coins": [
+      "ETH",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
+    "published": 1796997750
+  },
+  {
+    "id": "e911efe0f089",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+    "summary": "Crypto races to post‑quantum security.\nQuantum threats loom over current cryptography.",
+    "why": "Heightened security worries may prompt risk‑off behavior.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "LINK"
+    ],
+    "duration": "4 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+    "published": 1796996024
+  },
+  {
+    "id": "2495667aa7c9",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+    "summary": "Robinhood event contracts jump 117% as crypto volume halves.\nTrading activity shows weakening interest.",
+    "why": "Falling volume signals reduced market participation, pressuring prices.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796994900
+  },
+  {
+    "id": "843566c2872a",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+    "summary": "Ledger urges Taproot users to move funds due to app flaw.\nImmediate security alert for Bitcoin holders.",
+    "why": "Urgent migration advice can trigger panic selling of affected assets.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "12 hours",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+    "published": 1796994897
+  },
+  {
+    "id": "72db7b38f340",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
+    "summary": "Bitcoin trades 33% below long‑term trend.\nBroader assets underperform as well.",
+    "why": "Significant underperformance fuels bearish sentiment across the sector.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
+    "published": 1796991338
+  },
+  {
+    "id": "213a0a453c90",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+    "summary": "Ledger confirms Taproot flaw was patched in November.\nSecurity issue resolved for Bitcoin users.",
+    "why": "Fixing a known vulnerability restores confidence in BTC infrastructure.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1796989928
+  },
+  {
+    "id": "447ae7d6df58",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+    "summary": "Baltimore sues two Bitcoin ATM firms.\nRegulatory crackdown on crypto kiosks intensifies.",
+    "why": "Legal actions against ATM operators could limit BTC accessibility.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+    "published": 1796988915
   },
   {
     "id": "2eae5c57ab9e",
