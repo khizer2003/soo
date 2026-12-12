@@ -1,5 +1,263 @@
 [
   {
+    "id": "e4c5634cc2df",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+    "summary": "AI funding drains crypto venture capital. Venture faces 2027 reckoning.",
+    "why": "Reduced funding hurts crypto startups, dampening sector sentiment.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+    "published": 1797032281
+  },
+  {
+    "id": "3dfbfbccc3f8",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "summary": "Zelensky condemns Russian strike killing civilians. Escalating conflict.",
+    "why": "Heightened war risk prompts risk‑off behavior, hurting crypto demand.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "published": 1797027716
+  },
+  {
+    "id": "252296432e4e",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "summary": "Ukraine and Russia discuss Trump‑backed ceasefire proposals.",
+    "why": "Potential de‑escalation improves risk appetite, supporting crypto prices.",
+    "coins": [
+      "BTC",
+      "DOT"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "published": 1797026896
+  },
+  {
+    "id": "10a491d9d3a0",
+    "direction": "bearish",
+    "confidence": 90,
+    "title": "US lawmaker moves to block CFTC’s prediction market framework",
+    "summary": "US lawmaker seeks to block CFTC prediction‑market framework.",
+    "why": "Regulatory roadblock limits crypto derivatives, reducing market liquidity.",
+    "coins": [
+      "BTC",
+      "UNI",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797025945
+  },
+  {
+    "id": "70788856171f",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+    "summary": "Mesh acquires Aurex, taps Brazil's Pix network for crypto payments.",
+    "why": "Expansion into Brazil boosts adoption and transaction volume for crypto.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797024758
+  },
+  {
+    "id": "d396ec3181fe",
+    "direction": "bearish",
+    "confidence": 88,
+    "title": "Ledger finds 7 more apps affected by private key vulnerability",
+    "summary": "Ledger reports seven more apps vulnerable to private‑key flaw.",
+    "why": "Security vulnerability erodes confidence in hardware wallets, pressuring prices.",
+    "coins": [
+      "BTC",
+      "ETH"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797019179
+  },
+  {
+    "id": "ee91de3bf8fb",
+    "direction": "bearish",
+    "confidence": 92,
+    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+    "summary": "Fed’s Goolsbee warns inflation worsening; Waller pushes for more rate hikes.",
+    "why": "Higher‑for‑longer rates hurt risk assets, including crypto.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+    "published": 1797018722
+  },
+  {
+    "id": "c38ecd1c9ed7",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+    "summary": "AI agents mainstream in 2026 but crypto usage stays limited to micropayments.",
+    "why": "Signals limited crypto integration with booming AI, dampening growth expectations.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+    "published": 1797017393
+  },
+  {
+    "id": "d5505904c984",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+    "summary": "BitGo CEO says Bitcoin would recover quickly if Satoshi’s coins were dumped.",
+    "why": "Confidence in Bitcoin’s resilience supports bullish sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+    "published": 1797014361
+  },
+  {
+    "id": "26d49d0ab5dd",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+    "summary": "Goldman Sachs withdraws Bitcoin Premium Income ETF after NEOS acquisition.",
+    "why": "Loss of a major institutional product reduces demand and credibility.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+    "published": 1797011482
+  },
+  {
+    "id": "bee21e5d4f29",
+    "direction": "bullish",
+    "confidence": 78,
+    "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+    "summary": "Bitcoin eyes $45K as oil prices tumble and tech stocks rebound.",
+    "why": "Positive macro backdrop and risk‑on sentiment lift Bitcoin price expectations.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797011024
+  },
+  {
+    "id": "175d3c958dc7",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+    "summary": "Goldman Sachs scraps Bitcoin income ETF amid strategic changes.",
+    "why": "Further erosion of institutional Bitcoin products hurts market confidence.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797008744
+  },
+  {
+    "id": "d7e4c3443167",
+    "direction": "bearish",
+    "confidence": 88,
+    "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+    "summary": "Bitcoin miners face revenue squeeze as hashprice drops 63% below 2022 lows.",
+    "why": "Reduced miner profitability can lead to sell pressure on BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+    "published": 1797008411
+  },
+  {
+    "id": "b2e71a1bd232",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+    "summary": "Car bomb in Kyiv kills military chiefs, raising security concerns.",
+    "why": "Escalating conflict in Ukraine fuels risk‑off sentiment across assets.",
+    "coins": [
+      "BTC",
+      "XRP"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+    "published": 1797007428
+  },
+  {
+    "id": "cbd68e802969",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
+    "summary": "Kraken owner Payward offered $2 B to acquire FalconX.",
+    "why": "Potential consolidation strengthens crypto liquidity and institutional infrastructure.",
+    "coins": [
+      "BTC",
+      "UNI",
+      "LINK"
+    ],
+    "duration": "2 weeks",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
+    "published": 1797004980
+  },
+  {
+    "id": "6772fcfa7dc7",
+    "direction": "bearish",
+    "confidence": 90,
+    "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+    "summary": "TD Cowen cuts 2027 Bitcoin forecast to $104K after quantum‑selloff concerns.",
+    "why": "Lower price target and treasury cuts signal reduced institutional confidence.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+    "published": 1797003564
+  },
+  {
     "id": "2eae5c57ab9e",
     "direction": "bearish",
     "confidence": 85,
@@ -1495,21 +1753,5 @@
     "source": "CNBC Markets",
     "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
     "published": 1796299201
-  },
-  {
-    "id": "7f2ed0b99ea6",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "summary": "Warren Buffett passes away at 96.\nMarkets react to the loss of a legendary investor.",
-    "why": "Risk‑off sentiment after Buffett’s death can depress crypto assets seen as speculative.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "published": 1796173827
   }
 ]
