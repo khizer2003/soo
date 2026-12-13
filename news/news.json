@@ -1,5 +1,140 @@
 [
   {
+    "id": "c3cf63baa9e6",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+    "summary": "Michael Saylor hints at another BTC purchase.\nStrategy’s STRC buybacks exceed $2 bn this quarter.",
+    "why": "Major Bitcoin advocate increasing exposure signals confidence, boosting BTC sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+    "published": 1797191359
+  },
+  {
+    "id": "d38864851f6e",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+    "summary": "Kalshi asks SCOTUS to delay involvement.\nPotential crypto‑related litigation looms.",
+    "why": "Regulatory uncertainty at the Supreme Court level can weigh on the whole crypto market.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "UNI",
+      "ADA",
+      "LINK",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+    "published": 1797190200
+  },
+  {
+    "id": "ecee20dd3c6e",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+    "summary": "Bitcoin security scare raises tokenized‑stock concerns.\nWall Street questions BTC safety.",
+    "why": "Security doubts can trigger short‑term sell‑offs in BTC and related assets.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+    "published": 1797183131
+  },
+  {
+    "id": "d0e4a9963b43",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+    "summary": "Sanctioned Russian firm swaps cash for $10 bn USDT.\nLarge illicit USDT flow uncovered.",
+    "why": "Highlights regulatory scrutiny on stablecoins, potentially dampening market confidence.",
+    "coins": [
+      "USDT",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+    "published": 1797181302
+  },
+  {
+    "id": "a04528a01fc5",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+    "summary": "Rare Bitcoin collectibles tied to $30 m transfers.\nQuantum‑computing debate resurfaces.",
+    "why": "Quantum‑security fears can spur short‑term BTC sell pressure.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 weeks",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+    "published": 1797175877
+  },
+  {
+    "id": "39e4c32e8032",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+    "summary": "Ethereum staking waitlist flips to exit mode.\n25‑day queue now a drain.",
+    "why": "Staking withdrawals pressure ETH price and may affect related DeFi tokens.",
+    "coins": [
+      "ETH",
+      "UNI",
+      "LINK"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+    "published": 1797175782
+  },
+  {
+    "id": "3ed2048fe452",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+    "summary": "Australian PM to discuss cyber‑attacks with AI chiefs at G‑20.\nBlockchains highlighted in talks.",
+    "why": "High‑profile cyber‑security concerns can raise risk aversion toward crypto assets.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797156660
+  },
+  {
+    "id": "1a5982212973",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+    "summary": "Hylo offers 10% bounty after $9.86 m Solana exploit.\nFunds recovery effort launched.",
+    "why": "Major hack on Solana erodes confidence, spilling over to broader crypto sentiment.",
+    "coins": [
+      "SOL",
+      "BTC",
+      "ETH"
+    ],
+    "duration": "5 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797145620
+  },
+  {
     "id": "80393e452c00",
     "direction": "bearish",
     "confidence": 85,
@@ -2063,51 +2198,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
     "published": 1796411759
-  },
-  {
-    "id": "cf18f35d8e1e",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-    "summary": "Gold spikes 3% while Bitcoin falls.\nInvestors react to fresh encryption‑risk warnings.",
-    "why": "Safe‑haven gold rally pulls capital from risk assets like Bitcoin.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "12 hours",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-    "published": 1796328293
-  },
-  {
-    "id": "a0a476ae8ca1",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-    "summary": "CFTC moves to curb prediction‑market incentives.\nRegulators tighten marketing practices.",
-    "why": "Tighter oversight on DeFi‑style prediction markets could hurt platforms using UNI and LINK.",
-    "coins": [
-      "UNI",
-      "LINK"
-    ],
-    "duration": "4 days",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-    "published": 1796324911
-  },
-  {
-    "id": "7ba0a455da55",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-    "summary": "Analysis links Bitcoin’s bear market to AI capital competition.\nWall Street focus shifts toward AI projects.",
-    "why": "Investors may reallocate funds from Bitcoin to AI‑related assets, pressuring BTC price.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 day",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-    "published": 1796299201
   }
 ]
