@@ -1,5 +1,130 @@
 [
   {
+    "id": "4602e1a3ce41",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Burnham will call out Putin if he joins G20 via video",
+    "summary": "UK PM Burnham says he'll demand a ceasefire if Putin joins the G20.\nGeopolitical tension could spike risk‑off sentiment.",
+    "why": "Escalation of the Ukraine war raises global risk, prompting investors to flee volatile assets like crypto.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "4 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+    "published": 1797239749
+  },
+  {
+    "id": "b69ad7383295",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
+    "summary": "AI‑chip debt tops $232 bn as tech stocks tumble.\nWeak tech sentiment drags risk assets.",
+    "why": "A slump in tech equities reduces appetite for speculative crypto investments.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "LINK"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
+    "published": 1797239698
+  },
+  {
+    "id": "7d2f4713856a",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+    "summary": "Crypto app Bamboo enters voluntary administration and freezes withdrawals.\n$18.4 M of user funds are at risk.",
+    "why": "Exchange failures erode trust and can trigger sell‑offs across the market.",
+    "coins": [
+      "BTC",
+      "UNI",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+    "published": 1797236282
+  },
+  {
+    "id": "d7e7016b22b4",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+    "summary": "Bitcoin ETFs attract $571 M of inflows, strongest in seven weeks.\nInstitutional money flows back into BTC.",
+    "why": "ETF inflows signal growing institutional confidence, supporting price gains.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797233762
+  },
+  {
+    "id": "264199176548",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+    "summary": "South Korea's Kbank partners with SBI to launch a stablecoin remittance system.\nRemittance times could drop to minutes.",
+    "why": "Improved cross‑border crypto use boosts demand for utility tokens like LINK and ADA.",
+    "coins": [
+      "LINK",
+      "ADA"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+    "published": 1797233187
+  },
+  {
+    "id": "ae86ed0e64f6",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+    "summary": "Nigeria listed as the world's second‑deadliest conflict nation.\nViolence raises concerns ahead of 2027 elections.",
+    "why": "Heightened geopolitical risk pushes investors toward safe‑haven assets, hurting crypto.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "4 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+    "published": 1797230281
+  },
+  {
+    "id": "7ca2ca694d4f",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+    "summary": "Bitcoin's 'SHRINCS' quantum plan may weaken wallet security, warns a CEO.\nQuantum‑computing concerns surface.",
+    "why": "Security doubts can deter investors and trigger short‑term sell‑offs.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+    "published": 1797225373
+  },
+  {
+    "id": "f0d89179c24f",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+    "summary": "Bitcoin OG wallet moves $186 M of BTC after six years dormant.\nLarge outflow could signal upcoming selling.",
+    "why": "Significant supply entering the market may pressure prices downward.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+    "published": 1797222877
+  },
+  {
     "id": "c3cf63baa9e6",
     "direction": "bullish",
     "confidence": 70,
