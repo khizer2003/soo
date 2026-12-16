@@ -1,5 +1,130 @@
 [
   {
+    "id": "8da0b5ded291",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "summary": "Largest Ukraine‑Russia prisoner swap signals de‑escalation.\nRisk‑off sentiment may lift crypto assets.",
+    "why": "War risk reduction is a high‑impact macro factor that eases investor fear, benefiting BTC as a risk asset.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+    "published": 1797427003
+  },
+  {
+    "id": "31ce8bbb6cd9",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
+    "summary": "Turkey arrests individuals promoting crypto prediction markets.\nFirst known crackdown of its kind.",
+    "why": "Regulatory action is a high‑weight factor that can dampen sentiment across crypto, especially speculative tokens.",
+    "coins": [
+      "DOGE",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
+    "published": 1797426809
+  },
+  {
+    "id": "47f434fb7e53",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+    "summary": "Coinbase adds BlackRock iShares ETFs to Base.\nAllows non‑US investors 24/7 tokenized fund access.",
+    "why": "Institutional exposure via tokenized ETFs is a medium‑high catalyst for BTC and for WisdomTree’s token (WIF).",
+    "coins": [
+      "BTC",
+      "WIF"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+    "published": 1797426062
+  },
+  {
+    "id": "4c538d194794",
+    "direction": "bullish",
+    "confidence": 78,
+    "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+    "summary": "BlackRock expands iShares reach with Coinbase tokenized funds.\nFurther bridges traditional finance and crypto.",
+    "why": "Regulatory‑friendly tokenized products boost confidence in crypto as an asset class.",
+    "coins": [
+      "BTC",
+      "WIF"
+    ],
+    "duration": "4 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+    "published": 1797426000
+  },
+  {
+    "id": "7452690969ee",
+    "direction": "bullish",
+    "confidence": 78,
+    "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
+    "summary": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs on Base.\n24/7 trading for global investors.",
+    "why": "Same institutional tailwind as above, reinforcing bullish pressure on BTC and WIF.",
+    "coins": [
+      "BTC",
+      "WIF"
+    ],
+    "duration": "4 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+    "published": 1797426000
+  },
+  {
+    "id": "274135988638",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Live updates: Bitcoin set to re-test lows as stocks and dollar surge",
+    "summary": "Bitcoin set to retest lows as stocks and the dollar surge.\nRisk‑on assets under pressure.",
+    "why": "High‑weight macro move (strong dollar, equity rally) typically drags BTC lower.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
+    "published": 1797422463
+  },
+  {
+    "id": "a510d3afb51f",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+    "summary": "Curve Finance integrates Chainlink into Block Oracle.\n2‑of‑3 setup with LayerZero for reliability.",
+    "why": "Direct adoption of Chainlink boosts its utility and price prospects.",
+    "coins": [
+      "LINK"
+    ],
+    "duration": "5 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+    "published": 1797418800
+  },
+  {
+    "id": "9326c2c60809",
+    "direction": "bearish",
+    "confidence": 78,
+    "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+    "summary": "Century‑old Wall Street signal flashes red as US rates rise.\nMay signal deeper market slide.",
+    "why": "Higher rates are a high‑weight negative for risk assets, including BTC.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
+    "published": 1797417946
+  },
+  {
     "id": "effd01119a75",
     "direction": "bearish",
     "confidence": 60,
@@ -2243,20 +2368,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1796565600
-  },
-  {
-    "id": "6070336a9b4a",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-    "summary": "AI firms say cryptography flaws aren't immediate threats.\nBitcoin holders lose $9 B in two days.",
-    "why": "Large short‑term losses reflect market fear over security issues.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "source": "Decrypt",
-    "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-    "published": 1796557078
   }
 ]
