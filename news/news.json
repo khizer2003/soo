@@ -1,5 +1,119 @@
 [
   {
+    "id": "b0f33aea75a6",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+    "summary": "Schwab strategist says AI economics could revive Bitcoin mining.\nLower AI compute costs may improve miner margins.",
+    "why": "A positive outlook for mining profitability supports BTC price and network security.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797457486
+  },
+  {
+    "id": "6365fb26394a",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+    "summary": "Commodity markets split as crypto platforms gain 24/7 trading ground.\nMore continuous access could boost crypto liquidity.",
+    "why": "Expanded trading hours attract institutional flow, benefitting major coins.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "DOT"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797455993
+  },
+  {
+    "id": "2d5caa0aa325",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "summary": "Four UN peacekeepers killed by Israeli artillery in Syria.\nEscalating conflict adds risk‑off pressure.",
+    "why": "Major war escalation triggers risk‑off sentiment, hurting risk assets like crypto.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "published": 1797453994
+  },
+  {
+    "id": "4eba8ad21b46",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+    "summary": "Chinese researcher uses OpenAI to find new attack on Bitcoin signatures.\nPotential quantum‑style threat raises security concerns.",
+    "why": "Even theoretical attacks on Bitcoin’s cryptography can spook investors and drive prices down.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 weeks",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+    "published": 1797453363
+  },
+  {
+    "id": "31e389a05003",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "summary": "Banks suffer record losing streak, pushing sector into bear market.\nFlattening yield curve and cyber worries heighten risk‑off mood.",
+    "why": "Banking sector weakness often drags down risk assets, including major cryptocurrencies.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+    "published": 1797449870
+  },
+  {
+    "id": "8109991f2158",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+    "summary": "Robinhood applies for OCC national trust charter to offer crypto custody.\nPotentially expands regulated crypto services.",
+    "why": "A major broker gaining custodial capability can increase institutional inflows into crypto.",
+    "coins": [
+      "BTC",
+      "UNI",
+      "LINK"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+    "published": 1797448902
+  },
+  {
+    "id": "f58ec165d7c7",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+    "summary": "Cathie Wood’s ARK adds $16 M of Coinbase and Circle at one‑year lows.\nETF manager shows confidence in crypto‑linked equities.",
+    "why": "Institutional buying of crypto‑related stocks often lifts sentiment for the underlying assets.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+    "published": 1797448632
+  },
+  {
     "id": "8da0b5ded291",
     "direction": "bullish",
     "confidence": 65,
@@ -2230,143 +2344,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
     "published": 1796596741
-  },
-  {
-    "id": "d07ba741fd09",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-    "summary": "NSA considers restricting AI cryptography research.\nAI models uncovered internet cryptography weaknesses.",
-    "why": "Potential regulatory limits and security concerns could dampen confidence in crypto protocols.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "DOT",
-      "SUI"
-    ],
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-    "published": 1796594001
-  },
-  {
-    "id": "0992935e357a",
-    "direction": "bearish",
-    "confidence": 85,
-    "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
-    "summary": "Vitalik warns Ethereum validator cryptography is weakening.\nElliptic curve math may be compromised.",
-    "why": "Security doubts around Ethereum affect the broader ecosystem and related tokens.",
-    "coins": [
-      "BTC",
-      "ADA",
-      "LINK"
-    ],
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-    "published": 1796588020
-  },
-  {
-    "id": "b5abfee1a731",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-    "summary": "Deep dive into AI‑found cryptography flaws.\nImplications for blockchain security examined.",
-    "why": "Highlights systemic risk that could trigger sell‑offs across crypto assets.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "DOT"
-    ],
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-    "published": 1796585400
-  },
-  {
-    "id": "01b4b0ad16be",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-    "summary": "Ethereum Foundation flags widely used cryptography as weak.\nAdvises Tornado Cash users to withdraw.",
-    "why": "Security alert may cause panic selling of ETH‑related assets and privacy tokens.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-    "published": 1796577284
-  },
-  {
-    "id": "fd8d99601e22",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-    "summary": "Bitcoin VIX spikes past FTX‑collapse peak.\nFear index indicates heightened volatility.",
-    "why": "Rising fear metrics can pressure BTC price lower in the short term.",
-    "coins": [
-      "BTC"
-    ],
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-    "published": 1796574683
-  },
-  {
-    "id": "deae20c9dc7d",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-    "summary": "a16z‑backed project offers quantum‑proof shielding for Bitcoin.\nLaptop‑based solution announced.",
-    "why": "Mitigates a major long‑term risk, boosting investor confidence in BTC.",
-    "coins": [
-      "BTC"
-    ],
-    "source": "Decrypt",
-    "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-    "published": 1796572863
-  },
-  {
-    "id": "892f20d93890",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-    "summary": "Ethereum Foundation warns BN254 curve is insecure.\nTornado Cash users urged to withdraw funds.",
-    "why": "Security flaw could trigger withdrawals and sell pressure on ETH‑linked assets.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "source": "Decrypt",
-    "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-    "published": 1796570300
-  },
-  {
-    "id": "063482e84141",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Payward wins conditional OCC approval for US national trust bank",
-    "summary": "Payward (Crypto.com) gets conditional OCC approval for US trust bank.\nPotentially expands fiat on‑ramps.",
-    "why": "Regulatory win could increase adoption and liquidity for major tokens.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796566080
-  },
-  {
-    "id": "d3f38e37fd9b",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "France’s DeFi liability proposal could leave platforms paying",
-    "summary": "France proposes DeFi liability rules.\nPlatforms may face heavy penalties.",
-    "why": "Regulatory pressure could hurt DeFi tokens and related projects.",
-    "coins": [
-      "UNI",
-      "LINK",
-      "ADA"
-    ],
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796565600
   }
 ]
