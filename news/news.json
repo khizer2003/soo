@@ -1,5 +1,104 @@
 [
   {
+    "id": "4134413dcec6",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+    "summary": "Solana co‑founder says post‑quantum finality is \"pretty easy\" for Q1.\nFull cryptographic upgrade will take longer.",
+    "why": "High‑impact quantum‑security news boosts confidence in blockchain resilience, spilling over to major coins.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+    "published": 1797491787
+  },
+  {
+    "id": "2699f1e7f7c3",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Major privacy coin debuts quantum defenses on its mainnet",
+    "summary": "A major privacy coin launches quantum‑defense features on mainnet.\nThe upgrade aims to protect against future quantum attacks.",
+    "why": "High‑impact quantum‑security development improves overall market sentiment toward crypto safety.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+    "published": 1797484796
+  },
+  {
+    "id": "31037fc9e921",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+    "summary": "Justin Drake urges Tornado Cash users to exit \"over the coming days\".\nThe call follows increased regulatory scrutiny of privacy mixers.",
+    "why": "SEC‑style pressure on a privacy protocol is high‑impact and can trigger broader risk‑off sentiment.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "UNI"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797484469
+  },
+  {
+    "id": "c7f2017b1352",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+    "summary": "Trump claims Ukraine doesn't want a peace deal; Zelensky calls it nonsense.\nThe comment raises geopolitical tension at the G20 summit.",
+    "why": "War‑related statements from a major political figure are high‑impact and can depress risk assets like crypto.",
+    "coins": [
+      "BTC",
+      "DOT"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "published": 1797484435
+  },
+  {
+    "id": "4c98c391535e",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+    "summary": "Nebraska sues Crypto.com and Underdog over alleged illegal sports betting.\nThe state seeks injunctions against the platforms.",
+    "why": "Regulatory action against a major exchange is high‑impact, prompting caution across the market.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "UNI"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+    "published": 1797484161
+  },
+  {
+    "id": "98a430777534",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+    "summary": "BTC holders cut quantum‑exposed supply by 919,000 BTC.\nAI research says breaking Bitcoin's crypto is impractical.",
+    "why": "High‑impact quantum‑security news directly strengthens confidence in Bitcoin's safety.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+    "published": 1797482100
+  },
+  {
     "id": "b701473f5e00",
     "direction": "bullish",
     "confidence": 80,
