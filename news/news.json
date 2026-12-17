@@ -1,5 +1,187 @@
 [
   {
+    "id": "33dbfc2d3fcc",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Kraken parent Payward launches xPO to tokenize shares in private companies",
+    "summary": "Kraken parent launches xPO tokenizing private company shares. First offerings slated for Jan 2027.",
+    "why": "Introduces new crypto‑linked investment products, expanding market use cases.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "UNI"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+    "published": 1797520170
+  },
+  {
+    "id": "10fb4a57f609",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "summary": "Chicago Fed's Goolsbee warns AI could fuel dangerous inflation.",
+    "why": "Fed inflation concerns pressure risk assets, including crypto.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+    "published": 1797517928
+  },
+  {
+    "id": "1797fbe5ac0d",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+    "summary": "Crypto theft hits record $10B in 2026 as AI reshapes threats.",
+    "why": "Heightened security fears could deter investors and lower prices.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ADA"
+    ],
+    "duration": "4 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797516000
+  },
+  {
+    "id": "56c6ec5c54eb",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+    "summary": "Avalanche's Quill adds quantum‑resistant signatures to multisig wallets.",
+    "why": "Improves security, boosting confidence in crypto infrastructure.",
+    "coins": [
+      "ADA",
+      "LINK"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+    "published": 1797516000
+  },
+  {
+    "id": "860a15d4a8d2",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
+    "summary": "Ethereum researchers discover a devastating ECC attack.",
+    "why": "Potential vulnerability in core crypto tech raises risk concerns.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ADA"
+    ],
+    "duration": "5 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+    "published": 1797514300
+  },
+  {
+    "id": "b44c8fe7b0f0",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+    "summary": "Israel's new government pushes 3,000 settler homes, sparking criticism.",
+    "why": "Geopolitical tension can dampen risk appetite across markets.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+    "published": 1797514058
+  },
+  {
+    "id": "e2eae592fe2d",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+    "summary": "Crypto ETFs face uncertain 2027 recovery after massive US outflows.",
+    "why": "ETF withdrawals signal reduced institutional demand, pressuring prices.",
+    "coins": [
+      "BTC",
+      "UNI",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797513197
+  },
+  {
+    "id": "5b0141176c80",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+    "summary": "Kraken's parent promotes tokenization to raise capital without IPOs.",
+    "why": "Expands crypto financing avenues, supporting market growth.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "UNI"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+    "published": 1797512400
+  },
+  {
+    "id": "62a965d5f7e8",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+    "summary": "Memecoins boost growth of tokenized stocks, per Birdeye report.",
+    "why": "Cross‑promotion may lift memecoin demand and overall market sentiment.",
+    "coins": [
+      "DOGE",
+      "UNI"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797512400
+  },
+  {
+    "id": "ce4972b8a289",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+    "summary": "Fireblocks says its tool prevented $500M in potential crypto theft.",
+    "why": "Demonstrates effective security, encouraging investor confidence.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ADA"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797510646
+  },
+  {
+    "id": "10776f9a6e7c",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+    "summary": "Solana co‑founder targets quantum‑resistant block finality for Q1 2027.",
+    "why": "Advances in security tech can improve confidence in blockchain platforms.",
+    "coins": [
+      "ADA",
+      "LINK"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797507551
+  },
+  {
     "id": "4134413dcec6",
     "direction": "bullish",
     "confidence": 70,
@@ -2390,113 +2572,5 @@
     "source": "CNBC Markets",
     "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
     "published": 1796676139
-  },
-  {
-    "id": "0be198537384",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "New 23-hour-a-day Wall Street trading kicks off",
-    "summary": "Wall Street now trades 23 hours a day.\nAsian investors can trade US shares longer.",
-    "why": "Extended US market hours improve liquidity and may lift crypto correlated assets.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-    "published": 1796644604
-  },
-  {
-    "id": "f4fbb51868e1",
-    "direction": "bullish",
-    "confidence": 75,
-    "title": "Live news: bitcoin recovers from weekend rout as Tesla slides after Spacex merger talks end",
-    "summary": "Bitcoin recovers from weekend rout.\nTesla slides after SpaceX merger talks end.",
-    "why": "Price rebound signals short‑term buying pressure on BTC.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 day",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
-    "published": 1796644180
-  },
-  {
-    "id": "ee1eddc04148",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
-    "summary": "Bitcoin bounces after two‑year low.\nAI firms downplay encryption threat.",
-    "why": "Reduced AI security concerns remove a bearish cloud over crypto.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "3 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
-    "published": 1796643710
-  },
-  {
-    "id": "1abc90e88e19",
-    "direction": "bullish",
-    "confidence": 80,
-    "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
-    "summary": "UK sets 2028 target for permanent tokenized securities regime.\nFCA and BoE publish 18 commitments.",
-    "why": "Regulatory clarity boosts tokenized‑asset projects and related tokens.",
-    "coins": [
-      "LINK",
-      "ADA",
-      "UNI"
-    ],
-    "duration": "2 weeks",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
-    "published": 1796643649
-  },
-  {
-    "id": "1ae5f84dbaae",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-    "summary": "Quantum‑exposed Bitcoin supply drops 3.7% as early miner moves $714M.\nPotential quantum risk highlighted.",
-    "why": "Quantum‑related security fears can trigger sell pressure on BTC.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796643508
-  },
-  {
-    "id": "fec7bc8104c2",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
-    "summary": "Smarter Web sells over a quarter of its Bitcoin to repay Coinbase loan.\n805 BTC sold at a discount.",
-    "why": "Large BTC liquidation adds downward pressure on price.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
-    "published": 1796642915
-  },
-  {
-    "id": "80e95d28aec9",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
-    "summary": "Smarter Web cuts Bitcoin treasury by 28% to clear Coinbase debt.\n805 BTC sold.",
-    "why": "Another sizable BTC dump reinforces short‑term bearish sentiment.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
-    "published": 1796641425
   }
 ]
