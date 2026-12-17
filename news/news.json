@@ -1,5 +1,85 @@
 [
   {
+    "id": "e9f085d83028",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+    "summary": "SEC staff memo says DeFi lending isn’t a securities transaction.\nRegulatory clarity for permissionless protocols.",
+    "why": "Reduces legal uncertainty for DeFi platforms, boosting demand for tokens like UNI, ADA and LINK.",
+    "coins": [
+      "UNI",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "2 weeks",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+    "published": 1797533163
+  },
+  {
+    "id": "c9b811bf987b",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Russia, Brazil move to close gaps in crypto regulation",
+    "summary": "Russia and Brazil tighten crypto regulation.\nAuthorities close regulatory gaps.",
+    "why": "Stricter rules in two large economies dampen market sentiment and could limit cross‑border flows.",
+    "coins": [
+      "BTC",
+      "XRP"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797533133
+  },
+  {
+    "id": "77cee5f13857",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+    "summary": "Ondo Perps adopts Chainlink Data Streams for US stock perps.\n24/5 price feeds improve reliability.",
+    "why": "Increases demand for Chainlink’s oracle services, supporting LINK price.",
+    "coins": [
+      "LINK"
+    ],
+    "duration": "5 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+    "published": 1797530702
+  },
+  {
+    "id": "d6d1e386ae6d",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+    "summary": "Bitcoin posts a strong bounce; fear index stays low.\nAnalysts spot a possible double bottom.",
+    "why": "Technical upside suggests short‑term buying pressure on BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+    "published": 1797530518
+  },
+  {
+    "id": "f4ce73a33c72",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+    "summary": "Crypto lobby reshapes Washington strategy after Democratic win.\nPotential for friendlier regulation.",
+    "why": "A more supportive political environment could ease future regulatory pressure on the market.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797527526
+  },
+  {
     "id": "33dbfc2d3fcc",
     "direction": "bullish",
     "confidence": 65,
