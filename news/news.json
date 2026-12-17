@@ -1,5 +1,154 @@
 [
   {
+    "id": "86121e3e56a7",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+    "summary": "Ledger breach exposes wallet customer data.\nScammers could impersonate support staff.",
+    "why": "A security breach at a major hardware wallet provider erodes trust in crypto custodial solutions, prompting short‑term sell pressure.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+    "published": 1797548381
+  },
+  {
+    "id": "8221d1b10864",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+    "summary": "Block to pay nearly $1 B for Cash App AML failures.\nRegulators flag lax anti‑money‑laundering controls.",
+    "why": "Large AML settlement highlights regulatory risk for crypto on mainstream platforms, dampening sentiment.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "XRP"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+    "published": 1797547273
+  },
+  {
+    "id": "4001b117d01c",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+    "summary": "North Korean hackers net $8 B, AI IPOs could affect crypto.\nSecurity concerns dominate headlines.",
+    "why": "A record‑size hack underscores ongoing security vulnerabilities, prompting risk‑off behavior across major coins.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797544948
+  },
+  {
+    "id": "1bfaa533f9c0",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+    "summary": "Block settles $1 B BSA violations.\nFurther proof of AML enforcement on crypto platforms.",
+    "why": "Reinforces regulatory pressure on crypto‑related services, likely to weigh on market sentiment.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "XRP"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+    "published": 1797544022
+  },
+  {
+    "id": "4675f3d12425",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Japan’s megabanks near stablecoin trading approval: Report",
+    "summary": "Japan megabanks near approval to trade stablecoins.\nPotential boost to crypto liquidity in a major market.",
+    "why": "Regulatory green‑light for stablecoin trading can increase demand for BTC and other assets used as collateral.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797540943
+  },
+  {
+    "id": "a640f88f492d",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+    "summary": "UBS launches stablecoin reserve fund, plans tokenized shares for 2027.\nInstitutional entry into crypto assets.",
+    "why": "Major bank participation signals growing acceptance, likely to lift sentiment for BTC and related tokens.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "WIF"
+    ],
+    "duration": "2 weeks",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+    "published": 1797540273
+  },
+  {
+    "id": "78eb458a4935",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
+    "summary": "JPMorgan flags Bitcoin positioning as ‘extremely bearish’ over quantum fears.\nTop bank warns of quantum risk to BTC.",
+    "why": "A leading financial institution’s stark warning on quantum threats can trigger short‑term sell pressure on Bitcoin.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+    "published": 1797538920
+  },
+  {
+    "id": "5a8c08fbb5bf",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+    "summary": "Mercado Bitcoin resumes crypto withdrawals after hack.\nExchange restores access to BTC, ETH, USDT.",
+    "why": "Recovery of a major Latin American exchange restores user confidence and may spur modest buying.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+    "published": 1797537941
+  },
+  {
+    "id": "62f0d174e4c4",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+    "summary": "S&P ranks Ethereum lowest risk for DeFi lending.\nPositive signal for DeFi ecosystem.",
+    "why": "A top rating for Ethereum’s DeFi risk profile benefits related infrastructure tokens, especially LINK and other DeFi assets.",
+    "coins": [
+      "LINK",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797537906
+  },
+  {
     "id": "e9f085d83028",
     "direction": "bullish",
     "confidence": 80,
@@ -2602,55 +2751,5 @@
     "source": "CoinDesk",
     "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
     "published": 1796685700
-  },
-  {
-    "id": "786501e731fe",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-    "summary": "Dormant BTC worth $714M moves to active wallets.\nSupply may hit exchanges soon.",
-    "why": "Reactivation of large dormant holdings raises sell‑pressure risk for Bitcoin.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-    "published": 1796682663
-  },
-  {
-    "id": "4e62288309d7",
-    "direction": "bullish",
-    "confidence": 80,
-    "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-    "summary": "Bitcoin rebounds as investors weigh quantum risk and Fed decision.\nRisk appetite improves.",
-    "why": "Positive Fed outlook combined with confidence in quantum defenses lifts BTC sentiment.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "3 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796678508
-  },
-  {
-    "id": "4326f6cf19cb",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-    "summary": "Fed likely to raise rates again.\nHigher rates pressure risk assets.",
-    "why": "Tightening monetary policy reduces appetite for speculative assets like crypto.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "ADA",
-      "DOGE",
-      "DOT",
-      "SUI"
-    ],
-    "duration": "1 week",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-    "published": 1796676139
   }
 ]
