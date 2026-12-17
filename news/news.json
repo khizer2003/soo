@@ -1,5 +1,75 @@
 [
   {
+    "id": "b701473f5e00",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "SEC staff says certain DeFi lending activities don’t require registration",
+    "summary": "SEC staff says many DeFi lending activities are exempt from registration.\nRegulatory relief for DeFi platforms.",
+    "why": "Reduces compliance costs and uncertainty, encouraging capital inflow into DeFi protocols.",
+    "coins": [
+      "UNI",
+      "ENA",
+      "LINK",
+      "DOT"
+    ],
+    "duration": "5 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797468255
+  },
+  {
+    "id": "c9469de26177",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Robinhood joins crypto firms seeking US national bank charters",
+    "summary": "Robinhood applies for a U.S. national bank charter.\nPotentially bridges crypto and traditional banking.",
+    "why": "A banking charter could bring more fiat on‑ramps and institutional credibility to crypto trading.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797465263
+  },
+  {
+    "id": "c2c802fd376a",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+    "summary": "SEC clarifies certain lending pools are not securities.\nDeFi lending faces fewer regulatory hurdles.",
+    "why": "Provides legal certainty for pool operators, likely spurring new liquidity and token demand.",
+    "coins": [
+      "UNI",
+      "ENA",
+      "LINK",
+      "DOT"
+    ],
+    "duration": "4 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+    "published": 1797460509
+  },
+  {
+    "id": "c1ace0033f7a",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+    "summary": "GPT‑6.3 can infer hidden information from video.\nRaises privacy and security concerns for crypto users.",
+    "why": "AI advances that could compromise anonymity may dampen enthusiasm for privacy‑focused assets.",
+    "coins": [
+      "BTC",
+      "ENA"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+    "published": 1797459302
+  },
+  {
     "id": "b0f33aea75a6",
     "direction": "bullish",
     "confidence": 70,
@@ -112,6 +182,72 @@
     "source": "Decrypt",
     "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
     "published": 1797448632
+  },
+  {
+    "id": "9535da66d684",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+    "summary": "Initia suffers a $3.5 M exploit, third attack in two months.\nContinued security breaches hurt confidence.",
+    "why": "Repeated hacks increase risk perception across the ecosystem, prompting short‑term sell pressure.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "LINK"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+    "published": 1797437223
+  },
+  {
+    "id": "e593ac6fd4b0",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+    "summary": "Bitcoin stalls below $44 k as spot ETF outflows mount.\nDemand doubts surface.",
+    "why": "ETF outflows signal waning institutional appetite, pressuring BTC price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+    "published": 1797434150
+  },
+  {
+    "id": "7558a2b94860",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
+    "summary": "Tokenized funds now usable as DeFi collateral on Injective.\nNew bridge between traditional assets and DeFi.",
+    "why": "Expands collateral options, likely boosting demand for DeFi tokens.",
+    "coins": [
+      "UNI",
+      "LINK",
+      "DOT",
+      "ENA"
+    ],
+    "duration": "5 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+    "published": 1797429600
+  },
+  {
+    "id": "3f15763e5092",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+    "summary": "AI‑generated research claims theoretical break of Bitcoin ECC, impractical now.\nSecurity‑focused headline.",
+    "why": "Even theoretical threats can spook investors, creating short‑term downside pressure.",
+    "coins": [
+      "BTC",
+      "LINK"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+    "published": 1797429346
   },
   {
     "id": "8da0b5ded291",
@@ -2263,86 +2399,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
     "published": 1796641425
-  },
-  {
-    "id": "c63a021f8587",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-    "summary": "NSA considers limiting AI-driven cryptography research.\nPotential crackdown raises security concerns for crypto.",
-    "why": "AI‑powered cryptography could weaken blockchain security; regulatory pressure scares investors.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "ENA"
-    ],
-    "duration": "5 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796605020
-  },
-  {
-    "id": "e9fe5dc3739c",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-    "summary": "China tests succession‑planning for its entrepreneurs. Signals possible slowdown in Chinese growth.",
-    "why": "Uncertainty about China’s economic trajectory can reduce risk appetite, pressuring crypto assets even without direct regulation.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-    "published": 1796604774
-  },
-  {
-    "id": "df89eded4c00",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-    "summary": "EF says Tornado Cash cryptography is no longer trustworthy.\nPrivacy‑mixing services face credibility loss.",
-    "why": "A major privacy mixer being deemed insecure raises systemic security concerns, hurting overall crypto sentiment.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796600971
-  },
-  {
-    "id": "98b5f6632f80",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-    "summary": "AI allegedly uncovers a secret NSA backdoor.\nHodler’s Digest spreads the alarm.",
-    "why": "AI‑driven security scares can trigger short‑term risk aversion across the market.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "1 day",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796599098
-  },
-  {
-    "id": "e3ccafcc320f",
-    "direction": "bullish",
-    "confidence": 75,
-    "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
-    "summary": "Michael Saylor says Bitcoin is quantum‑secure and hints at more buying.\nReassurance on cryptography boosts confidence.",
-    "why": "A high‑profile pro‑BTC voice defending quantum safety can attract new capital.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "3 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
-    "published": 1796596741
   }
 ]
