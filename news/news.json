@@ -1,5 +1,103 @@
 [
   {
+    "id": "2e29e6b23501",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bullish, Equiniti get SEC no-action relief to bridge traditional and digital shares",
+    "summary": "Equiniti receives SEC no‑action relief.\nBridges traditional and digital shares.",
+    "why": "Regulatory goodwill from the SEC boosts confidence in crypto‑linked securities.",
+    "coins": [
+      "BTC",
+      "UNI",
+      "LINK"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+    "published": 1797620953
+  },
+  {
+    "id": "b6c904d1c701",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+    "summary": "Justin Sun and Witkoff clash over USD1 stablecoin.\nSupply down 51% in two months.",
+    "why": "Stablecoin controversy raises doubts about peg reliability, hurting risk‑on sentiment.",
+    "coins": [
+      "DOGE",
+      "ENA"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+    "published": 1797617172
+  },
+  {
+    "id": "10399d654c82",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+    "summary": "Coinbase drops identity‑verification provider after breach.\nCustomer data exposed.",
+    "why": "Security breach at a major exchange fuels fear of further hacks, pressuring prices.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "4 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+    "published": 1797616323
+  },
+  {
+    "id": "a2bdada76828",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+    "summary": "Bitcoin climbs back above $45K as Japan hikes rates.\n31‑year‑high interest rate noted.",
+    "why": "Higher Japanese rates weaken yen, prompting investors toward BTC as a hedge.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797615644
+  },
+  {
+    "id": "8a59c5f6ad86",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "summary": "Fed may scrap the ‘dot plot’ for rate signaling.\nUncertainty around future policy.",
+    "why": "Ambiguity in monetary policy heightens market volatility and risk aversion.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+    "published": 1797613862
+  },
+  {
+    "id": "bc8b3ee6fc20",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+    "summary": "Ethereum devs drop 20 proposals to focus on post‑quantum security.\nPrioritizing network resilience.",
+    "why": "Commitment to future‑proofing strengthens confidence in Ethereum‑based assets.",
+    "coins": [
+      "UNI",
+      "LINK",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+    "published": 1797612835
+  },
+  {
     "id": "2334406d78b0",
     "direction": "bearish",
     "confidence": 80,
