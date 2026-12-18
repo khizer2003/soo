@@ -1,5 +1,58 @@
 [
   {
+    "id": "10de6521433e",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+    "summary": "Coinbase adds retail perpetual futures in Australia. Expands access to crypto derivatives for retail traders.",
+    "why": "More trading products boost volume and signal growing regulatory acceptance, supporting market sentiment.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "UNI"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797558314
+  },
+  {
+    "id": "89217499c244",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+    "summary": "AI tool accelerates hacking attacks on services. Cyber‑security threats intensify across the sector.",
+    "why": "Heightened security fears can trigger sell‑offs as investors worry about potential breaches of crypto platforms.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "published": 1797553968
+  },
+  {
+    "id": "2fdd93ec0603",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+    "summary": "Block hit with $964 M AML penalty. Regulators crack down on crypto‑related financial services.",
+    "why": "Large enforcement action underscores regulatory risk, dampening confidence in crypto‑linked apps and assets.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "5 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797553082
+  },
+  {
     "id": "86121e3e56a7",
     "direction": "bearish",
     "confidence": 70,
@@ -2702,54 +2755,5 @@
     "source": "Decrypt",
     "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
     "published": 1796731169
-  },
-  {
-    "id": "f65b694b2626",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-    "summary": "Developers propose a new security upgrade.\nMarket worries about cryptography ease.",
-    "why": "A security upgrade addresses quantum‑cryptography fears, reassuring investors and supporting BTC price.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-    "published": 1796693228
-  },
-  {
-    "id": "70795751067d",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-    "summary": "Tornado Cash loses $44M after Ethereum cryptography warning.\nDeFi confidence shaken.",
-    "why": "Large loss highlights vulnerability of privacy tools, spreading fear across crypto markets.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 day",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796691461
-  },
-  {
-    "id": "ca0230124284",
-    "direction": "bullish",
-    "confidence": 60,
-    "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-    "summary": "Senate moves toward confirming new SEC/CFTC commissioners.\nPotentially crypto‑friendly leadership.",
-    "why": "A favorable regulator slate could ease future compliance pressure, lifting major coins.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "UNI",
-      "ADA",
-      "LINK"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-    "published": 1796685700
   }
 ]
