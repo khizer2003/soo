@@ -1,5 +1,38 @@
 [
   {
+    "id": "e4437b867419",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+    "summary": "Bitcoin developers revise quantum upgrade after pushback; dormant wallets move $92M.\nSecurity concerns rise over quantum threat.",
+    "why": "Quantum upgrade hints at future vulnerability, shaking confidence in BTC security.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "5 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+    "published": 1797658200
+  },
+  {
+    "id": "5e017d7dd02b",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "summary": "Japan approves major defence spending citing China threat.\nGeopolitical tension may trigger risk‑off sentiment.",
+    "why": "Heightened regional tensions push investors away from volatile assets like crypto.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+    "published": 1797649823
+  },
+  {
     "id": "8768c0e9afb5",
     "direction": "bullish",
     "confidence": 70,
