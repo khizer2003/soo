@@ -1,5 +1,37 @@
 [
   {
+    "id": "f1fba604f216",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "summary": "US plans to ship $6bn in arms to Israel.\nHeightened geopolitical tension.",
+    "why": "War escalation triggers risk‑off sentiment, pushing investors away from volatile assets like crypto.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    "published": 1797707558
+  },
+  {
+    "id": "4bb603b11dec",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+    "summary": "Gala Games bridge hack nets $4.5 million.\nAttack linked to recent Fusionist exploit.",
+    "why": "High‑profile security breach undermines confidence in blockchain bridges and DeFi platforms, pressuring related tokens.",
+    "coins": [
+      "UNI",
+      "LINK",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+    "published": 1797705141
+  },
+  {
     "id": "73dd59f0bcf4",
     "direction": "bearish",
     "confidence": 80,
