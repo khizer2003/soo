@@ -1,5 +1,55 @@
 [
   {
+    "id": "73dd59f0bcf4",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "summary": "Russia accused of attacking three cargo ships in NATO waters.\nEuropean tension rises.",
+    "why": "Escalating war risk triggers risk‑off sentiment; crypto seen as speculative, pushing BTC lower.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "published": 1797700960
+  },
+  {
+    "id": "f3310ff69d83",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "summary": "Ukraine identifies suspect in Kyiv car bomb that killed a senior general.\nConflict intensity grows.",
+    "why": "Further escalation in Ukraine‑Russia war fuels market anxiety, leading to short‑term sell‑off in risk assets.",
+    "coins": [
+      "BTC",
+      "XRP"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "published": 1797695999
+  },
+  {
+    "id": "293230bde9a7",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+    "summary": "Base and Arbitrum race to launch quantum‑proof wallets by 2027.\nSecurity upgrades target future threats.",
+    "why": "Demonstrates proactive security investment in Ethereum scaling solutions, boosting confidence in ETH‑related tokens.",
+    "coins": [
+      "UNI",
+      "LINK",
+      "DOT",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+    "published": 1797692463
+  },
+  {
     "id": "18a73451b09c",
     "direction": "bearish",
     "confidence": 70,
