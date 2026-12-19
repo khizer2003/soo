@@ -1,5 +1,36 @@
 [
   {
+    "id": "18a73451b09c",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+    "summary": "Tether claims it can increase reserves behind USDT.\nScrutiny over its Bitcoin and gold exposure resurfaces.",
+    "why": "Raises questions about stablecoin stability, could trigger sell‑offs in BTC and other assets reliant on USDT.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+    "published": 1797685200
+  },
+  {
+    "id": "40b35fe5f3b3",
+    "direction": "bullish",
+    "confidence": 85,
+    "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+    "summary": "Bitcoin spikes above $47,000, up 6%.\nShort positions in BTC and ETH are liquidated.",
+    "why": "Strong price move fuels bullish sentiment across crypto, lifting major coins.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+    "published": 1797683940
+  },
+  {
     "id": "e4437b867419",
     "direction": "bearish",
     "confidence": 80,
@@ -2907,33 +2938,5 @@
     "source": "BBC World",
     "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
     "published": 1796850157
-  },
-  {
-    "id": "a8f525516c1b",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-    "summary": "Bitcoin realized price fell for a month before crashing to $40.8K.\nPrice weakness may trigger sell pressure.",
-    "why": "A sharp price drop is medium‑impact news for BTC and can drive short‑term bearish sentiment.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 day",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796814316
-  },
-  {
-    "id": "1c3c913ace29",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-    "summary": "Houthi projectile hits Riyadh skyscraper, injuring at least 13.\nEscalation in Middle‑East conflict.",
-    "why": "Major war escalation creates risk‑off sentiment, typically bearish for risk assets like crypto.",
-    "coins": [],
-    "duration": "2 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-    "published": 1796812422
   }
 ]
