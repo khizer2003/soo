@@ -1,5 +1,71 @@
 [
   {
+    "id": "d5b1e7b86f92",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+    "summary": "Korean retirees worry about quantum attacks on crypto. Report highlights growing security anxiety.",
+    "why": "Quantum computing threats raise fears of future cryptographic breaks, prompting risk‑off sentiment across all digital assets.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797752580
+  },
+  {
+    "id": "6cb7af5a9721",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Dozens injured as Israel anti-government protests turn violent",
+    "summary": "Violent anti‑government protests erupt in Israel. Hundreds injured amid political turmoil.",
+    "why": "Escalating Middle‑East conflict spikes risk‑off trading, hurting speculative assets like cryptocurrencies.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "published": 1797745721
+  },
+  {
+    "id": "deba37209301",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+    "summary": "Australia's Home Affairs department suffers a wave of cyber‑attacks. Multiple agencies compromised.",
+    "why": "High‑profile cyber breaches heighten security concerns, dampening confidence in crypto infrastructure.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ENA"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+    "published": 1797744403
+  },
+  {
+    "id": "75966185caa4",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+    "summary": "Thousands protest in Tel Aviv after political upheaval. Streets turn chaotic.",
+    "why": "Renewed geopolitical tension fuels risk‑off sentiment, pressuring crypto prices.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+    "published": 1797725814
+  },
+  {
     "id": "8e955420e38b",
     "direction": "bearish",
     "confidence": 70,
