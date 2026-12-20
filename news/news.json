@@ -2913,25 +2913,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
     "published": 1796907679
-  },
-  {
-    "id": "160b50cf8ffe",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-    "summary": "Anthropic reveals a massive elliptic‑curve attack.\nPotential losses could reach billions of dollars.",
-    "why": "A serious cryptographic break threatens ECC‑based assets, shaking confidence in BTC, XRP, ADA, LINK, DOT and other major coins.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "ADA",
-      "LINK",
-      "DOT",
-      "SUI"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796864604
   }
 ]
