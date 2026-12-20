@@ -1,5 +1,107 @@
 [
   {
+    "id": "8b007afeea34",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+    "summary": "Bitcoin community split on quantum‑resistant upgrade.\nDevelopers debate two proposals.",
+    "why": "Quantum security concerns create uncertainty for BTC holders and may delay adoption.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+    "published": 1797790328
+  },
+  {
+    "id": "3ba6278e2817",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "summary": "Hezbollah supporters mass protest in Beirut.\nHeightened Lebanon‑Israel tensions.",
+    "why": "Geopolitical escalation triggers risk‑off sentiment, hurting crypto as a risky asset.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "published": 1797789428
+  },
+  {
+    "id": "1fc2c78d1aa0",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+    "summary": "Another large Hezbollah rally in Beirut.\nOver 150k demonstrators.",
+    "why": "Continued Middle‑East unrest reinforces risk‑off trading, pressuring crypto prices.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+    "published": 1797783807
+  },
+  {
+    "id": "33aba528f739",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "summary": "Ukrainian strikes damage Crimea bridge.\nRail traffic halted.",
+    "why": "Escalation of the Russia‑Ukraine conflict raises global uncertainty, dampening crypto demand.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "published": 1797781830
+  },
+  {
+    "id": "e9326b5b361a",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+    "summary": "North Korea can move stolen stablecoins in minutes via bridges.\nFaster freezes limit Binance losses.",
+    "why": "Demonstrates systemic security risk for crypto exchanges, spurring fear among investors.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "LINK"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+    "published": 1797778864
+  },
+  {
+    "id": "627499da1f10",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+    "summary": "Senate confirms Trump‑picked SEC and CFTC commissioners.\nOversight of crypto markets expected.",
+    "why": "Potential stricter regulation creates uncertainty for all major tokens.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+    "published": 1797778430
+  },
+  {
     "id": "e229ab9c5077",
     "direction": "bearish",
     "confidence": 70,
@@ -2882,52 +2984,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
     "published": 1796958402
-  },
-  {
-    "id": "d029dc702a9b",
-    "direction": "bullish",
-    "confidence": 60,
-    "title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
-    "summary": "NYSE selects Clear Street for tokenized stock trades.\nCompetes with Nasdaq, using Avalanche settlement.",
-    "why": "Shows growing institutional interest in tokenized assets, boosting confidence in crypto infrastructure.",
-    "coins": [
-      "UNI",
-      "LINK"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
-    "published": 1796916032
-  },
-  {
-    "id": "57fba2c93831",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
-    "summary": "Bitwise CIO sees path to new crypto highs.\nBitcoin‑Christmas‑crash bets are receding.",
-    "why": "Positive sentiment from a respected asset manager can lift BTC expectations.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 weeks",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
-    "published": 1796914873
-  },
-  {
-    "id": "ab20418a8d5b",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
-    "summary": "Bybit plans 2027 quantum‑resistant security upgrade.\nTargets future quantum attacks.",
-    "why": "Addresses long‑term security concerns, reassuring investors in BTC and security‑focused tokens.",
-    "coins": [
-      "BTC",
-      "LINK"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
-    "published": 1796914454
   }
 ]
