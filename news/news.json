@@ -1,5 +1,20 @@
 [
   {
+    "id": "ff2465b9060f",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+    "summary": "Bridge exploit mints 2 septillion fake DOGE. $5M stolen and sold on market.",
+    "why": "Large-scale token minting undermines trust in DOGE bridges and can trigger sell pressure across crypto.",
+    "coins": [
+      "DOGE"
+    ],
+    "duration": "1 day",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+    "published": 1797801190
+  },
+  {
     "id": "8b007afeea34",
     "direction": "bearish",
     "confidence": 70,
