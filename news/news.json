@@ -1,5 +1,23 @@
 [
   {
+    "id": "e229ab9c5077",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+    "summary": "Microsoft speeds up post‑quantum encryption work. \nPotential quantum threat to crypto security.",
+    "why": "Quantum‑ready encryption raises concerns that current crypto keys could become vulnerable, prompting short‑term risk aversion across the market.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "DOT",
+      "ENA"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797767580
+  },
+  {
     "id": "d5b1e7b86f92",
     "direction": "bearish",
     "confidence": 70,
@@ -2911,73 +2929,5 @@
     "source": "CoinDesk",
     "link": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
     "published": 1796914454
-  },
-  {
-    "id": "a1f46ae56914",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
-    "summary": "Fed hikes rates 25 bps and issues hawkish forward guidance.\nRisk assets face pressure.",
-    "why": "Higher rates reduce appetite for speculative assets like cryptocurrencies.",
-    "coins": [
-      "BTC",
-      "ETH",
-      "ADA",
-      "DOGE",
-      "DOT",
-      "SUI"
-    ],
-    "duration": "3 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
-    "published": 1796911900
-  },
-  {
-    "id": "4e58a7fc00be",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
-    "summary": "Nasdaq’s tokenized stock market targets 2027 launch.\nBNY and Kraken parent onboard.",
-    "why": "Signals mainstream acceptance of tokenized securities, supporting broader crypto optimism.",
-    "coins": [
-      "UNI",
-      "LINK"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
-    "published": 1796910911
-  },
-  {
-    "id": "835883d91694",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-    "summary": "Putin declares east Ukraine conquest ‘inevitable.’\nWar likely to continue.",
-    "why": "Escalating conflict raises geopolitical risk, prompting risk‑off sentiment in crypto.",
-    "coins": [
-      "BTC",
-      "ADA",
-      "DOT"
-    ],
-    "duration": "1 week",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-    "published": 1796910290
-  },
-  {
-    "id": "0599d3a6e6e5",
-    "direction": "bullish",
-    "confidence": 60,
-    "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
-    "summary": "BitGo launches AI‑assisted security service for crypto firms.\nCombines AI with expert review.",
-    "why": "Improved security tooling can increase institutional confidence in crypto assets.",
-    "coins": [
-      "LINK"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
-    "published": 1796907679
   }
 ]
