@@ -1,5 +1,133 @@
 [
   {
+    "id": "09f5498a26ef",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "China vows measures against US laws to restrict AI chip exports",
+    "summary": "China vows measures against US AI chip export restrictions.\nNvidia exec grilled by Congress over smuggling allegations.",
+    "why": "Escalating US‑China tech tensions raise risk for AI‑driven crypto projects and could dampen market sentiment.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "published": 1797868481
+  },
+  {
+    "id": "18bdc3171b84",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+    "summary": "Bitmine reaches 5% of Ethereum supply after 17 months of buying.\nStaking operations now hold most of its ETH.",
+    "why": "Large institutional accumulation signals confidence in crypto infrastructure, lifting broader market mood.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "DOT"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+    "published": 1797864032
+  },
+  {
+    "id": "e0af484da277",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+    "summary": "Bitmine now holds 6.1 M ETH after 17‑month treasury strategy.\nUnclear if weekly buying will continue.",
+    "why": "Continued large‑scale ETH buying reinforces bullish sentiment for major platforms and related tokens.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "DOT"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+    "published": 1797863321
+  },
+  {
+    "id": "e5d930d44357",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+    "summary": "MoonPay to launch stablecoin‑linked Visa debit cards in January.\nFormer Kulipa executives hired for the rollout.",
+    "why": "Bridges fiat and crypto, expanding stablecoin usage and encouraging broader adoption.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+    "published": 1797861600
+  },
+  {
+    "id": "48bbc3517340",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+    "summary": "Bitcoin developers propose new security enhancements.\nAim to protect BTC without retiring existing mechanisms.",
+    "why": "Improved security reduces long‑term risk, boosting investor confidence in Bitcoin.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+    "published": 1797861570
+  },
+  {
+    "id": "733c0ba5966c",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "Aptos community approves post-quantum signatures with 100% support",
+    "summary": "Aptos community approves post‑quantum signatures with 100% support.\nQuantum‑resistant upgrade passes unanimously.",
+    "why": "Signals progress toward quantum‑proof crypto, reassuring investors in smart‑contract platforms.",
+    "coins": [
+      "ADA",
+      "DOT"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797861060
+  },
+  {
+    "id": "ba6971bb0d44",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+    "summary": "Strategy triples Bitcoin buying to 1,500 BTC using $630 M from stock sales.\nLarge cash infusion into BTC holdings.",
+    "why": "High‑profile institutional purchase acts as a strong bullish catalyst for Bitcoin price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797859687
+  },
+  {
+    "id": "cc5a22c90d3f",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+    "summary": "Strategy triples weekly Bitcoin buy with $68.3 M purchase.\n$328 M used to buy back STRC preferred stock.",
+    "why": "Continued aggressive BTC accumulation reinforces positive market sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+    "published": 1797859668
+  },
+  {
     "id": "9d69a5bf985c",
     "direction": "bearish",
     "confidence": 85,
@@ -2801,131 +2929,5 @@
     "source": "CoinDesk",
     "link": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
     "published": 1797004980
-  },
-  {
-    "id": "6772fcfa7dc7",
-    "direction": "bearish",
-    "confidence": 90,
-    "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
-    "summary": "TD Cowen cuts 2027 Bitcoin forecast to $104K after quantum‑selloff concerns.",
-    "why": "Lower price target and treasury cuts signal reduced institutional confidence.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
-    "published": 1797003564
-  },
-  {
-    "id": "36bd2e0bd1c9",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
-    "summary": "Lawmakers criticize Nvidia CEO after AI hearing.\nConcerns over AI hardware control affect mining sector.",
-    "why": "Potential restrictions on GPU supply could hurt mining‑heavy coins.",
-    "coins": [
-      "ETH",
-      "DOGE"
-    ],
-    "duration": "3 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
-    "published": 1796997750
-  },
-  {
-    "id": "e911efe0f089",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-    "summary": "Crypto races to post‑quantum security.\nQuantum threats loom over current cryptography.",
-    "why": "Heightened security worries may prompt risk‑off behavior.",
-    "coins": [
-      "BTC",
-      "ETH",
-      "LINK"
-    ],
-    "duration": "4 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-    "published": 1796996024
-  },
-  {
-    "id": "2495667aa7c9",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-    "summary": "Robinhood event contracts jump 117% as crypto volume halves.\nTrading activity shows weakening interest.",
-    "why": "Falling volume signals reduced market participation, pressuring prices.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796994900
-  },
-  {
-    "id": "843566c2872a",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-    "summary": "Ledger urges Taproot users to move funds due to app flaw.\nImmediate security alert for Bitcoin holders.",
-    "why": "Urgent migration advice can trigger panic selling of affected assets.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "12 hours",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-    "published": 1796994897
-  },
-  {
-    "id": "72db7b38f340",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-    "summary": "Bitcoin trades 33% below long‑term trend.\nBroader assets underperform as well.",
-    "why": "Significant underperformance fuels bearish sentiment across the sector.",
-    "coins": [
-      "BTC",
-      "ADA",
-      "DOT"
-    ],
-    "duration": "3 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
-    "published": 1796991338
-  },
-  {
-    "id": "213a0a453c90",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-    "summary": "Ledger confirms Taproot flaw was patched in November.\nSecurity issue resolved for Bitcoin users.",
-    "why": "Fixing a known vulnerability restores confidence in BTC infrastructure.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1796989928
-  },
-  {
-    "id": "447ae7d6df58",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-    "summary": "Baltimore sues two Bitcoin ATM firms.\nRegulatory crackdown on crypto kiosks intensifies.",
-    "why": "Legal actions against ATM operators could limit BTC accessibility.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 week",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-    "published": 1796988915
   }
 ]
