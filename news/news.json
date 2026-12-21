@@ -1,5 +1,26 @@
 [
   {
+    "id": "da33bd5f4f39",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+    "summary": "U.S. Senate confirms new SEC and CFTC heads.\nBoth agencies will shape future crypto regulation.",
+    "why": "Regulatory leadership changes often signal stricter oversight, increasing compliance costs and market uncertainty.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK",
+      "DOGE",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+    "published": 1797805287
+  },
+  {
     "id": "ff2465b9060f",
     "direction": "bearish",
     "confidence": 80,
