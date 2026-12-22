@@ -1,5 +1,125 @@
 [
   {
+    "id": "c846a505d4b7",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
+    "summary": "Agentic AI emerges as 2026 tech trend.\nAI could reshape digital money interactions.",
+    "why": "AI advances boost demand for programmable finance and smart‑contract platforms.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ADA",
+      "SUI"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+    "published": 1797958863
+  },
+  {
+    "id": "23b40966e811",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+    "summary": "Circle invests $300M in crypto‑style trading of stocks and oil.\nNew Variational deal announced.",
+    "why": "Institutional money flowing into crypto‑linked products signals broader adoption.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "UNI",
+      "ADA"
+    ],
+    "duration": "2 weeks",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+    "published": 1797956919
+  },
+  {
+    "id": "234009210205",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+    "summary": "CFTC sues California over Kalshi lawsuit.\nWarns of potential liquidity crisis.",
+    "why": "Regulatory clash could tighten crypto‑derivatives markets and scare investors.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+    "published": 1797956612
+  },
+  {
+    "id": "1dd5515ff5d8",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+    "summary": "Swedish prosecutors target VPN‑friendly crypto casino Rainbet.\nInvestigation follows media expose.",
+    "why": "Crackdown on crypto gambling may hurt related tokens and user sentiment.",
+    "coins": [
+      "DOGE",
+      "ENA"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+    "published": 1797955262
+  },
+  {
+    "id": "a9770dea2824",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "summary": "Russia and Ukraine intensify bridge attacks before ceasefire.\nUkraine showcases new missile.",
+    "why": "Escalating war heightens risk‑off sentiment, pressuring crypto prices.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "published": 1797952707
+  },
+  {
+    "id": "b78c72211b8e",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+    "summary": "New Israeli PM Eisenkot to meet Trump; Iran on agenda.\nTrip may affect Middle‑East geopolitics.",
+    "why": "Geopolitical tension can trigger risk‑off moves across crypto markets.",
+    "coins": [
+      "BTC",
+      "XRP"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "published": 1797948468
+  },
+  {
+    "id": "bf5bccaf0e3f",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+    "summary": "Kraken parent launches tokenization platform with Abra, Virgo.\nFirst firms to raise capital this way.",
+    "why": "Tokenization expands crypto financing tools, encouraging investor inflows.",
+    "coins": [
+      "BTC",
+      "UNI",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "2 weeks",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+    "published": 1797946969
+  },
+  {
     "id": "e77a4ce95298",
     "direction": "bullish",
     "confidence": 70,
@@ -2734,138 +2854,5 @@
     "source": "CNBC Markets",
     "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
     "published": 1797098401
-  },
-  {
-    "id": "c319119d0a12",
-    "direction": "bearish",
-    "confidence": 82,
-    "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-    "summary": "DeFi protocol hacked, $9.9M lost, $2.68M fees collected. Security concerns rise.",
-    "why": "Hack undermines confidence in DeFi tokens and can cause short‑term sell‑offs.",
-    "coins": [
-      "UNI",
-      "LINK",
-      "ADA"
-    ],
-    "duration": "3 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-    "published": 1797095799
-  },
-  {
-    "id": "69e8d9abb63e",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-    "summary": "Australian app Bamboo freezes withdrawals, $18.5M locked. Users unable to access funds.",
-    "why": "Exchange freeze reduces trust and may trigger short‑term sell pressure.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "5 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-    "published": 1797094548
-  },
-  {
-    "id": "c0ef5ab6ac02",
-    "direction": "bearish",
-    "confidence": 78,
-    "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-    "summary": "Solana protocol Hylo exploited, $5.2M stolen in seconds. Rapid exploit highlights vulnerabilities.",
-    "why": "Broader security worries affect overall crypto market sentiment.",
-    "coins": [
-      "BTC",
-      "DOT"
-    ],
-    "duration": "4 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-    "published": 1797091953
-  },
-  {
-    "id": "731658605757",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-    "summary": "AI models spot bugs in crypto code.\nPotential for attackers to exploit weaknesses first.",
-    "why": "High‑impact AI security warning raises vulnerability concerns across blockchain protocols.",
-    "coins": [
-      "BTC",
-      "ETH",
-      "LINK"
-    ],
-    "duration": "3 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-    "published": 1797087663
-  },
-  {
-    "id": "ec92867493f1",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "A 'Darwinian market' is coming, and Fed is the reason",
-    "summary": "Fed policy drives a 'Darwinian' market outlook.\nTightening expectations pressure risk assets.",
-    "why": "Federal Reserve actions are a top‑tier driver of crypto sentiment, likely dragging prices lower.",
-    "coins": [
-      "BTC",
-      "ETH",
-      "ADA",
-      "DOT"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-    "published": 1797087600
-  },
-  {
-    "id": "3c0bb6b400c7",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-    "summary": "Bitcoin rallies toward $48,000.\nEnds a nine‑week slide with fresh buying.",
-    "why": "Positive price momentum for the flagship coin lifts overall market optimism.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 day",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-    "published": 1797082680
-  },
-  {
-    "id": "643d33767eb1",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "summary": "Escalating conflict in Gaza.\nGeopolitical tension dampens risk appetite.",
-    "why": "War‑related risk-off sentiment typically hurts crypto and other high‑volatility assets.",
-    "coins": [
-      "BTC",
-      "ETH",
-      "ADA"
-    ],
-    "duration": "4 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-    "published": 1797079479
-  },
-  {
-    "id": "a08eae00aa3f",
-    "direction": "bullish",
-    "confidence": 60,
-    "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-    "summary": "Coinbase CEO says crypto will be AI's preferred currency.\nSignals mainstream adoption potential.",
-    "why": "Executive endorsement boosts confidence in crypto’s role in emerging AI ecosystems.",
-    "coins": [
-      "BTC",
-      "ETH",
-      "DOGE"
-    ],
-    "duration": "3 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797076920
   }
 ]
