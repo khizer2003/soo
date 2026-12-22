@@ -1,5 +1,38 @@
 [
   {
+    "id": "86fad4b22ed7",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+    "summary": "Casa reports a data breach and warns users of phishing attacks. Customer information may have been exposed.",
+    "why": "Security breach at a Bitcoin wallet provider raises safety concerns, prompting short‑term sell pressure.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797899154
+  },
+  {
+    "id": "f0b041d474e8",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+    "summary": "Bank cyber incidents double in Europe; ECB warns about AI and crypto security risks. Regulators become more vigilant.",
+    "why": "Central bank warnings increase regulatory scrutiny and investor fear, likely depressing crypto prices.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797894495
+  },
+  {
     "id": "f59829325cb2",
     "direction": "bearish",
     "confidence": 80,
@@ -2754,22 +2787,5 @@
     "source": "BBC World",
     "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
     "published": 1797047654
-  },
-  {
-    "id": "e4c5634cc2df",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-    "summary": "AI funding drains crypto venture capital. Venture faces 2027 reckoning.",
-    "why": "Reduced funding hurts crypto startups, dampening sector sentiment.",
-    "coins": [
-      "BTC",
-      "ADA",
-      "DOT"
-    ],
-    "duration": "2 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
-    "published": 1797032281
   }
 ]
