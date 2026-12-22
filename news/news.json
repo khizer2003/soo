@@ -1,5 +1,133 @@
 [
   {
+    "id": "e77a4ce95298",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+    "summary": "Bitcoin climbs above $45K.\nAsian stocks dip on US chip bill.",
+    "why": "The price rebound shows buying pressure despite broader market weakness, indicating short‑term optimism for BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797934455
+  },
+  {
+    "id": "8664ca5e16af",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+    "summary": "DOJ seizes 48 domains linked to a crypto Ponzi.\nRegulators crack down on fraud.",
+    "why": "High‑profile enforcement heightens fear of scams, hurting overall market sentiment and risk appetite.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "DOT"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+    "published": 1797933907
+  },
+  {
+    "id": "54f330babbc2",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+    "summary": "Ether ETFs log 3‑day inflow streak.\nBitcoin sees outflows.",
+    "why": "Capital shifting from BTC to ETH‑related products signals short‑term weakness for Bitcoin.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ADA"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797931676
+  },
+  {
+    "id": "5aa50866cd50",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+    "summary": "U.S. seizes domains tied to PO Wealth Sharing scam.\nAnother crypto‑linked Ponzi targeted.",
+    "why": "Regulatory action reinforces negative sentiment and raises caution among investors.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "DOT"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+    "published": 1797927047
+  },
+  {
+    "id": "47b5099883ef",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+    "summary": "Korea's Bitmax stock jumps 30%.\nCompany plans to sell all BTC holdings.",
+    "why": "Large BTC sell‑off from a major exchange could add short‑term downward pressure on price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+    "published": 1797926126
+  },
+  {
+    "id": "8ddcd3149966",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+    "summary": "Early Ethereum investor turns $31.6K into $155M.\nHuge ETH move after six years.",
+    "why": "A spectacular success story boosts confidence in Ethereum‑based assets, lifting related tokens.",
+    "coins": [
+      "LINK",
+      "ADA"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+    "published": 1797917285
+  },
+  {
+    "id": "f882a70b33ce",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+    "summary": "Saylor warns against rushing Bitcoin quantum upgrade.\nEthereum OG moves $152M in ETH.",
+    "why": "Reassurance about Bitcoin’s security timeline reduces fear, supporting short‑term BTC sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "The Block",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+    "published": 1797914700
+  },
+  {
+    "id": "461878c57163",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "US passes bill to ban prediction market bets on death and war",
+    "summary": "US passes bill banning death/war prediction markets.\nRegulators tighten betting platforms.",
+    "why": "Increased regulatory scrutiny on prediction markets may spill over to DeFi and oracle services.",
+    "coins": [
+      "LINK",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+    "published": 1797908157
+  },
+  {
     "id": "86fad4b22ed7",
     "direction": "bearish",
     "confidence": 80,
@@ -2739,53 +2867,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1797076920
-  },
-  {
-    "id": "57bfb2d4f0c6",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-    "summary": "ECB explores a digital euro with ‘crypto‑agility.’\nPotential bridge between fiat and crypto tech.",
-    "why": "Central bank interest in crypto‑friendly designs can legitimize the sector.",
-    "coins": [
-      "ETH",
-      "LINK",
-      "ADA"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797057840
-  },
-  {
-    "id": "57f22cae2e4d",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-    "summary": "Ledger flags Bitcoin app flaw; BitGo warns of Satoshi dump.\nSecurity concerns resurface for BTC holders.",
-    "why": "Technical vulnerability and dump fears can spur short‑term selling.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "3 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-    "published": 1797054000
-  },
-  {
-    "id": "d17c3e5238fc",
-    "direction": "bullish",
-    "confidence": 60,
-    "title": "Senate passes funding bill to avert US government shutdown",
-    "summary": "US Senate passes funding bill, averting shutdown.\nReduces fiscal uncertainty for investors.",
-    "why": "Political stability supports risk‑on assets, including crypto.",
-    "coins": [
-      "BTC",
-      "ETH"
-    ],
-    "duration": "4 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-    "published": 1797047654
   }
 ]
