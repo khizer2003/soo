@@ -1,5 +1,87 @@
 [
   {
+    "id": "ce4c3d8f83c3",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+    "summary": "Ethereum plans a near‑total protocol rebuild.\nQuantum computing and AI flagged as major threats.",
+    "why": "Security concerns around quantum/AI could spook investors in ETH and related DeFi tokens, dragging the broader market down.",
+    "coins": [
+      "UNI",
+      "LINK"
+    ],
+    "duration": "2 weeks",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+    "published": 1798059663
+  },
+  {
+    "id": "ed8b672bf47f",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+    "summary": "Bitcoin fell throughout 2026 amid war, rising rates, and AI‑driven cryptography fears.\nInvestor confidence eroded.",
+    "why": "Combination of geopolitical conflict, higher interest rates, and security worries creates a strong negative bias for BTC and risk‑off sentiment.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+    "published": 1798056062
+  },
+  {
+    "id": "72df515a3bae",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+    "summary": "SEC and CFTC face political headwinds over crypto regulation.\nPotential reshaping of prediction‑market rules.",
+    "why": "Regulatory uncertainty from two major U.S. agencies can delay projects and dampen market enthusiasm.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+    "published": 1798054262
+  },
+  {
+    "id": "d11a6519c251",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+    "summary": "Bitcoin hovers near $47K as US inflation fuels rate‑hike expectations.\nHigher rates pressure risk assets.",
+    "why": "Anticipated Fed tightening reduces appetite for non‑yielding assets like BTC, pulling prices lower.",
+    "coins": [
+      "BTC",
+      "LINK"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798047618
+  },
+  {
+    "id": "a61906929bb3",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "summary": "Finland shoots down unmanned object near Russian border.\nTensions in Eastern Europe rise.",
+    "why": "Escalating geopolitical risk prompts risk‑off trading, hurting crypto assets that are seen as speculative.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "ENA"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "published": 1798044876
+  },
+  {
     "id": "de70d12499e0",
     "direction": "bullish",
     "confidence": 70,
@@ -2906,73 +2988,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
     "published": 1797222877
-  },
-  {
-    "id": "c3cf63baa9e6",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
-    "summary": "Michael Saylor hints at another BTC purchase.\nStrategy’s STRC buybacks exceed $2 bn this quarter.",
-    "why": "Major Bitcoin advocate increasing exposure signals confidence, boosting BTC sentiment.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
-    "published": 1797191359
-  },
-  {
-    "id": "d38864851f6e",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-    "summary": "Kalshi asks SCOTUS to delay involvement.\nPotential crypto‑related litigation looms.",
-    "why": "Regulatory uncertainty at the Supreme Court level can weigh on the whole crypto market.",
-    "coins": [
-      "BTC",
-      "ETH",
-      "UNI",
-      "ADA",
-      "LINK",
-      "DOGE",
-      "DOT",
-      "SUI"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-    "published": 1797190200
-  },
-  {
-    "id": "ecee20dd3c6e",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-    "summary": "Bitcoin security scare raises tokenized‑stock concerns.\nWall Street questions BTC safety.",
-    "why": "Security doubts can trigger short‑term sell‑offs in BTC and related assets.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "3 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-    "published": 1797183131
-  },
-  {
-    "id": "d0e4a9963b43",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
-    "summary": "Sanctioned Russian firm swaps cash for $10 bn USDT.\nLarge illicit USDT flow uncovered.",
-    "why": "Highlights regulatory scrutiny on stablecoins, potentially dampening market confidence.",
-    "coins": [
-      "USDT",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
-    "published": 1797181302
   }
 ]
