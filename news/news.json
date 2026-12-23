@@ -1,5 +1,21 @@
 [
   {
+    "id": "de70d12499e0",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+    "summary": "Zcash praised by Anthropic, jumps double digits.\nCrypto market briefly rallies.",
+    "why": "Positive AI endorsement lifts sentiment, spilling over to major coins.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "8 hours",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+    "published": 1798031786
+  },
+  {
     "id": "5125ec7e8ece",
     "direction": "bearish",
     "confidence": 80,
@@ -2958,55 +2974,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
     "published": 1797181302
-  },
-  {
-    "id": "a04528a01fc5",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-    "summary": "Rare Bitcoin collectibles tied to $30 m transfers.\nQuantum‑computing debate resurfaces.",
-    "why": "Quantum‑security fears can spur short‑term BTC sell pressure.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 weeks",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-    "published": 1797175877
-  },
-  {
-    "id": "39e4c32e8032",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-    "summary": "Ethereum staking waitlist flips to exit mode.\n25‑day queue now a drain.",
-    "why": "Staking withdrawals pressure ETH price and may affect related DeFi tokens.",
-    "coins": [
-      "ETH",
-      "UNI",
-      "LINK"
-    ],
-    "duration": "3 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-    "published": 1797175782
-  },
-  {
-    "id": "3ed2048fe452",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-    "summary": "Australian PM to discuss cyber‑attacks with AI chiefs at G‑20.\nBlockchains highlighted in talks.",
-    "why": "High‑profile cyber‑security concerns can raise risk aversion toward crypto assets.",
-    "coins": [
-      "BTC",
-      "ETH",
-      "ADA",
-      "DOT"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797156660
   }
 ]
