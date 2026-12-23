@@ -1,5 +1,41 @@
 [
   {
+    "id": "e12bb1abebbd",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+    "summary": "US lawmakers push post‑quantum standards for crypto and banks. Quantum‑security concerns rise.\nPotential regulatory pressure could slow adoption.",
+    "why": "A high‑profile quantum‑security warning signals future risk, prompting investors to reassess exposure and regulators to consider stricter rules.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK",
+      "ENA",
+      "WIF"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797987318
+  },
+  {
+    "id": "8fa0d835e684",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+    "summary": "Paribu freezes withdrawals after a hot‑wallet breach. Users scramble to protect funds.\nExchange‑related panic spreads to broader market.",
+    "why": "Exchange security incidents are high‑impact events that erode confidence, trigger sell‑offs, and can spill over to other platforms.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "DOT"
+    ],
+    "duration": "12 hours",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797980548
+  },
+  {
     "id": "541f48312746",
     "direction": "bullish",
     "confidence": 70,
