@@ -1,5 +1,124 @@
 [
   {
+    "id": "5125ec7e8ece",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+    "summary": "China intensifies crackdown on Bitcoin mining by targeting rig production.\nSupply of new mining hardware expected to shrink.",
+    "why": "Regulatory pressure in the world's biggest mining hub reduces hashpower growth, hurting BTC price and mining‑related coins.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798016417
+  },
+  {
+    "id": "5aeb7527e353",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+    "summary": "US lawmakers urge financial and crypto firms to prepare for quantum threats.\nAI and quantum computing highlighted as risk factors.",
+    "why": "High‑profile regulatory warning raises security concerns for all blockchain protocols, especially those lacking quantum‑resistant upgrades.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "LINK",
+      "DOT"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+    "published": 1798011107
+  },
+  {
+    "id": "3a15f60ae4e6",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+    "summary": "Russian strikes kill at least 10 in Ukraine ahead of a Christmas ceasefire.\nEscalation of the conflict raises geopolitical risk.",
+    "why": "Major war activity dampens risk‑on assets, including cryptocurrencies, as investors seek safety.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "DOT",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "published": 1798010486
+  },
+  {
+    "id": "76b957ab2ddd",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+    "summary": "Claude’s review uncovers gaps in Bitcoin’s quantum defenses.\nPotential vulnerabilities highlighted.",
+    "why": "Security doubts about Bitcoin’s long‑term resilience can trigger short‑term sell pressure across the market.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "4 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+    "published": 1798008182
+  },
+  {
+    "id": "b55fc6c42a08",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "summary": "Trump says no further military action in Iran after meeting with Israeli PM.\nDe‑escalation reduces geopolitical tension.",
+    "why": "Reduced risk of Middle‑East conflict lifts risk‑on sentiment, benefiting crypto as an alternative asset.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "published": 1798006528
+  },
+  {
+    "id": "3ffebecdfd88",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+    "summary": "Anthropic’s cryptography research lifts Zcash and Bitcoin.\nCircle invests $300 M in on‑chain derivatives.",
+    "why": "Breakthroughs in cryptography boost confidence in privacy coins and broader crypto infrastructure, nudging BTC higher.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+    "published": 1798005600
+  },
+  {
+    "id": "50d5638740eb",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Governments take services offline as AI hackers threaten Christmas",
+    "summary": "Governments shut down services as AI hackers threaten Christmas.\nAI‑driven cyber threats raise security alarms.",
+    "why": "High‑profile AI hacking warnings increase fear of systemic vulnerabilities, pressuring crypto prices.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "LINK",
+      "DOT"
+    ],
+    "duration": "4 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1797998843
+  },
+  {
     "id": "e12bb1abebbd",
     "direction": "bearish",
     "confidence": 70,
@@ -2889,22 +3008,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1797156660
-  },
-  {
-    "id": "1a5982212973",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-    "summary": "Hylo offers 10% bounty after $9.86 m Solana exploit.\nFunds recovery effort launched.",
-    "why": "Major hack on Solana erodes confidence, spilling over to broader crypto sentiment.",
-    "coins": [
-      "SOL",
-      "BTC",
-      "ETH"
-    ],
-    "duration": "5 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797145620
   }
 ]
