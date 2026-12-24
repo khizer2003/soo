@@ -1,5 +1,22 @@
 [
   {
+    "id": "518699b68709",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "US and China agree to extend trade truce by six months",
+    "summary": "US and China extend trade truce for six months. Reduces geopolitical risk for investors.",
+    "why": "Improved trade stability boosts risk‑on assets, including Bitcoin and other major tokens.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "published": 1798072769
+  },
+  {
     "id": "ce4c3d8f83c3",
     "direction": "bearish",
     "confidence": 70,
