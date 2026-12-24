@@ -1,5 +1,104 @@
 [
   {
+    "id": "4a8b365bfb31",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+    "summary": "Asian regulators advanced stablecoin frameworks. This paves the way for institutional crypto adoption across the region.",
+    "why": "Regulatory clarity reduces risk and encourages capital inflows, benefiting major assets like BTC and XRP and boosting overall sentiment.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "LINK",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+    "published": 1798120862
+  },
+  {
+    "id": "6ac82e592033",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+    "summary": "Ukraine and allies seek an extended cease‑fire. De‑escalation improves risk‑on sentiment globally.",
+    "why": "Reduced geopolitical tension lifts appetite for speculative assets, giving a short‑term boost to crypto markets.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "ADA"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "published": 1798118820
+  },
+  {
+    "id": "7dc8da9a3545",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+    "summary": "Bitcoin rallies toward the $50,000 mark during the holiday season. Traders view the move as a sign of strength.",
+    "why": "A price surge in BTC often lifts the entire crypto market, creating short‑term buying pressure.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "6 hours",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+    "published": 1798118263
+  },
+  {
+    "id": "a481f9217cc8",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+    "summary": "Russia's Sberbank launches crypto trading services. The move signals growing institutional interest in the region.",
+    "why": "A major bank offering crypto access can increase liquidity and attract new investors to BTC and other leading coins.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798115056
+  },
+  {
+    "id": "a501f994a01d",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+    "summary": "Bitcoin and Asian stocks rise on a US‑China trade truce. The easing of tariff tensions lifts market optimism.",
+    "why": "Improved trade relations reduce macro‑risk, encouraging capital flows into risk assets like crypto.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798103288
+  },
+  {
+    "id": "1d72d036d9c5",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+    "summary": "Ondo Finance partners with Mizuho to tokenize Japanese ETFs. The initiative expands crypto use cases in traditional finance.",
+    "why": "Tokenization of equities showcases blockchain utility, boosting confidence in platforms such as LINK and ADA.",
+    "coins": [
+      "LINK",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+    "published": 1798100711
+  },
+  {
     "id": "ee70f9a71bb6",
     "direction": "bullish",
     "confidence": 70,
@@ -2941,54 +3040,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
     "published": 1797292772
-  },
-  {
-    "id": "4602e1a3ce41",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Burnham will call out Putin if he joins G20 via video",
-    "summary": "UK PM Burnham says he'll demand a ceasefire if Putin joins the G20.\nGeopolitical tension could spike risk‑off sentiment.",
-    "why": "Escalation of the Ukraine war raises global risk, prompting investors to flee volatile assets like crypto.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "4 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-    "published": 1797239749
-  },
-  {
-    "id": "b69ad7383295",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
-    "summary": "AI‑chip debt tops $232 bn as tech stocks tumble.\nWeak tech sentiment drags risk assets.",
-    "why": "A slump in tech equities reduces appetite for speculative crypto investments.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "LINK"
-    ],
-    "duration": "3 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
-    "published": 1797239698
-  },
-  {
-    "id": "7d2f4713856a",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
-    "summary": "Crypto app Bamboo enters voluntary administration and freezes withdrawals.\n$18.4 M of user funds are at risk.",
-    "why": "Exchange failures erode trust and can trigger sell‑offs across the market.",
-    "coins": [
-      "BTC",
-      "UNI",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
-    "published": 1797236282
   }
 ]
