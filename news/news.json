@@ -1,5 +1,100 @@
 [
   {
+    "id": "f653f91d669b",
+    "direction": "bearish",
+    "confidence": 78,
+    "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+    "summary": "AI breakthroughs accelerate banks’ quantum‑safe crypto plans to 2027.\nSignals a looming quantum threat to crypto security.",
+    "why": "Raises concerns that future quantum attacks could compromise existing cryptography, prompting short‑term sell‑off.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798135200
+  },
+  {
+    "id": "91b33916a4d9",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+    "summary": "Butter Network exploit costs >$3M, users urged to revoke approvals.\nHighlights DeFi vulnerability.",
+    "why": "Large exploit erodes confidence in DeFi platforms, spilling over to broader market sentiment.",
+    "coins": [
+      "DOGE",
+      "UNI"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798133514
+  },
+  {
+    "id": "278b0e3aa70e",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+    "summary": "XRP and SOL lead altcoin ETF inflows, ZEC and HYPE gain traction.\nShows strong institutional demand for XRP.",
+    "why": "ETF inflows provide fresh capital and legitimacy, likely boosting XRP price in the short term.",
+    "coins": [
+      "XRP"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+    "published": 1798131662
+  },
+  {
+    "id": "34690f96a616",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "One Token Is a Third of Tokenized Commodities",
+    "summary": "SEC staff clears dual‑share/token ETF structure, enabling tokenized commodities.\nOpens new crypto‑linked products.",
+    "why": "Regulatory green light expands market access and may benefit infrastructure tokens that enable tokenized assets.",
+    "coins": [
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+    "published": 1798131600
+  },
+  {
+    "id": "59c88db7c7a0",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    "summary": "Investor flags AI‑weaponized cyber threats, pushes cybersecurity bets for 2027.\nHighlights rising AI security risks.",
+    "why": "Perceived increase in AI‑driven attacks can scare investors, prompting a short‑term pullback in crypto assets.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ENA"
+    ],
+    "duration": "5 days",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+    "published": 1798130068
+  },
+  {
+    "id": "2f2d4375b020",
+    "direction": "bullish",
+    "confidence": 85,
+    "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+    "summary": "Bitcoin approaches $50K as global tensions ease, but rally faces holiday volatility.\nPositive price momentum for BTC.",
+    "why": "Easing geopolitical risk lifts risk‑on sentiment, supporting a near‑term BTC rally.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "4 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798129560
+  },
+  {
     "id": "4a8b365bfb31",
     "direction": "bullish",
     "confidence": 80,
