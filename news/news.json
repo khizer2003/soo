@@ -1,5 +1,66 @@
 [
   {
+    "id": "ee70f9a71bb6",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "summary": "Ceasefire reduces war risk.\nRisk assets see relief.",
+    "why": "De‑escalation of Ukraine‑Russia conflict improves global risk appetite, supporting crypto demand.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "published": 1798098480
+  },
+  {
+    "id": "8a9224de9c2f",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+    "summary": "Quantum fix may levy >1% fees on small balances.\nSecurity concerns raise fear.",
+    "why": "Potential high fees and quantum vulnerability create uncertainty for Bitcoin holders.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+    "published": 1798091983
+  },
+  {
+    "id": "2a5a67139f2e",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+    "summary": "Korean banks explore stablecoin partnerships.\nInstitutional interest lifts crypto sentiment.",
+    "why": "Increased stablecoin usage by major banks signals mainstream adoption, benefiting major cryptos.",
+    "coins": [
+      "BTC",
+      "XRP"
+    ],
+    "duration": "5 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798086425
+  },
+  {
+    "id": "ea62b9a9f99d",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+    "summary": "Singapore police and Tether recover $3.8M stolen crypto.\nLaw‑enforcement success boosts confidence.",
+    "why": "Rapid recovery demonstrates effective policing, reducing fear of theft.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "4 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798080787
+  },
+  {
     "id": "518699b68709",
     "direction": "bullish",
     "confidence": 80,
@@ -2929,81 +2990,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
     "published": 1797236282
-  },
-  {
-    "id": "d7e7016b22b4",
-    "direction": "bullish",
-    "confidence": 75,
-    "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-    "summary": "Bitcoin ETFs attract $571 M of inflows, strongest in seven weeks.\nInstitutional money flows back into BTC.",
-    "why": "ETF inflows signal growing institutional confidence, supporting price gains.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797233762
-  },
-  {
-    "id": "264199176548",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
-    "summary": "South Korea's Kbank partners with SBI to launch a stablecoin remittance system.\nRemittance times could drop to minutes.",
-    "why": "Improved cross‑border crypto use boosts demand for utility tokens like LINK and ADA.",
-    "coins": [
-      "LINK",
-      "ADA"
-    ],
-    "duration": "2 weeks",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
-    "published": 1797233187
-  },
-  {
-    "id": "ae86ed0e64f6",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-    "summary": "Nigeria listed as the world's second‑deadliest conflict nation.\nViolence raises concerns ahead of 2027 elections.",
-    "why": "Heightened geopolitical risk pushes investors toward safe‑haven assets, hurting crypto.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "4 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-    "published": 1797230281
-  },
-  {
-    "id": "7ca2ca694d4f",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-    "summary": "Bitcoin's 'SHRINCS' quantum plan may weaken wallet security, warns a CEO.\nQuantum‑computing concerns surface.",
-    "why": "Security doubts can deter investors and trigger short‑term sell‑offs.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
-    "published": 1797225373
-  },
-  {
-    "id": "f0d89179c24f",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
-    "summary": "Bitcoin OG wallet moves $186 M of BTC after six years dormant.\nLarge outflow could signal upcoming selling.",
-    "why": "Significant supply entering the market may pressure prices downward.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "3 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
-    "published": 1797222877
   }
 ]
