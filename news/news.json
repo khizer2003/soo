@@ -1,5 +1,71 @@
 [
   {
+    "id": "658e82df96a6",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+    "summary": "Year‑end recap of 12 biggest crypto stories, highlighting Bitcoin's bear market and a $6.3 B Binance hack.\nNegative sentiment likely to linger after the headline.",
+    "why": "A major exchange hack and continued Bitcoin weakness reinforce risk‑off sentiment across the market.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "ADA"
+    ],
+    "duration": "6 hours",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+    "published": 1798225262
+  },
+  {
+    "id": "599dc5b5498d",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+    "summary": "Bitcoin briefly reaches $50 K, but Glassnode warns the market bottom may not be in.\nPrice rally sparks optimism despite cautionary note.",
+    "why": "Breaking $50 K can trigger short‑term buying, though analyst warnings may temper the upside.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798214698
+  },
+  {
+    "id": "c6309dd9da83",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+    "summary": "AI security report: machines are now hacking systems autonomously.\nRaises concerns about crypto infrastructure safety.",
+    "why": "Heightened security fears can prompt risk‑off behavior, especially for assets reliant on smart contracts and oracles.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ENA"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+    "published": 1798214464
+  },
+  {
+    "id": "816a3269a59a",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+    "summary": "Public companies increase crypto holdings despite a market sell‑off.\nInstitutional buying signals confidence.",
+    "why": "Corporate exposure can buoy sentiment and provide price support for major coins.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+    "published": 1798210863
+  },
+  {
     "id": "3bb6ec3711c6",
     "direction": "bearish",
     "confidence": 85,
