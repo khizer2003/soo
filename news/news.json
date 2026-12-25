@@ -1,5 +1,39 @@
 [
   {
+    "id": "ebaf11b597be",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "summary": "Russia resumes missile strikes on Kyiv after ceasefire ends.\nMarkets see heightened geopolitical risk.",
+    "why": "Major war escalation triggers risk‑off sentiment, driving investors toward safe‑haven assets and away from riskier crypto positions.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "2-3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "published": 1798240896
+  },
+  {
+    "id": "c39293d3e667",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "summary": "Lido operator Launchnodes exits Ethereum validators after a security breach.\nStaking assets are being withdrawn.",
+    "why": "Security breach undermines confidence in Ethereum staking services, pressuring ETH‑related tokens and broader DeFi exposure.",
+    "coins": [
+      "ENA",
+      "LINK",
+      "UNI"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798235446
+  },
+  {
     "id": "658e82df96a6",
     "direction": "bearish",
     "confidence": 70,
@@ -3273,87 +3307,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
     "published": 1797384300
-  },
-  {
-    "id": "5fb21ccc5f1f",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-    "summary": "Bitcoin dormant for 15 years moves at record pace, says Galaxy. Activity spikes.",
-    "why": "Medium‑impact positive news on Bitcoin activity can boost short‑term buying pressure.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797372140
-  },
-  {
-    "id": "f44b334e746c",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
-    "summary": "DOJ charges facilitator of multi‑million‑dollar crypto scam in Myanmar. Enforcement action.",
-    "why": "High‑impact regulatory crackdown raises fear of further legal actions across the sector.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
-    "published": 1797371813
-  },
-  {
-    "id": "f36b6ae9133f",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-    "summary": "WisdomTree obtains SEC relief for tokenized ETF shares. New on‑chain fund structure.",
-    "why": "High‑impact SEC approval signals institutional acceptance, lifting market sentiment.",
-    "coins": [
-      "BTC",
-      "UNI",
-      "LINK"
-    ],
-    "duration": "2 weeks",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797371260
-  },
-  {
-    "id": "b9322c5c0086",
-    "direction": "bullish",
-    "confidence": 68,
-    "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-    "summary": "CFTC considers 24/7 crypto trading hours. Veteran input sought.",
-    "why": "High‑impact regulatory move could increase liquidity and attract more participants.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "DOT"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-    "published": 1797369548
-  },
-  {
-    "id": "96d8e389e1f0",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-    "summary": "Aave proposal to curb token borrowing cites risk over revenue. Governance debate.",
-    "why": "Medium‑impact news on a major DeFi protocol can dampen confidence in related assets.",
-    "coins": [
-      "ADA",
-      "LINK"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797369026
   }
 ]
