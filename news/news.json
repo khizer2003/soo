@@ -1,5 +1,55 @@
 [
   {
+    "id": "e7f11fdcd2ca",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+    "summary": "China bans the construction, sale, and storage of Bitcoin mining rigs.\nRegulators signal a crackdown on mining infrastructure.",
+    "why": "A direct attack on mining hardware reduces hashpower and miner profitability, pressuring BTC price and mining‑heavy coins.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+    "published": 1798181119
+  },
+  {
+    "id": "2ebaa0917761",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
+    "summary": "Bitcoin nears $50,000 as oil prices fall and tech stocks rebound.\nPositive risk‑on sentiment lifts crypto assets.",
+    "why": "Falling oil eases inflation fears while a tech rally boosts risk appetite, supporting BTC and correlated altcoins.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+    "published": 1798179141
+  },
+  {
+    "id": "90f0fad8c10e",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+    "summary": "Singapore and Hong Kong drive Asia’s tokenization surge in 2026.\nInfrastructure growth favours blockchain‑based assets.",
+    "why": "Increased tokenization activity benefits platforms and projects building on smart‑contract ecosystems, boosting UNI, ADA, LINK and SUI.",
+    "coins": [
+      "UNI",
+      "ADA",
+      "LINK",
+      "SUI"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+    "published": 1798164062
+  },
+  {
     "id": "0086f61d4b1b",
     "direction": "bearish",
     "confidence": 85,
@@ -3068,76 +3118,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1797369026
-  },
-  {
-    "id": "0376d896862a",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-    "summary": "Vitalik proposes 160‑bit security for Ethereum.\nPotential boost for Ethereum ecosystem projects.",
-    "why": "Higher security reduces risk of attacks, improving confidence in ETH‑based platforms.",
-    "coins": [
-      "UNI",
-      "LINK"
-    ],
-    "duration": "3 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797313091
-  },
-  {
-    "id": "139cfb463e12",
-    "direction": "bearish",
-    "confidence": 85,
-    "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-    "summary": "BTC drops below $44 k as dollar rally intensifies.\nChina adds to negative sentiment.",
-    "why": "Strong USD and weak Chinese data push risk assets lower, hurting BTC and correlated coins.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "ADA",
-      "DOGE",
-      "DOT",
-      "SUI"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
-    "published": 1797309763
-  },
-  {
-    "id": "0d3cccc432da",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-    "summary": "China’s key economic indicators disappoint.\nContinued weakness in November.",
-    "why": "China slowdown fuels risk‑off sentiment, pressuring crypto assets.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "ADA",
-      "DOT",
-      "SUI"
-    ],
-    "duration": "1 week",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-    "published": 1797305400
-  },
-  {
-    "id": "20bc768776ca",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "US states sue to block CFTC’s new prediction market rule",
-    "summary": "US states sue to block CFTC’s new prediction‑market rule.\nRegulatory uncertainty rises.",
-    "why": "Potential restriction on crypto‑based prediction markets hurts related tokens.",
-    "coins": [
-      "LINK",
-      "UNI"
-    ],
-    "duration": "2 weeks",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797298987
   }
 ]
