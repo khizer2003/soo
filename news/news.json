@@ -1,5 +1,40 @@
 [
   {
+    "id": "0086f61d4b1b",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "summary": "Tensions rise near Ukraine's front line as ceasefire stalls and combat alert remains.\nPotential for renewed fighting adds geopolitical risk.",
+    "why": "Escalating war heightens risk aversion, prompting investors to flee risk assets like crypto for safe havens.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "published": 1798145762
+  },
+  {
+    "id": "30dc6385018f",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
+    "summary": "Canadians urged to keep cash on hand after a cyber‑attack warning.\nBanking outage fears boost interest in alternative stores of value.",
+    "why": "Perceived vulnerability of traditional finance can drive short‑term demand for decentralized assets, especially Bitcoin.",
+    "coins": [
+      "BTC",
+      "ENA",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "published": 1798139787
+  },
+  {
     "id": "f653f91d669b",
     "direction": "bearish",
     "confidence": 78,
@@ -3104,36 +3139,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1797298987
-  },
-  {
-    "id": "d7ebab3231ce",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-    "summary": "24 states seek to halt CFTC prediction‑market rule.\nFederal regulator’s plan challenged.",
-    "why": "Widespread legal pushback creates prolonged regulatory risk for market‑linked assets.",
-    "coins": [
-      "LINK",
-      "UNI"
-    ],
-    "duration": "2 weeks",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-    "published": 1797293186
-  },
-  {
-    "id": "2a03ddd5f653",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
-    "summary": "NYC Council threatens Polymarket with subpoena.\nHeated hearing over prediction markets.",
-    "why": "Legal pressure on a major prediction‑market platform signals tighter oversight.",
-    "coins": [
-      "LINK"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
-    "published": 1797292772
   }
 ]
