@@ -1,5 +1,176 @@
 [
   {
+    "id": "3bb6ec3711c6",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+    "summary": "Coinbase suffered an $80M exploit via deposit-processing bug.\nUser funds were at risk but exchange claims safety.",
+    "why": "Exchange security breach shakes confidence, can trigger sell‑offs across crypto.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK",
+      "ENA",
+      "WIF",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+    "published": 1798208670
+  },
+  {
+    "id": "583f584bfa88",
+    "direction": "bearish",
+    "confidence": 90,
+    "title": "China warns of global economic chaos over US chip law",
+    "summary": "China warns of global chaos from US chip legislation.\nTrump says it could spark a large trade war.",
+    "why": "Potential trade war raises risk‑off sentiment, hurting risk assets including crypto.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK",
+      "ENA",
+      "WIF",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "published": 1798207280
+  },
+  {
+    "id": "64d59802d1c0",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+    "summary": "Coinbase confirms a Christmas‑day exploit, assures funds are safe.\nThe breach highlights ongoing security concerns.",
+    "why": "Reinforces negative sentiment from earlier exploit, may cause short‑term sell‑off.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK",
+      "ENA",
+      "WIF",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798205501
+  },
+  {
+    "id": "98c68e63082f",
+    "direction": "bullish",
+    "confidence": 78,
+    "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+    "summary": "SEC moves to integrate crypto with traditional finance.\nNew guidance aims to lower regulatory barriers.",
+    "why": "Regulatory clarity from the SEC is bullish for overall market participation.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK",
+      "ENA",
+      "WIF",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+    "published": 1798203600
+  },
+  {
+    "id": "a3b91937aeaf",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+    "summary": "Sanctioned Russian bank Sberbank launches Bitcoin trading for all clients.\nExpands access in a major market.",
+    "why": "Increased institutional access to BTC boosts demand and legitimacy.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+    "published": 1798201800
+  },
+  {
+    "id": "7848bbbfb57b",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+    "summary": "Ripple advances XRP’s quantum‑resistant upgrade, targeting March 2027 vote.\nSecurity enhancement aims to future‑proof the network.",
+    "why": "Proactive security upgrade strengthens confidence in XRP.",
+    "coins": [
+      "XRP"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+    "published": 1798198200
+  },
+  {
+    "id": "11c35c94d424",
+    "direction": "bullish",
+    "confidence": 88,
+    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+    "summary": "Bitcoin reaches $50K for the first time in two weeks, sustaining a holiday rally.\nMomentum driven by festive buying.",
+    "why": "Price breakout reinforces bullish sentiment for BTC and related assets.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798191745
+  },
+  {
+    "id": "3c92bed4cad4",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+    "summary": "Cardano requests ADA holders to update its constitution before a major upgrade.\nGovernance participation is encouraged.",
+    "why": "Active community governance signals healthy development, supportive for ADA price.",
+    "coins": [
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+    "published": 1798191478
+  },
+  {
+    "id": "904fb547c6c7",
+    "direction": "bullish",
+    "confidence": 82,
+    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+    "summary": "Bitcoin ETFs attracted $282M on Christmas Eve, reversing prior outflows.\nInflows suggest renewed investor interest.",
+    "why": "ETF inflows provide fresh capital, bullish for BTC and broader market.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798188247
+  },
+  {
     "id": "e7f11fdcd2ca",
     "direction": "bearish",
     "confidence": 85,
