@@ -1,5 +1,39 @@
 [
   {
+    "id": "2bee758ac9f7",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+    "summary": "AI crime‑detection models for Bitcoin underperform.\nRaises doubts on enforcement tools.",
+    "why": "High‑profile AI security claims falling short can erode confidence in anti‑fraud measures, pressuring BTC price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+    "published": 1798288200
+  },
+  {
+    "id": "95f0cf681c2f",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+    "summary": "EU MiCA registry shows flaws after two years.\nSignals regulatory challenges for crypto firms.",
+    "why": "Regulatory cracks in the EU’s flagship framework increase compliance uncertainty, hurting major tokens.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "LINK",
+      "UNI"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798286400
+  },
+  {
     "id": "ebaf11b597be",
     "direction": "bearish",
     "confidence": 80,
@@ -3050,196 +3084,5 @@
     "source": "Decrypt",
     "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
     "published": 1797448632
-  },
-  {
-    "id": "9535da66d684",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
-    "summary": "Initia suffers a $3.5 M exploit, third attack in two months.\nContinued security breaches hurt confidence.",
-    "why": "Repeated hacks increase risk perception across the ecosystem, prompting short‑term sell pressure.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "LINK"
-    ],
-    "duration": "3 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
-    "published": 1797437223
-  },
-  {
-    "id": "e593ac6fd4b0",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
-    "summary": "Bitcoin stalls below $44 k as spot ETF outflows mount.\nDemand doubts surface.",
-    "why": "ETF outflows signal waning institutional appetite, pressuring BTC price.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-    "published": 1797434150
-  },
-  {
-    "id": "7558a2b94860",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
-    "summary": "Tokenized funds now usable as DeFi collateral on Injective.\nNew bridge between traditional assets and DeFi.",
-    "why": "Expands collateral options, likely boosting demand for DeFi tokens.",
-    "coins": [
-      "UNI",
-      "LINK",
-      "DOT",
-      "ENA"
-    ],
-    "duration": "5 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-    "published": 1797429600
-  },
-  {
-    "id": "3f15763e5092",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-    "summary": "AI‑generated research claims theoretical break of Bitcoin ECC, impractical now.\nSecurity‑focused headline.",
-    "why": "Even theoretical threats can spook investors, creating short‑term downside pressure.",
-    "coins": [
-      "BTC",
-      "LINK"
-    ],
-    "duration": "2 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-    "published": 1797429346
-  },
-  {
-    "id": "8da0b5ded291",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "summary": "Largest Ukraine‑Russia prisoner swap signals de‑escalation.\nRisk‑off sentiment may lift crypto assets.",
-    "why": "War risk reduction is a high‑impact macro factor that eases investor fear, benefiting BTC as a risk asset.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "published": 1797427003
-  },
-  {
-    "id": "31ce8bbb6cd9",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
-    "summary": "Turkey arrests individuals promoting crypto prediction markets.\nFirst known crackdown of its kind.",
-    "why": "Regulatory action is a high‑weight factor that can dampen sentiment across crypto, especially speculative tokens.",
-    "coins": [
-      "DOGE",
-      "ADA"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-    "published": 1797426809
-  },
-  {
-    "id": "47f434fb7e53",
-    "direction": "bullish",
-    "confidence": 75,
-    "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-    "summary": "Coinbase adds BlackRock iShares ETFs to Base.\nAllows non‑US investors 24/7 tokenized fund access.",
-    "why": "Institutional exposure via tokenized ETFs is a medium‑high catalyst for BTC and for WisdomTree’s token (WIF).",
-    "coins": [
-      "BTC",
-      "WIF"
-    ],
-    "duration": "3 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-    "published": 1797426062
-  },
-  {
-    "id": "4c538d194794",
-    "direction": "bullish",
-    "confidence": 78,
-    "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-    "summary": "BlackRock expands iShares reach with Coinbase tokenized funds.\nFurther bridges traditional finance and crypto.",
-    "why": "Regulatory‑friendly tokenized products boost confidence in crypto as an asset class.",
-    "coins": [
-      "BTC",
-      "WIF"
-    ],
-    "duration": "4 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-    "published": 1797426000
-  },
-  {
-    "id": "7452690969ee",
-    "direction": "bullish",
-    "confidence": 78,
-    "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
-    "summary": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs on Base.\n24/7 trading for global investors.",
-    "why": "Same institutional tailwind as above, reinforcing bullish pressure on BTC and WIF.",
-    "coins": [
-      "BTC",
-      "WIF"
-    ],
-    "duration": "4 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
-    "published": 1797426000
-  },
-  {
-    "id": "274135988638",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Live updates: Bitcoin set to re-test lows as stocks and dollar surge",
-    "summary": "Bitcoin set to retest lows as stocks and the dollar surge.\nRisk‑on assets under pressure.",
-    "why": "High‑weight macro move (strong dollar, equity rally) typically drags BTC lower.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 day",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-    "published": 1797422463
-  },
-  {
-    "id": "a510d3afb51f",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
-    "summary": "Curve Finance integrates Chainlink into Block Oracle.\n2‑of‑3 setup with LayerZero for reliability.",
-    "why": "Direct adoption of Chainlink boosts its utility and price prospects.",
-    "coins": [
-      "LINK"
-    ],
-    "duration": "5 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-    "published": 1797418800
-  },
-  {
-    "id": "9326c2c60809",
-    "direction": "bearish",
-    "confidence": 78,
-    "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
-    "summary": "Century‑old Wall Street signal flashes red as US rates rise.\nMay signal deeper market slide.",
-    "why": "Higher rates are a high‑weight negative for risk assets, including BTC.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
-    "published": 1797417946
   }
 ]
