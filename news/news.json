@@ -1,5 +1,111 @@
 [
   {
+    "id": "72ade3b2430a",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+    "summary": "North Korean hackers breached Binance executives' computers.\n$6.3 bn stolen, data from investors and Tether accessed.",
+    "why": "Exchange security breach shakes confidence in custodial platforms, prompting sell‑offs across major coins.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "LINK",
+      "UNI"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+    "published": 1798312196
+  },
+  {
+    "id": "a7e763740a68",
+    "direction": "bearish",
+    "confidence": 78,
+    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "summary": "Turkey places Hamas chief under protection amid Israeli assassination fears.\nEscalating Middle‑East tensions raise geopolitical risk.",
+    "why": "Heightened war risk drives investors toward risk‑off assets, dampening crypto demand.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "published": 1798311839
+  },
+  {
+    "id": "63104632ab89",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "summary": "Hezbollah protests block Beirut airport and roads.\nLargest showdown in years between Hezbollah and the government.",
+    "why": "Regional instability adds to global risk‑off sentiment, pressuring crypto prices.",
+    "coins": [
+      "BTC",
+      "ADA"
+    ],
+    "duration": "4 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "published": 1798309667
+  },
+  {
+    "id": "2ea78e790bfe",
+    "direction": "bearish",
+    "confidence": 88,
+    "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+    "summary": "Coinbase reports $86 m loss from a Christmas‑day hack.\nOn‑chain data shows rehearsed withdrawal pattern.",
+    "why": "Another major exchange hack fuels fear of custodial vulnerabilities, prompting short‑term sell pressure.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "LINK"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+    "published": 1798308759
+  },
+  {
+    "id": "aa7f2c28dad2",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+    "summary": "US crypto regulation year‑in‑review outlines 2027 stakes.\nCongressional hearings and potential tighter rules highlighted.",
+    "why": "Regulatory uncertainty is a high‑impact factor; prospects of stricter rules weigh on market sentiment.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK",
+      "ENA",
+      "WIF",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798308000
+  },
+  {
+    "id": "5c0acc29f379",
+    "direction": "bearish",
+    "confidence": 90,
+    "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+    "summary": "XRP 2026 recap: Ripple gets a bank charter, Moody’s rating, but XRP falls below $1.\nHolders see a 79 % drawdown.",
+    "why": "Major negative price movement for XRP after mixed corporate news hurts sentiment for the token specifically.",
+    "coins": [
+      "XRP"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+    "published": 1798304463
+  },
+  {
     "id": "2bee758ac9f7",
     "direction": "bearish",
     "confidence": 80,
@@ -3034,55 +3140,5 @@
     "source": "Decrypt",
     "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
     "published": 1797453363
-  },
-  {
-    "id": "31e389a05003",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-    "summary": "Banks suffer record losing streak, pushing sector into bear market.\nFlattening yield curve and cyber worries heighten risk‑off mood.",
-    "why": "Banking sector weakness often drags down risk assets, including major cryptocurrencies.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "ADA"
-    ],
-    "duration": "1 week",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-    "published": 1797449870
-  },
-  {
-    "id": "8109991f2158",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
-    "summary": "Robinhood applies for OCC national trust charter to offer crypto custody.\nPotentially expands regulated crypto services.",
-    "why": "A major broker gaining custodial capability can increase institutional inflows into crypto.",
-    "coins": [
-      "BTC",
-      "UNI",
-      "LINK"
-    ],
-    "duration": "2 weeks",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
-    "published": 1797448902
-  },
-  {
-    "id": "f58ec165d7c7",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-    "summary": "Cathie Wood’s ARK adds $16 M of Coinbase and Circle at one‑year lows.\nETF manager shows confidence in crypto‑linked equities.",
-    "why": "Institutional buying of crypto‑related stocks often lifts sentiment for the underlying assets.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-    "published": 1797448632
   }
 ]
