@@ -1,5 +1,21 @@
 [
   {
+    "id": "0e82ace41198",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "summary": "Hezbollah's top commander targeted in an Israeli air strike. Marks the biggest Israeli attack on the group since the new PM took office.",
+    "why": "Escalation of Middle‑East conflict raises geopolitical risk, prompting investors to flee risk assets including cryptocurrencies, especially BTC.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "published": 1798321090
+  },
+  {
     "id": "72ade3b2430a",
     "direction": "bearish",
     "confidence": 85,
@@ -3042,103 +3058,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1797465263
-  },
-  {
-    "id": "c2c802fd376a",
-    "direction": "bullish",
-    "confidence": 80,
-    "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
-    "summary": "SEC clarifies certain lending pools are not securities.\nDeFi lending faces fewer regulatory hurdles.",
-    "why": "Provides legal certainty for pool operators, likely spurring new liquidity and token demand.",
-    "coins": [
-      "UNI",
-      "ENA",
-      "LINK",
-      "DOT"
-    ],
-    "duration": "4 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-    "published": 1797460509
-  },
-  {
-    "id": "c1ace0033f7a",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-    "summary": "GPT‑6.3 can infer hidden information from video.\nRaises privacy and security concerns for crypto users.",
-    "why": "AI advances that could compromise anonymity may dampen enthusiasm for privacy‑focused assets.",
-    "coins": [
-      "BTC",
-      "ENA"
-    ],
-    "duration": "2 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-    "published": 1797459302
-  },
-  {
-    "id": "b0f33aea75a6",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-    "summary": "Schwab strategist says AI economics could revive Bitcoin mining.\nLower AI compute costs may improve miner margins.",
-    "why": "A positive outlook for mining profitability supports BTC price and network security.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "3 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797457486
-  },
-  {
-    "id": "6365fb26394a",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-    "summary": "Commodity markets split as crypto platforms gain 24/7 trading ground.\nMore continuous access could boost crypto liquidity.",
-    "why": "Expanded trading hours attract institutional flow, benefitting major coins.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "DOT"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797455993
-  },
-  {
-    "id": "2d5caa0aa325",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-    "summary": "Four UN peacekeepers killed by Israeli artillery in Syria.\nEscalating conflict adds risk‑off pressure.",
-    "why": "Major war escalation triggers risk‑off sentiment, hurting risk assets like crypto.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "published": 1797453994
-  },
-  {
-    "id": "4eba8ad21b46",
-    "direction": "bearish",
-    "confidence": 85,
-    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-    "summary": "Chinese researcher uses OpenAI to find new attack on Bitcoin signatures.\nPotential quantum‑style threat raises security concerns.",
-    "why": "Even theoretical attacks on Bitcoin’s cryptography can spook investors and drive prices down.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 weeks",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-    "published": 1797453363
   }
 ]
