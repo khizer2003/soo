@@ -1,5 +1,37 @@
 [
   {
+    "id": "05e032d019d5",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+    "summary": "Bitcoin ETFs attract $282 M inflows on Christmas Eve.\nZcash fund leads performance.",
+    "why": "ETF inflows signal renewed institutional interest, supporting BTC price and sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+    "published": 1798397959
+  },
+  {
+    "id": "9149d3ee71f3",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "The $10B question: Where is crypto safe after 2026?",
+    "summary": "Discussion on crypto safety after 2026.\nMentions potential quantum/AI threats.",
+    "why": "Security‑focused warnings can trigger risk‑off behavior across major coins.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798394400
+  },
+  {
     "id": "10a2b457d8c8",
     "direction": "bearish",
     "confidence": 80,
@@ -2644,167 +2676,5 @@
     "source": "CoinDesk",
     "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
     "published": 1797544022
-  },
-  {
-    "id": "4675f3d12425",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Japan’s megabanks near stablecoin trading approval: Report",
-    "summary": "Japan megabanks near approval to trade stablecoins.\nPotential boost to crypto liquidity in a major market.",
-    "why": "Regulatory green‑light for stablecoin trading can increase demand for BTC and other assets used as collateral.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "DOGE"
-    ],
-    "duration": "2 weeks",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797540943
-  },
-  {
-    "id": "a640f88f492d",
-    "direction": "bullish",
-    "confidence": 75,
-    "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-    "summary": "UBS launches stablecoin reserve fund, plans tokenized shares for 2027.\nInstitutional entry into crypto assets.",
-    "why": "Major bank participation signals growing acceptance, likely to lift sentiment for BTC and related tokens.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "WIF"
-    ],
-    "duration": "2 weeks",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-    "published": 1797540273
-  },
-  {
-    "id": "78eb458a4935",
-    "direction": "bearish",
-    "confidence": 85,
-    "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-    "summary": "JPMorgan flags Bitcoin positioning as ‘extremely bearish’ over quantum fears.\nTop bank warns of quantum risk to BTC.",
-    "why": "A leading financial institution’s stark warning on quantum threats can trigger short‑term sell pressure on Bitcoin.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-    "published": 1797538920
-  },
-  {
-    "id": "5a8c08fbb5bf",
-    "direction": "bullish",
-    "confidence": 60,
-    "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-    "summary": "Mercado Bitcoin resumes crypto withdrawals after hack.\nExchange restores access to BTC, ETH, USDT.",
-    "why": "Recovery of a major Latin American exchange restores user confidence and may spur modest buying.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "3 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-    "published": 1797537941
-  },
-  {
-    "id": "62f0d174e4c4",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-    "summary": "S&P ranks Ethereum lowest risk for DeFi lending.\nPositive signal for DeFi ecosystem.",
-    "why": "A top rating for Ethereum’s DeFi risk profile benefits related infrastructure tokens, especially LINK and other DeFi assets.",
-    "coins": [
-      "LINK",
-      "ADA",
-      "DOT"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797537906
-  },
-  {
-    "id": "e9f085d83028",
-    "direction": "bullish",
-    "confidence": 80,
-    "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-    "summary": "SEC staff memo says DeFi lending isn’t a securities transaction.\nRegulatory clarity for permissionless protocols.",
-    "why": "Reduces legal uncertainty for DeFi platforms, boosting demand for tokens like UNI, ADA and LINK.",
-    "coins": [
-      "UNI",
-      "ADA",
-      "LINK"
-    ],
-    "duration": "2 weeks",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-    "published": 1797533163
-  },
-  {
-    "id": "c9b811bf987b",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Russia, Brazil move to close gaps in crypto regulation",
-    "summary": "Russia and Brazil tighten crypto regulation.\nAuthorities close regulatory gaps.",
-    "why": "Stricter rules in two large economies dampen market sentiment and could limit cross‑border flows.",
-    "coins": [
-      "BTC",
-      "XRP"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797533133
-  },
-  {
-    "id": "77cee5f13857",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-    "summary": "Ondo Perps adopts Chainlink Data Streams for US stock perps.\n24/5 price feeds improve reliability.",
-    "why": "Increases demand for Chainlink’s oracle services, supporting LINK price.",
-    "coins": [
-      "LINK"
-    ],
-    "duration": "5 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-    "published": 1797530702
-  },
-  {
-    "id": "d6d1e386ae6d",
-    "direction": "bullish",
-    "confidence": 60,
-    "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-    "summary": "Bitcoin posts a strong bounce; fear index stays low.\nAnalysts spot a possible double bottom.",
-    "why": "Technical upside suggests short‑term buying pressure on BTC.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "3 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-    "published": 1797530518
-  },
-  {
-    "id": "f4ce73a33c72",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-    "summary": "Crypto lobby reshapes Washington strategy after Democratic win.\nPotential for friendlier regulation.",
-    "why": "A more supportive political environment could ease future regulatory pressure on the market.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "ADA"
-    ],
-    "duration": "2 weeks",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797527526
   }
 ]
