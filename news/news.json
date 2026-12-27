@@ -3022,41 +3022,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
     "published": 1797482100
-  },
-  {
-    "id": "b701473f5e00",
-    "direction": "bullish",
-    "confidence": 80,
-    "title": "SEC staff says certain DeFi lending activities don’t require registration",
-    "summary": "SEC staff says many DeFi lending activities are exempt from registration.\nRegulatory relief for DeFi platforms.",
-    "why": "Reduces compliance costs and uncertainty, encouraging capital inflow into DeFi protocols.",
-    "coins": [
-      "UNI",
-      "ENA",
-      "LINK",
-      "DOT"
-    ],
-    "duration": "5 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797468255
-  },
-  {
-    "id": "c9469de26177",
-    "direction": "bullish",
-    "confidence": 75,
-    "title": "Robinhood joins crypto firms seeking US national bank charters",
-    "summary": "Robinhood applies for a U.S. national bank charter.\nPotentially bridges crypto and traditional banking.",
-    "why": "A banking charter could bring more fiat on‑ramps and institutional credibility to crypto trading.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "ADA",
-      "DOT"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797465263
   }
 ]
