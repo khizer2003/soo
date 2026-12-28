@@ -1,5 +1,20 @@
 [
   {
+    "id": "fa87767a45d9",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+    "summary": "Bitcoin mining difficulty falls 5.9%, the first decline in 2026. Miner revenue hits an all‑time low as hashpower shifts to AI.\nShort‑term price pressure expected.",
+    "why": "Lower difficulty reflects reduced miner revenue and hashpower, raising security concerns and signaling weak demand, which can weigh on BTC sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+    "published": 1798406435
+  },
+  {
     "id": "05e032d019d5",
     "direction": "bullish",
     "confidence": 70,
@@ -2573,108 +2588,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1797558314
-  },
-  {
-    "id": "89217499c244",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-    "summary": "AI tool accelerates hacking attacks on services. Cyber‑security threats intensify across the sector.",
-    "why": "Heightened security fears can trigger sell‑offs as investors worry about potential breaches of crypto platforms.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "ADA",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "published": 1797553968
-  },
-  {
-    "id": "2fdd93ec0603",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-    "summary": "Block hit with $964 M AML penalty. Regulators crack down on crypto‑related financial services.",
-    "why": "Large enforcement action underscores regulatory risk, dampening confidence in crypto‑linked apps and assets.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "ADA",
-      "LINK"
-    ],
-    "duration": "5 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797553082
-  },
-  {
-    "id": "86121e3e56a7",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-    "summary": "Ledger breach exposes wallet customer data.\nScammers could impersonate support staff.",
-    "why": "A security breach at a major hardware wallet provider erodes trust in crypto custodial solutions, prompting short‑term sell pressure.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-    "published": 1797548381
-  },
-  {
-    "id": "8221d1b10864",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-    "summary": "Block to pay nearly $1 B for Cash App AML failures.\nRegulators flag lax anti‑money‑laundering controls.",
-    "why": "Large AML settlement highlights regulatory risk for crypto on mainstream platforms, dampening sentiment.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "XRP"
-    ],
-    "duration": "1 week",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-    "published": 1797547273
-  },
-  {
-    "id": "4001b117d01c",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-    "summary": "North Korean hackers net $8 B, AI IPOs could affect crypto.\nSecurity concerns dominate headlines.",
-    "why": "A record‑size hack underscores ongoing security vulnerabilities, prompting risk‑off behavior across major coins.",
-    "coins": [
-      "BTC",
-      "ADA",
-      "DOT"
-    ],
-    "duration": "3 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797544948
-  },
-  {
-    "id": "1bfaa533f9c0",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-    "summary": "Block settles $1 B BSA violations.\nFurther proof of AML enforcement on crypto platforms.",
-    "why": "Reinforces regulatory pressure on crypto‑related services, likely to weigh on market sentiment.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "XRP"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-    "published": 1797544022
   }
 ]
