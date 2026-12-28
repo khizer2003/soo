@@ -1,5 +1,148 @@
 [
   {
+    "id": "f497697e7ac0",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+    "summary": "Mt. Gox moves $1.66 B of Bitcoin to new wallets after a six‑month pause. Transactions then forwarded onward.",
+    "why": "Large, unexplained Bitcoin movements revive fears of exchange instability and can trigger sell pressure.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+    "published": 1798441302
+  },
+  {
+    "id": "fcdc6656132b",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+    "summary": "XRP bulls still haven’t solved the 2017 legal problem, despite 2027 being near.",
+    "why": "Ongoing regulatory uncertainty keeps XRP under pressure and discourages new investment.",
+    "coins": [
+      "XRP"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+    "published": 1798435888
+  },
+  {
+    "id": "5ecb564c32ed",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+    "summary": "Bitcoin mining difficulty set to decline for the first time since 2009.",
+    "why": "Lower difficulty eases miner costs, often interpreted as a sign of upcoming price support.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+    "published": 1798434530
+  },
+  {
+    "id": "e62f2fa4563b",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+    "summary": "Holiday‑season crypto hacks hit a record high, spoiling the Christmas mood.",
+    "why": "Security breaches erode confidence, prompting short‑term sell‑offs across major tokens.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "UNI",
+      "ADA"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798433419
+  },
+  {
+    "id": "8cdaa9585798",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+    "summary": "Bitcoin slips below $48,500 as Trump clears the way for China chip curbs.",
+    "why": "Potential restrictions on mining equipment raise concerns about hashrate and profitability.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "6 hours",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+    "published": 1798430665
+  },
+  {
+    "id": "79f0f2b95966",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+    "summary": "Bitcoin drops to $48.5 K as the Christmas rally loses momentum.",
+    "why": "Price correction after a short‑term rally signals short‑term weakness in market sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "6 hours",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798428504
+  },
+  {
+    "id": "e8bfb6307dac",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "summary": "Trump calls the Fed the ‘most dangerous enemy’ and urges lower interest rates.",
+    "why": "Expectations of looser monetary policy are traditionally supportive of risk assets like crypto.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "published": 1798424942
+  },
+  {
+    "id": "303ad0a49d8f",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+    "summary": "Israeli officer indictment and Polymarket bets on Yemen strike raise geopolitical tension.",
+    "why": "Escalating conflict heightens risk‑off sentiment, pressuring crypto as investors seek safety.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+    "published": 1798423749
+  },
+  {
+    "id": "16f96fa2f26a",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+    "summary": "Coinbase suffers a Christmas‑time exploit; Bitcoin’s Santa rally stalls.",
+    "why": "Security breach on a major exchange fuels fear of further hacks, prompting sell pressure.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "UNI",
+      "ADA"
+    ],
+    "duration": "1 day",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798422083
+  },
+  {
     "id": "fa87767a45d9",
     "direction": "bearish",
     "confidence": 65,
@@ -2508,85 +2651,5 @@
     "source": "CoinDesk",
     "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
     "published": 1797580330
-  },
-  {
-    "id": "c9a4822fe41a",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-    "summary": "Ether reclaims #2 spot from USDT.\nBitcoin slips below $45K.",
-    "why": "Strong ETH performance lifts ecosystem tokens, especially Uniswap (UNI).",
-    "coins": [
-      "UNI"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797578655
-  },
-  {
-    "id": "02325d82a9c6",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-    "summary": "JPMorgan cites quantum fears, traders turn extremely bearish.\nJustin Drake warns of cryptographic attack.",
-    "why": "Quantum‑computing risk creates fear of Bitcoin’s security, pulling BTC lower.",
-    "coins": [
-      "BTC",
-      "LINK"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-    "published": 1797572400
-  },
-  {
-    "id": "705372e88ef3",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-    "summary": "Crypto firms argue for flexible Ethereum quantum upgrade.\nFlexibility reduces risk.",
-    "why": "Improved upgrade outlook benefits Ethereum ecosystem tokens like UNI and DOT.",
-    "coins": [
-      "UNI",
-      "DOT"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797569026
-  },
-  {
-    "id": "942011b6be21",
-    "direction": "bullish",
-    "confidence": 60,
-    "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
-    "summary": "Coinbase CEO pushes AI agents and agentic finance.\nNew in‑app AI features.",
-    "why": "Innovation from a major exchange boosts confidence in BTC and popular retail token DOGE.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "3 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
-    "published": 1797561409
-  },
-  {
-    "id": "10de6521433e",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-    "summary": "Coinbase adds retail perpetual futures in Australia. Expands access to crypto derivatives for retail traders.",
-    "why": "More trading products boost volume and signal growing regulatory acceptance, supporting market sentiment.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "UNI"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797558314
   }
 ]
