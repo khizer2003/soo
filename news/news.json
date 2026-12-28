@@ -1,5 +1,120 @@
 [
   {
+    "id": "26dc913d8d16",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+    "summary": "US airstrikes on Cuba and AI chip export limits spark risk‑off. Bitcoin slips below $48,000.",
+    "why": "Geopolitical conflict and trade restrictions raise uncertainty, prompting investors to flee risky assets.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+    "published": 1798480247
+  },
+  {
+    "id": "0386c1857c65",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+    "summary": "Mt. Gox‑linked wallets move 34,358 BTC, leaving only ~28 BTC behind.",
+    "why": "Large, unexpected Bitcoin movement from a defunct exchange raises fear of sell‑pressure and market instability.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+    "published": 1798477081
+  },
+  {
+    "id": "dd349d072b4a",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+    "summary": "Bitcoin steadies near $48.5K as US strikes on Cuba weigh on equities.",
+    "why": "Continued geopolitical tension keeps risk appetite low, limiting Bitcoin upside.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798476209
+  },
+  {
+    "id": "6533365b29b9",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+    "summary": "Michael Saylor raises $300 M but buys no Bitcoin; proceeds go to buybacks and cash.",
+    "why": "The largest corporate Bitcoin holder signals reduced demand, dampening bullish sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+    "published": 1798474935
+  },
+  {
+    "id": "880053f4825e",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+    "summary": "Strategy pauses Bitcoin purchases, spends $243 M on STRC buyback; Strive adds 94 BTC.",
+    "why": "Corporate capital is diverted away from Bitcoin, suggesting weaker institutional appetite.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+    "published": 1798473508
+  },
+  {
+    "id": "5f7ddf4b06d9",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+    "summary": "Quantum computers become more reliable; cryptographic security timelines shrink.",
+    "why": "Advances raise long‑term security concerns for all major cryptocurrencies, prompting caution.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK",
+      "ENA",
+      "WIF",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "2 weeks",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+    "published": 1798470063
+  },
+  {
+    "id": "7ea95f39ad8c",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+    "summary": "Strategy pauses Bitcoin buying, redirects $243 M to STRC share buyback.",
+    "why": "Further evidence of reduced corporate demand for Bitcoin, weighing on sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798467423
+  },
+  {
     "id": "f497697e7ac0",
     "direction": "bearish",
     "confidence": 70,
@@ -2458,198 +2573,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
     "published": 1797617172
-  },
-  {
-    "id": "10399d654c82",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-    "summary": "Coinbase drops identity‑verification provider after breach.\nCustomer data exposed.",
-    "why": "Security breach at a major exchange fuels fear of further hacks, pressuring prices.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "4 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-    "published": 1797616323
-  },
-  {
-    "id": "a2bdada76828",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-    "summary": "Bitcoin climbs back above $45K as Japan hikes rates.\n31‑year‑high interest rate noted.",
-    "why": "Higher Japanese rates weaken yen, prompting investors toward BTC as a hedge.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797615644
-  },
-  {
-    "id": "8a59c5f6ad86",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "summary": "Fed may scrap the ‘dot plot’ for rate signaling.\nUncertainty around future policy.",
-    "why": "Ambiguity in monetary policy heightens market volatility and risk aversion.",
-    "coins": [
-      "BTC",
-      "ADA",
-      "DOT"
-    ],
-    "duration": "1 week",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-    "published": 1797613862
-  },
-  {
-    "id": "bc8b3ee6fc20",
-    "direction": "bullish",
-    "confidence": 60,
-    "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-    "summary": "Ethereum devs drop 20 proposals to focus on post‑quantum security.\nPrioritizing network resilience.",
-    "why": "Commitment to future‑proofing strengthens confidence in Ethereum‑based assets.",
-    "coins": [
-      "UNI",
-      "LINK",
-      "DOT"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-    "published": 1797612835
-  },
-  {
-    "id": "2334406d78b0",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-    "summary": "Fed President warns AI‑driven inflation may force higher rates.\nHigher rates typically depress crypto prices.",
-    "why": "Higher interest rates reduce risk appetite and increase borrowing costs, hurting BTC and other assets.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "DOT"
-    ],
-    "duration": "1 week",
-    "source": "CNBC Markets",
-    "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-    "published": 1797605296
-  },
-  {
-    "id": "448d21b92718",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-    "summary": "Ukraine strikes a bridge in Crimea, raising war tensions.\nGeopolitical risk usually pushes investors away from crypto.",
-    "why": "Escalation of the Russia‑Ukraine conflict heightens global risk aversion, pressuring BTC and other risk‑on tokens.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "3 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "published": 1797605063
-  },
-  {
-    "id": "a9471c3bca31",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Bitget secures Dubai license for spot and margin crypto trading",
-    "summary": "Bitget obtains a Dubai license for spot and margin trading.\nRegulatory approval expands exchange reach.",
-    "why": "A new licensed venue boosts liquidity and confidence, supporting BTC and high‑volume altcoins.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "LINK"
-    ],
-    "duration": "2 weeks",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797604531
-  },
-  {
-    "id": "d1b3d4bfcdd2",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
-    "summary": "Bittensor shifts validators to post‑quantum signatures.\nQuantum‑era warnings raise security concerns.",
-    "why": "Fears of quantum attacks can trigger short‑term sell pressure across major cryptocurrencies.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "DOT"
-    ],
-    "duration": "4 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
-    "published": 1797602400
-  },
-  {
-    "id": "78703794261d",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-    "summary": "North Korean hackers impersonated a crypto firm to steal assets.\nHigh‑profile breach highlights security risks.",
-    "why": "Security incidents erode confidence, prompting risk‑off behavior in BTC and other tokens.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "5 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-    "published": 1797599916
-  },
-  {
-    "id": "0a0523dab4fe",
-    "direction": "bullish",
-    "confidence": 60,
-    "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-    "summary": "Analysts see Bitcoin's $40 K zone as a support level.\nBuyers are accumulating below recent lows.",
-    "why": "Perceived technical support can attract buying pressure, nudging BTC higher.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "12 hours",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-    "published": 1797598558
-  },
-  {
-    "id": "b92eca9c9616",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Bitcoin’s year in summary: More pain, less gain",
-    "summary": "Year‑end recap: Bitcoin endured more pain than gain.\nNegative narrative may weigh on sentiment.",
-    "why": "A pessimistic summary can reinforce bearish bias among traders.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 day",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-    "published": 1797596560
-  },
-  {
-    "id": "958e657ca860",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
-    "summary": "BOJ raises rates to 31‑year high.\nGlobal tightening pressures crypto.",
-    "why": "Higher interest rates reduce risk appetite, hurting BTC and broader crypto.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "4 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-    "published": 1797580330
   }
 ]
