@@ -1,5 +1,163 @@
 [
   {
+    "id": "354b339c6a43",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+    "summary": "Bitcoin ETFs see $449M inflows over three days.\nThe inflow extends the post‑Christmas rally.",
+    "why": "Large inflows signal strong institutional demand for BTC, supporting price momentum.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798532949
+  },
+  {
+    "id": "933d19199333",
+    "direction": "bullish",
+    "confidence": 80,
+    "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+    "summary": "South Korea eases blockchain rules for banks.\nLiquidity providers can reduce exchange concentration.",
+    "why": "Regulatory easing in a major crypto market encourages adoption and improves market liquidity.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+    "published": 1798531951
+  },
+  {
+    "id": "5a3d427f5a0a",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+    "summary": "AI‑driven mining scam expands to Claude and Cursor logins.\nTargets crypto‑related accounts.",
+    "why": "Security concerns around AI‑enabled attacks raise fear of compromised wallets and mining operations.",
+    "coins": [
+      "BTC",
+      "ENA"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+    "published": 1798527923
+  },
+  {
+    "id": "7abae04d045e",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+    "summary": "U.S. 10‑year yield may close 2026 above 5%.\nHigher yields pressure risk assets.",
+    "why": "Rising Treasury yields increase the opportunity cost of holding non‑yielding crypto, dampening demand.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+    "published": 1798527328
+  },
+  {
+    "id": "d498b8572a1f",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "summary": "UN warns of escalating conflict in Sudan.\nCross‑border fighting intensifies.",
+    "why": "Geopolitical risk prompts risk‑off sentiment, hurting speculative assets like crypto.",
+    "coins": [
+      "BTC",
+      "XRP"
+    ],
+    "duration": "4 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+    "published": 1798521102
+  },
+  {
+    "id": "c91e46500b1a",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+    "summary": "Zcash jumps 5% as BTC, ETH and SOL rally.\nAsian chip stocks also climb.",
+    "why": "Broad market strength lifts Bitcoin and correlated altcoins, reinforcing bullish bias.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+    "published": 1798521002
+  },
+  {
+    "id": "b7f057cb4dd0",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+    "summary": "Coinbase hack traced back 19 months of planning.\nBitOK details the breach.",
+    "why": "A major exchange security breach fuels fear of further attacks, pressuring crypto prices.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798520250
+  },
+  {
+    "id": "eeb18122bf6e",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+    "summary": "Draft rules for Bitcoin’s quantum‑resistance upgrade released.\nWallets must adapt.",
+    "why": "Uncertainty over quantum‑grade changes creates short‑term doubt about BTC’s stability.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+    "published": 1798519920
+  },
+  {
+    "id": "bdbdad3ed8fe",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+    "summary": "Russia criminalises illegal crypto mining with up to 5‑year jail.\nLaw signed by Putin.",
+    "why": "Harsh crackdown reduces mining activity and signals regulatory hostility, hurting mining‑related assets.",
+    "coins": [
+      "BTC",
+      "ENA"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+    "published": 1798519012
+  },
+  {
+    "id": "aae8e0008ef9",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "summary": "Democrats push war‑powers measure after Trump’s Cuba strikes.\nPolitical tension rises.",
+    "why": "Political uncertainty and potential escalation can trigger risk‑off trading, pressuring crypto.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "published": 1798508470
+  },
+  {
     "id": "982fbfec4ddc",
     "direction": "bearish",
     "confidence": 70,
@@ -72,6 +230,21 @@
     "source": "Decrypt",
     "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
     "published": 1798489792
+  },
+  {
+    "id": "4122b75cbc88",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Putin admits Russian cruise missile entered Finnish airspace",
+    "summary": "Putin admits Russian missile entered Finnish airspace.\nTechnical error cited.",
+    "why": "Escalating military incidents raise geopolitical risk, leading to broader market caution.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "4 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+    "published": 1798488197
   },
   {
     "id": "d159762f9273",
@@ -2495,38 +2668,5 @@
     "source": "CoinDesk",
     "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
     "published": 1797683940
-  },
-  {
-    "id": "e4437b867419",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-    "summary": "Bitcoin developers revise quantum upgrade after pushback; dormant wallets move $92M.\nSecurity concerns rise over quantum threat.",
-    "why": "Quantum upgrade hints at future vulnerability, shaking confidence in BTC security.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "5 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-    "published": 1797658200
-  },
-  {
-    "id": "5e017d7dd02b",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-    "summary": "Japan approves major defence spending citing China threat.\nGeopolitical tension may trigger risk‑off sentiment.",
-    "why": "Heightened regional tensions push investors away from volatile assets like crypto.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "ADA",
-      "DOT"
-    ],
-    "duration": "3 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-    "published": 1797649823
   }
 ]
