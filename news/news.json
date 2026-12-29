@@ -1,5 +1,187 @@
 [
   {
+    "id": "570db6cad935",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+    "summary": "Bitmine ends 76‑week ETH buying streak.\nShifts focus to share buybacks and staking yield.",
+    "why": "Stops a major source of ETH demand, signaling reduced bullish pressure on the token.",
+    "coins": [
+      "ETH"
+    ],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+    "published": 1798562077
+  },
+  {
+    "id": "0f5495eaddb1",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "summary": "Initia shuts down after $6.8 M in exploits.\nToken migrates to Ethereum.",
+    "why": "High‑profile exploit raises security concerns, dampening confidence in crypto infrastructure.",
+    "coins": [
+      "ETH"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "published": 1798561078
+  },
+  {
+    "id": "b985560daca5",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+    "summary": "Metaplanet backs Japanese fintech Nudge.\nPlans a Bitcoin rewards card.",
+    "why": "New consumer‑facing Bitcoin product expands usage and demand.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798552005
+  },
+  {
+    "id": "d6053e35d828",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+    "summary": "Kazakhstan adds locally mined Bitcoin to state reserve.\nState endorsement of BTC.",
+    "why": "Sovereign accumulation signals confidence and can lift Bitcoin price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+    "published": 1798549132
+  },
+  {
+    "id": "6ebc6567dbc3",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+    "summary": "South Korea FTC supports crypto exchanges hiring market makers.\nImproves liquidity.",
+    "why": "Regulatory support for market‑making can reduce volatility and attract investors.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798548706
+  },
+  {
+    "id": "66fb893e653b",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+    "summary": "Kazakhstan confirms mined Bitcoin added to its crypto reserve.\nOfficial statement reinforces policy.",
+    "why": "Reinforces the bullish signal from earlier Kazakhstan reserve news.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798546314
+  },
+  {
+    "id": "cc52954b59c9",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+    "summary": "Crypto policy year review: Clarity Act stalls, market‑structure bill delayed.\nStablecoin rules progress but broader reform stalls.",
+    "why": "Regulatory stagnation creates uncertainty, weighing on market sentiment.",
+    "coins": [
+      "BTC",
+      "ETH",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "2 weeks",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+    "published": 1798545706
+  },
+  {
+    "id": "c8e75aa34d28",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+    "summary": "Profile of North Korea’s Lazarus Group and TraderTraitor.\nHighlights ongoing crypto theft threats.",
+    "why": "Security threats from nation‑state actors raise risk perception across the market.",
+    "coins": [],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+    "published": 1798545664
+  },
+  {
+    "id": "0aca5a552472",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+    "summary": "USDT market share hits record, analysts warn it’s bad for Bitcoin.\nStablecoin dominance may siphon liquidity.",
+    "why": "Higher USDT share suggests investors prefer stablecoins over BTC, pressuring Bitcoin price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+    "published": 1798542928
+  },
+  {
+    "id": "48c0f6100bda",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+    "summary": "Bitcoin capital outflows reach record pace.\nRealized market cap drops 6.6 %.",
+    "why": "Large outflows indicate weakening demand and can trigger further price declines.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798542020
+  },
+  {
+    "id": "607bba7770e2",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+    "summary": "Putin signs law forcing exchanges to withhold investor taxes.\nAdds compliance burden in Russia.",
+    "why": "Increased regulatory friction can deter participation and dampen sentiment.",
+    "coins": [],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798540556
+  },
+  {
+    "id": "d9e684589b63",
+    "direction": "bullish",
+    "confidence": 60,
+    "title": "Lido plans January governance vote for post-quantum staking transition",
+    "summary": "Lido schedules governance vote for post‑quantum staking transition.\nPrepares for future security upgrades.",
+    "why": "Positive outlook for ETH staking infrastructure may boost confidence in ETH.",
+    "coins": [
+      "ETH"
+    ],
+    "duration": "1 month",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798537338
+  },
+  {
     "id": "354b339c6a43",
     "direction": "bullish",
     "confidence": 70,
@@ -2603,70 +2785,5 @@
     "source": "BBC World",
     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
     "published": 1797700960
-  },
-  {
-    "id": "f3310ff69d83",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "summary": "Ukraine identifies suspect in Kyiv car bomb that killed a senior general.\nConflict intensity grows.",
-    "why": "Further escalation in Ukraine‑Russia war fuels market anxiety, leading to short‑term sell‑off in risk assets.",
-    "coins": [
-      "BTC",
-      "XRP"
-    ],
-    "duration": "2 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-    "published": 1797695999
-  },
-  {
-    "id": "293230bde9a7",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-    "summary": "Base and Arbitrum race to launch quantum‑proof wallets by 2027.\nSecurity upgrades target future threats.",
-    "why": "Demonstrates proactive security investment in Ethereum scaling solutions, boosting confidence in ETH‑related tokens.",
-    "coins": [
-      "UNI",
-      "LINK",
-      "DOT",
-      "ADA"
-    ],
-    "duration": "1 week",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-    "published": 1797692463
-  },
-  {
-    "id": "18a73451b09c",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-    "summary": "Tether claims it can increase reserves behind USDT.\nScrutiny over its Bitcoin and gold exposure resurfaces.",
-    "why": "Raises questions about stablecoin stability, could trigger sell‑offs in BTC and other assets reliant on USDT.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "3 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-    "published": 1797685200
-  },
-  {
-    "id": "40b35fe5f3b3",
-    "direction": "bullish",
-    "confidence": 85,
-    "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-    "summary": "Bitcoin spikes above $47,000, up 6%.\nShort positions in BTC and ETH are liquidated.",
-    "why": "Strong price move fuels bullish sentiment across crypto, lifting major coins.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-    "published": 1797683940
   }
 ]
