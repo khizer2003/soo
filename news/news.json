@@ -1,5 +1,123 @@
 [
   {
+    "id": "982fbfec4ddc",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+    "summary": "Google restricts Gemini from aiding encryption‑breaking. Raises AI‑security concerns.",
+    "why": "High‑profile AI security warnings can spook investors in privacy‑focused crypto projects.",
+    "coins": [],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+    "published": 1798495921
+  },
+  {
+    "id": "498a5a94a727",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+    "summary": "Bitget Wallet denies breach after fake AI tools appear. Fear of exchange hacks resurfaces.",
+    "why": "Exchange‑related security scares tend to pull down risk assets, especially those traded on Bitget.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 day",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798492485
+  },
+  {
+    "id": "6df80f30a1b2",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+    "summary": "Aave allocates up to $63M to settle Kelp exploit debt on Ethereum. Shows strong DeFi risk management.",
+    "why": "Demonstrated remediation boosts confidence in Ethereum‑based protocols, lifting broader market sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798491372
+  },
+  {
+    "id": "56eb6fb0a854",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+    "summary": "SEC proposes allowing crypto and tokenized assets in brokerage accounts. Potential mainstream access.",
+    "why": "Regulatory approval for brokerage‑level exposure is a catalyst for institutional inflows.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+    "published": 1798490064
+  },
+  {
+    "id": "d8354c748c96",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+    "summary": "China drafts sweeping AI safety and liability law. Could tighten controls on AI‑driven crypto tools.",
+    "why": "Broad AI regulation may limit development of AI‑enhanced crypto services, dampening optimism.",
+    "coins": [],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+    "published": 1798489792
+  },
+  {
+    "id": "d159762f9273",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+    "summary": "Gold posts its worst year since 2013; Bitcoin expected to record back‑to‑back annual losses.",
+    "why": "Negative outlook for Bitcoin directly pressures BTC and correlated assets.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798485430
+  },
+  {
+    "id": "a8c8660ff9eb",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+    "summary": "Spyware discovered in Anthropic’s Claude Desktop; AI privacy concerns rise.",
+    "why": "Security worries around AI tools can spill over to crypto projects that rely on AI, hurting sentiment.",
+    "coins": [],
+    "duration": "2 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+    "published": 1798484190
+  },
+  {
+    "id": "4aa99801bcdf",
+    "direction": "bullish",
+    "confidence": 85,
+    "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+    "summary": "Vietnam issues its first crypto exchange license to SCEX. Marks regulatory progress.",
+    "why": "First licensed exchange in a large emerging market signals growing acceptance, boosting market optimism.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+    "published": 1798483516
+  },
+  {
     "id": "26dc913d8d16",
     "direction": "bearish",
     "confidence": 80,
@@ -2410,168 +2528,5 @@
     "source": "BBC World",
     "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
     "published": 1797649823
-  },
-  {
-    "id": "8768c0e9afb5",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
-    "summary": "SEC staff issues a no‑action letter for Equiniti and Bullish.\nTokenization of shares gets regulatory relief.",
-    "why": "A positive regulatory signal eases concerns around security token offerings, boosting overall crypto sentiment.",
-    "coins": [
-      "BTC",
-      "UNI"
-    ],
-    "duration": "2 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
-    "published": 1797631749
-  },
-  {
-    "id": "ac0696969623",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Binance restricts KuCoin transactions following EU sanctions",
-    "summary": "Binance blocks KuCoin transactions after EU sanctions.\nCross‑exchange friction raises regulatory worries.",
-    "why": "The move highlights tightening enforcement in the EU, sparking fear of broader exchange restrictions.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "LINK"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797631548
-  },
-  {
-    "id": "1657ba673df8",
-    "direction": "bearish",
-    "confidence": 85,
-    "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-    "summary": "Crypto thefts hit a record $10 billion in 2026.\nNorth Korea linked to the majority of hacks.",
-    "why": "A massive surge in thefts undermines security confidence, pressuring prices across major assets.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "LINK"
-    ],
-    "duration": "1 week",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-    "published": 1797629762
-  },
-  {
-    "id": "4367bf2fc8ae",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-    "summary": "Bittensor upgrades to quantum‑resistant signatures.\nAn emergency kill‑switch is added.",
-    "why": "Demonstrates proactive defense against future quantum threats, improving confidence in blockchain security.",
-    "coins": [
-      "BTC",
-      "ADA"
-    ],
-    "duration": "2 weeks",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797629481
-  },
-  {
-    "id": "beea33dc377b",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-    "summary": "Binance launches USDC‑settled perpetuals on chip stocks, gold and silver.\nTraditional assets now trade on a crypto platform.",
-    "why": "Expands crypto’s utility and attracts institutional interest, lifting market optimism.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "3 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-    "published": 1797628589
-  },
-  {
-    "id": "4b7a36a16569",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-    "summary": "Texas imposes new power‑grid fees on Bitcoin miners and AI data centers.\nHigher operating costs for mining operations.",
-    "why": "Increased energy costs could reduce miner profitability, pressuring BTC’s hash rate and price.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "2 weeks",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797628162
-  },
-  {
-    "id": "26d5586af07f",
-    "direction": "bullish",
-    "confidence": 75,
-    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-    "summary": "French Parliament passes 2027 budget without a stablecoin swap tax.\nStablecoin users avoid new tax burden.",
-    "why": "Regulatory clarity and tax friendliness encourage stablecoin activity, benefitting the broader crypto market.",
-    "coins": [
-      "BTC",
-      "XRP"
-    ],
-    "duration": "1 month",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797626941
-  },
-  {
-    "id": "cc4263db29bb",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-    "summary": "SEC staff grants relief for Bullish and Equiniti stock tokenization.\nRegulatory hurdle cleared for tokenized equities.",
-    "why": "Reinforces a positive trend for security token projects, nudging market sentiment upward.",
-    "coins": [
-      "BTC",
-      "UNI"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797626523
-  },
-  {
-    "id": "2e29e6b23501",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Bullish, Equiniti get SEC no-action relief to bridge traditional and digital shares",
-    "summary": "Equiniti receives SEC no‑action relief.\nBridges traditional and digital shares.",
-    "why": "Regulatory goodwill from the SEC boosts confidence in crypto‑linked securities.",
-    "coins": [
-      "BTC",
-      "UNI",
-      "LINK"
-    ],
-    "duration": "3 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-    "published": 1797620953
-  },
-  {
-    "id": "b6c904d1c701",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
-    "summary": "Justin Sun and Witkoff clash over USD1 stablecoin.\nSupply down 51% in two months.",
-    "why": "Stablecoin controversy raises doubts about peg reliability, hurting risk‑on sentiment.",
-    "coins": [
-      "DOGE",
-      "ENA"
-    ],
-    "duration": "2 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-    "published": 1797617172
   }
 ]
