@@ -1,5 +1,168 @@
 [
   {
+    "id": "942c2be6e770",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+    "summary": "Solana lender Save shuts down after exploit, cites AI security risks.",
+    "why": "Another high‑profile crypto loss fuels fear of hacks and AI‑related vulnerabilities.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798581585
+  },
+  {
+    "id": "85ff0ea0d17d",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+    "summary": "Coinbase hack uncovered after 19 months. $87 M stolen.",
+    "why": "Major exchange breach erodes confidence and may trigger short‑term sell pressure.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+    "published": 1798580163
+  },
+  {
+    "id": "b918305b5644",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+    "summary": "BitMart liquidators clash with founder over unauthorized transfers.",
+    "why": "Exchange‑level dispute raises concerns about custodial safety across the sector.",
+    "coins": [
+      "BTC",
+      "UNI",
+      "ADA"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798579513
+  },
+  {
+    "id": "88792239953d",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+    "summary": "Judge rules CFTC overstepped in approving stock perpetuals, halting bets.",
+    "why": "Regulatory setback curtails crypto‑linked derivatives, dampening speculative demand.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "UNI"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+    "published": 1798574890
+  },
+  {
+    "id": "f759744835b4",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+    "summary": "Kazakhstan mandates 10% of mined BTC go to state under new program.",
+    "why": "State‑backed mining support signals long‑term demand for Bitcoin production.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+    "published": 1798571763
+  },
+  {
+    "id": "c0d07ec1e85e",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+    "summary": "Judge blocks US approval of single‑stock bets on Kalshi, Coinbase, Bitnomial.",
+    "why": "Further regulatory roadblock reduces crypto exposure in traditional markets.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "UNI"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+    "published": 1798571501
+  },
+  {
+    "id": "f67ac2c414f4",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+    "summary": "Argentina rejects crypto payments for citizenship amid recession.",
+    "why": "Negative policy reduces a potential use‑case, hurting broader crypto sentiment.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOGE"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798571230
+  },
+  {
+    "id": "91c93db3270d",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+    "summary": "Judge halts CFTC approval of single‑stock perpetual futures, citing unlawful action.",
+    "why": "Regulatory uncertainty curtails derivative products that fuel crypto price rallies.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "UNI"
+    ],
+    "duration": "1 week",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+    "published": 1798570466
+  },
+  {
+    "id": "e5ea98b8b6b3",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+    "summary": "Brasil Bitcoin exchange halts after suspected $6.7 M hack.",
+    "why": "Another exchange breach adds to security concerns, prompting short‑term sell‑offs.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798566109
+  },
+  {
+    "id": "6ec9d579e52f",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+    "summary": "Bitcoin faces $45 K downside risk as US Treasury yields rise.",
+    "why": "Higher yields increase opportunity cost of holding BTC, pressuring price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798563151
+  },
+  {
     "id": "570db6cad935",
     "direction": "bearish",
     "confidence": 65,
@@ -2720,70 +2883,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
     "published": 1797721733
-  },
-  {
-    "id": "6e9d04e43cfe",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-    "summary": "DeFi protocols Panoptic and EVAA each lose >$1.5 M in exploits.\nAudits proved insufficient against novel attacks.",
-    "why": "High‑profile DeFi hacks erode confidence in smart‑contract security, pressuring DeFi‑linked tokens.",
-    "coins": [
-      "UNI",
-      "LINK",
-      "DOT"
-    ],
-    "duration": "2 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-    "published": 1797716854
-  },
-  {
-    "id": "f1fba604f216",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-    "summary": "US plans to ship $6bn in arms to Israel.\nHeightened geopolitical tension.",
-    "why": "War escalation triggers risk‑off sentiment, pushing investors away from volatile assets like crypto.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-    "published": 1797707558
-  },
-  {
-    "id": "4bb603b11dec",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-    "summary": "Gala Games bridge hack nets $4.5 million.\nAttack linked to recent Fusionist exploit.",
-    "why": "High‑profile security breach undermines confidence in blockchain bridges and DeFi platforms, pressuring related tokens.",
-    "coins": [
-      "UNI",
-      "LINK",
-      "DOGE"
-    ],
-    "duration": "3 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-    "published": 1797705141
-  },
-  {
-    "id": "73dd59f0bcf4",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "summary": "Russia accused of attacking three cargo ships in NATO waters.\nEuropean tension rises.",
-    "why": "Escalating war risk triggers risk‑off sentiment; crypto seen as speculative, pushing BTC lower.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-    "published": 1797700960
   }
 ]
