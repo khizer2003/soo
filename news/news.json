@@ -1,5 +1,72 @@
 [
   {
+    "id": "4ec6a649aee5",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "summary": "Fed minutes hint at more rate hikes, some larger moves.\nSignals a hawkish stance.\n",
+    "why": "Aggressive monetary policy reduces liquidity for speculative assets like BTC and other tokens.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "CNBC Markets",
+    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+    "published": 1798659821
+  },
+  {
+    "id": "d256ea366900",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+    "summary": "New York overhauls stablecoin rules ahead of GENIUS Act.\nTighter compliance regime expected.\n",
+    "why": "Regulatory tightening on stablecoins can dampen overall crypto demand and raise compliance costs.",
+    "coins": [
+      "BTC",
+      "XRP"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798659507
+  },
+  {
+    "id": "d0fc4f9064c9",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+    "summary": "FOMC minutes show Fed going full hawk; Nasdaq hits session low.\nRisk assets under pressure.\n",
+    "why": "Strong hawkish tone and falling equity markets typically pull crypto lower.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "LINK"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+    "published": 1798659124
+  },
+  {
+    "id": "7567020cc890",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+    "summary": "Ethereum researcher warns AI could weaken wallet security.\nPotential cryptographic breakthrough.\n",
+    "why": "Security concerns can trigger sell‑offs across major tokens.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "ADA"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798657785
+  },
+  {
     "id": "88dfab1bc6f2",
     "direction": "bearish",
     "confidence": 85,
@@ -2858,125 +2925,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
     "published": 1797801190
-  },
-  {
-    "id": "8b007afeea34",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
-    "summary": "Bitcoin community split on quantum‑resistant upgrade.\nDevelopers debate two proposals.",
-    "why": "Quantum security concerns create uncertainty for BTC holders and may delay adoption.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-    "published": 1797790328
-  },
-  {
-    "id": "3ba6278e2817",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-    "summary": "Hezbollah supporters mass protest in Beirut.\nHeightened Lebanon‑Israel tensions.",
-    "why": "Geopolitical escalation triggers risk‑off sentiment, hurting crypto as a risky asset.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-    "published": 1797789428
-  },
-  {
-    "id": "1fc2c78d1aa0",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-    "summary": "Another large Hezbollah rally in Beirut.\nOver 150k demonstrators.",
-    "why": "Continued Middle‑East unrest reinforces risk‑off trading, pressuring crypto prices.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-    "published": 1797783807
-  },
-  {
-    "id": "33aba528f739",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "summary": "Ukrainian strikes damage Crimea bridge.\nRail traffic halted.",
-    "why": "Escalation of the Russia‑Ukraine conflict raises global uncertainty, dampening crypto demand.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "published": 1797781830
-  },
-  {
-    "id": "e9326b5b361a",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-    "summary": "North Korea can move stolen stablecoins in minutes via bridges.\nFaster freezes limit Binance losses.",
-    "why": "Demonstrates systemic security risk for crypto exchanges, spurring fear among investors.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "LINK"
-    ],
-    "duration": "2 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-    "published": 1797778864
-  },
-  {
-    "id": "627499da1f10",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-    "summary": "Senate confirms Trump‑picked SEC and CFTC commissioners.\nOversight of crypto markets expected.",
-    "why": "Potential stricter regulation creates uncertainty for all major tokens.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "UNI",
-      "ADA",
-      "LINK"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-    "published": 1797778430
-  },
-  {
-    "id": "e229ab9c5077",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-    "summary": "Microsoft speeds up post‑quantum encryption work. \nPotential quantum threat to crypto security.",
-    "why": "Quantum‑ready encryption raises concerns that current crypto keys could become vulnerable, prompting short‑term risk aversion across the market.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "DOT",
-      "ENA"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797767580
   }
 ]
