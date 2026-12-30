@@ -1,5 +1,58 @@
 [
   {
+    "id": "8c9e3d371096",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "summary": "Google reports AI code theft in a Christmas‑time hack.\nCyber‑security concerns rise across tech sectors.",
+    "why": "A high‑profile AI breach fuels fears about the security of AI‑driven crypto projects, pressuring risk‑off sentiment.",
+    "coins": [
+      "ENA",
+      "DOGE",
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "published": 1798596438
+  },
+  {
+    "id": "d24b2d71b7bb",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+    "summary": "Microsoft AI chief calls for a ban on self‑sustaining AI agents.\nRegulators may scrutinise AI‑linked crypto use.",
+    "why": "Calls for strict AI regulation can dampen enthusiasm for AI‑related tokens and broader crypto optimism.",
+    "coins": [
+      "ENA",
+      "DOGE",
+      "UNI"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798595658
+  },
+  {
+    "id": "4b3ded2329f5",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "21Shares to shutter 9 US crypto ETFs in January",
+    "summary": "21Shares will close nine U.S. crypto ETFs in January.\nETF withdrawals signal reduced institutional exposure.",
+    "why": "Shutting down multiple crypto ETFs removes a key source of institutional demand, likely pulling prices lower.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798585360
+  },
+  {
     "id": "942c2be6e770",
     "direction": "bearish",
     "confidence": 75,
@@ -2850,38 +2903,5 @@
     "source": "BBC World",
     "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
     "published": 1797744403
-  },
-  {
-    "id": "75966185caa4",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-    "summary": "Thousands protest in Tel Aviv after political upheaval. Streets turn chaotic.",
-    "why": "Renewed geopolitical tension fuels risk‑off sentiment, pressuring crypto prices.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-    "published": 1797725814
-  },
-  {
-    "id": "8e955420e38b",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-    "summary": "Canton Network rolls out post‑quantum signatures. Users must move assets to compatible wallets.\nSecurity concerns rise as quantum‑ready crypto gains attention.",
-    "why": "Quantum‑resistant upgrades highlight potential vulnerabilities in existing chains, prompting caution across the market.",
-    "coins": [
-      "BTC",
-      "ADA",
-      "DOT"
-    ],
-    "duration": "3 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-    "published": 1797721733
   }
 ]
