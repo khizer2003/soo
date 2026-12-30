@@ -1,5 +1,69 @@
 [
   {
+    "id": "fd2b300f53b3",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+    "summary": "Ethereum testnet for quantum‑safe wallets goes live.\nDevelopers split Hegota upgrade into two phases.",
+    "why": "Shows progress on security upgrades that could boost confidence in Ethereum‑related assets.",
+    "coins": [
+      "LINK",
+      "ADA"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+    "published": 1798668042
+  },
+  {
+    "id": "59536f27b0b9",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Fed officials float larger rate hikes as inflation progress stalls",
+    "summary": "Fed officials discuss larger rate hikes as inflation stalls.\nHigher rates pressure risk assets.",
+    "why": "Monetary tightening historically drags crypto prices, especially BTC.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798667173
+  },
+  {
+    "id": "1f9c645fc481",
+    "direction": "bullish",
+    "confidence": 75,
+    "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+    "summary": "Bitcoin developers near consensus on Waystone quantum upgrade.\nTechnical progress reassures investors.",
+    "why": "A concrete upgrade roadmap reduces long‑term security concerns for BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "4 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+    "published": 1798666983
+  },
+  {
+    "id": "55aab9096a0e",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "summary": "48‑hour cease‑fire between Ukraine and Russia begins.\nReduced geopolitical risk lifts risk appetite.",
+    "why": "War de‑escalation often benefits risk‑on assets like crypto.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "published": 1798664607
+  },
+  {
     "id": "4ec6a649aee5",
     "direction": "bearish",
     "confidence": 80,
@@ -65,6 +129,85 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1798657785
+  },
+  {
+    "id": "f6432cae4058",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+    "summary": "U.S. judge freezes approvals for stock perps on Coinbase and Kalshi.\nRegulatory setback for exchange products.",
+    "why": "Regulatory friction can dampen sentiment toward exchange‑listed crypto assets.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798636072
+  },
+  {
+    "id": "74b4639ee77c",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+    "summary": "Bittensor founder pledges repayment after $36M TAO hack.\nSecurity breach raises concerns.",
+    "why": "High‑profile hack fuels broader worries about crypto security.",
+    "coins": [],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+    "published": 1798635661
+  },
+  {
+    "id": "a5eccaa1e630",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+    "summary": "European exchanges warn of trading and withdrawal limits before tax deadline.\nRegulatory pressure mounts.",
+    "why": "Restrictions can trigger short‑term sell pressure across major coins.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "DOT"
+    ],
+    "duration": "4 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+    "published": 1798631726
+  },
+  {
+    "id": "bb84442f3bcf",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+    "summary": "2026 Crypto ETF year: net outflows from spot Bitcoin ETFs.\nWall Street funds shift away from BTC.",
+    "why": "ETF outflows signal reduced institutional demand, pressuring BTC.",
+    "coins": [
+      "BTC",
+      "UNI"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+    "published": 1798628463
+  },
+  {
+    "id": "7b406ad24d63",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+    "summary": "Three ways crypto could deepen ties with Wall Street in 2027.\nForward‑looking integration outlook.",
+    "why": "Positive narrative may lift sentiment for mainstream‑oriented tokens.",
+    "coins": [
+      "BTC",
+      "UNI",
+      "LINK"
+    ],
+    "duration": "2 weeks",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798628400
   },
   {
     "id": "88dfab1bc6f2",
@@ -2889,41 +3032,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1797816723
-  },
-  {
-    "id": "da33bd5f4f39",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-    "summary": "U.S. Senate confirms new SEC and CFTC heads.\nBoth agencies will shape future crypto regulation.",
-    "why": "Regulatory leadership changes often signal stricter oversight, increasing compliance costs and market uncertainty.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "UNI",
-      "ADA",
-      "LINK",
-      "DOGE",
-      "DOT"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-    "published": 1797805287
-  },
-  {
-    "id": "ff2465b9060f",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-    "summary": "Bridge exploit mints 2 septillion fake DOGE. $5M stolen and sold on market.",
-    "why": "Large-scale token minting undermines trust in DOGE bridges and can trigger sell pressure across crypto.",
-    "coins": [
-      "DOGE"
-    ],
-    "duration": "1 day",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-    "published": 1797801190
   }
 ]
