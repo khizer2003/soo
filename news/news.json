@@ -1,5 +1,130 @@
 [
   {
+    "id": "88dfab1bc6f2",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+    "summary": "Crypto hack losses hit $9 billion in 2026, tripling 2025.\nKey‑management failures drive the surge.",
+    "why": "Record‑high security breaches shake confidence across all assets, prompting sell‑offs.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK",
+      "ENA",
+      "WIF",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+    "published": 1798621262
+  },
+  {
+    "id": "be793d71c697",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+    "summary": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu.\nRegulatory hurdle for a major exchange.",
+    "why": "Regulatory resistance in a key market dampens sentiment and could limit liquidity.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "DOT"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798616657
+  },
+  {
+    "id": "f0a10e30bc15",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+    "summary": "India names CoinSwitch in a $5 billion crypto‑FX investigation.\nRegulators target a major on‑ramp.",
+    "why": "Regulatory scrutiny in a large market raises risk perception and may curb inflows.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "ADA",
+      "LINK",
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+    "published": 1798610460
+  },
+  {
+    "id": "380fe6c7c60f",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+    "summary": "Analysis shows Bitcoin and XRP bear markets deepening.\nTechnical outlook stays negative.",
+    "why": "Sentiment‑driven narrative reinforces downward pressure on both assets.",
+    "coins": [
+      "BTC",
+      "XRP"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+    "published": 1798609636
+  },
+  {
+    "id": "3162c0f5d50c",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+    "summary": "21Shares shuts Dogecoin, Ether and SOL ETFs, trimming US lineup.\nETF closures cut institutional exposure.",
+    "why": "Loss of ETF products removes a key demand channel for Dogecoin, pressuring price.",
+    "coins": [
+      "DOGE"
+    ],
+    "duration": "1 week",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+    "published": 1798607077
+  },
+  {
+    "id": "3e0c74a90656",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+    "summary": "Bitcoin and gold slide as Cuba fears lift yields.\nZEC spikes 7% amid the move.",
+    "why": "Higher yields make risk‑assets like BTC less attractive, prompting short‑term sell‑off.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+    "published": 1798606201
+  },
+  {
+    "id": "b7015ae48df8",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+    "summary": "Coinbase confirms $87.5 M loss from Christmas Day exploit.\nSecurity breach hits a top exchange.",
+    "why": "Exchange hack fuels fear of further security issues, likely triggering broader market pullback.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "DOT",
+      "ADA",
+      "UNI"
+    ],
+    "duration": "3 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798603096
+  },
+  {
     "id": "8c9e3d371096",
     "direction": "bearish",
     "confidence": 70,
@@ -2853,55 +2978,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1797767580
-  },
-  {
-    "id": "d5b1e7b86f92",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-    "summary": "Korean retirees worry about quantum attacks on crypto. Report highlights growing security anxiety.",
-    "why": "Quantum computing threats raise fears of future cryptographic breaks, prompting risk‑off sentiment across all digital assets.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "ADA"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797752580
-  },
-  {
-    "id": "6cb7af5a9721",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Dozens injured as Israel anti-government protests turn violent",
-    "summary": "Violent anti‑government protests erupt in Israel. Hundreds injured amid political turmoil.",
-    "why": "Escalating Middle‑East conflict spikes risk‑off trading, hurting speculative assets like cryptocurrencies.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "published": 1797745721
-  },
-  {
-    "id": "deba37209301",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-    "summary": "Australia's Home Affairs department suffers a wave of cyber‑attacks. Multiple agencies compromised.",
-    "why": "High‑profile cyber breaches heighten security concerns, dampening confidence in crypto infrastructure.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "ENA"
-    ],
-    "duration": "3 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-    "published": 1797744403
   }
 ]
