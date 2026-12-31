@@ -1,5 +1,41 @@
 [
   {
+    "id": "0a71b62a7b3a",
+    "direction": "bullish",
+    "confidence": 70,
+    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+    "summary": "Bitcoin spikes above $51K as $350M of shorts are liquidated.\nShort squeeze lifts market sentiment.",
+    "why": "Large short liquidation signals bullish pressure on BTC and can lift risk‑on sentiment across major altcoins.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "ADA"
+    ],
+    "duration": "6 hours",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798683245
+  },
+  {
+    "id": "9f2a2e10d95c",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "US agencies name cryptographic algorithms at risk from AI advances",
+    "summary": "US agencies warn AI could break current cryptographic algorithms.\nPotential vulnerabilities flagged for blockchain tech.",
+    "why": "AI‑driven crypto‑security risks could undermine confidence in blockchain assets, prompting sell‑offs especially for algorithm‑heavy projects.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK",
+      "DOT",
+      "UNI"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798673218
+  },
+  {
     "id": "fd2b300f53b3",
     "direction": "bullish",
     "confidence": 70,
@@ -3016,21 +3052,5 @@
     "source": "CoinDesk",
     "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
     "published": 1797830201
-  },
-  {
-    "id": "12a1f27c9dd3",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-    "summary": "Microsoft CEO warns AI could aid hackers.\nPotential security threats to crypto highlighted.",
-    "why": "AI‑driven attack risk raises security concerns, dampening crypto sentiment.",
-    "coins": [
-      "BTC",
-      "LINK"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797816723
   }
 ]
