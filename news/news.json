@@ -1,5 +1,71 @@
 [
   {
+    "id": "79c02075a56a",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Trump raises auto tariffs on Canada, escalating trade war.\nRisk‑off sentiment spikes across markets.",
+    "why": "Tariff hikes increase geopolitical risk and cost pressures, hurting risk assets including crypto.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "LINK"
+    ],
+    "duration": "1 week",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "published": 1798760955
+  },
+  {
+    "id": "31512b84cb17",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+    "summary": "Crypto VC funding drops 40% in 2026, fewer deals.\nLiquidity for startups and ecosystem shrinks.",
+    "why": "Reduced venture capital signals weaker growth outlook, dampening investor confidence in crypto projects.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+    "published": 1798756333
+  },
+  {
+    "id": "d627fa43ccd7",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+    "summary": "Crypto stocks tumble in 2026; only Riot shines on AI deals.\nBroad negative sentiment for crypto equities.",
+    "why": "Weak performance of major crypto‑related stocks drags overall market sentiment, pressuring coin prices.",
+    "coins": [
+      "BTC",
+      "DOGE",
+      "LINK"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+    "published": 1798745462
+  },
+  {
+    "id": "eb78dcf27459",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+    "summary": "CryptoQuant forecasts Bitcoin could reach $99k by 2027.\nFed policy and quantum tech highlighted.",
+    "why": "Optimistic long‑term price outlook fuels short‑term buying pressure on BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+    "published": 1798743698
+  },
+  {
     "id": "89d5c19dac6a",
     "direction": "bearish",
     "confidence": 70,
@@ -3079,90 +3145,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1797899154
-  },
-  {
-    "id": "f0b041d474e8",
-    "direction": "bearish",
-    "confidence": 85,
-    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-    "summary": "Bank cyber incidents double in Europe; ECB warns about AI and crypto security risks. Regulators become more vigilant.",
-    "why": "Central bank warnings increase regulatory scrutiny and investor fear, likely depressing crypto prices.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "ADA"
-    ],
-    "duration": "1 week",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797894495
-  },
-  {
-    "id": "f59829325cb2",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "summary": "Israeli strikes in Gaza kill civilians.\nEscalating conflict raises risk‑off sentiment.",
-    "why": "Geopolitical tension in the Middle East triggers sell‑offs in risk assets, including crypto, as investors flee to fiat.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "DOT"
-    ],
-    "duration": "4 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-    "published": 1797893075
-  },
-  {
-    "id": "ed433e02a7e7",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "summary": "US Congress limits AI chip exports to China.\nPotential slowdown for AI‑driven crypto projects.",
-    "why": "Export restrictions could curb AI development that fuels many blockchain initiatives, dampening short‑term enthusiasm.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "UNI"
-    ],
-    "duration": "1 week",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "published": 1797892280
-  },
-  {
-    "id": "bddf539cc3e3",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-    "summary": "DOJ shuts down 48 crypto‑related Ponzi websites.\nRegulators crack down on fraud.",
-    "why": "High‑profile enforcement raises fear of further actions, pressuring crypto prices in the short term.",
-    "coins": [
-      "BTC",
-      "UNI",
-      "ADA",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-    "published": 1797889599
-  },
-  {
-    "id": "ce70a6dfbf5b",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-    "summary": "JPMorgan expands blockchain deposit services to Japanese lenders.\nInstitutional adoption gains momentum.",
-    "why": "Major bank integration signals growing confidence in blockchain infrastructure, supporting price upside.",
-    "coins": [
-      "BTC",
-      "LINK"
-    ],
-    "duration": "2 weeks",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797885515
   }
 ]
