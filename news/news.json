@@ -1,5 +1,116 @@
 [
   {
+    "id": "b0c0f89a96a2",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+    "summary": "Bitcoin active addresses drop 11% to 2019 low.\nOn‑chain activity weakening.",
+    "why": "Decline in user activity signals reduced demand, pressuring BTC price.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798712750
+  },
+  {
+    "id": "43e3f6963b9c",
+    "direction": "bearish",
+    "confidence": 78,
+    "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+    "summary": "Cambodia detains North Korean linked to $1.2B bitcoin fraud.\nMoney‑laundering case highlighted.",
+    "why": "High‑profile illicit‑bitcoin case fuels regulatory concerns, hurting BTC sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "3 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+    "published": 1798708415
+  },
+  {
+    "id": "03d9013a42d3",
+    "direction": "bullish",
+    "confidence": 90,
+    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+    "summary": "Bitcoin ETFs attract $53M inflows on penultimate 2026 trading day.\nInstitutional interest rising.",
+    "why": "Fresh capital into BTC ETFs boosts demand and price expectations.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798706309
+  },
+  {
+    "id": "d9982535b26a",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+    "summary": "NSA urges urgent migration from elliptic‑curve crypto.\nPost‑quantum warning issued.",
+    "why": "Security alert threatens confidence in ECC‑based assets, pressuring many tokens.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK",
+      "DOT"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+    "published": 1798702979
+  },
+  {
+    "id": "53e978cf0a70",
+    "direction": "bearish",
+    "confidence": 78,
+    "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+    "summary": "U.S. agencies call for fast post‑quantum upgrade.\nOlder encryption phased out quickly.",
+    "why": "Reinforces security concerns, may trigger short‑term sell‑off across crypto.",
+    "coins": [
+      "BTC",
+      "ADA",
+      "LINK",
+      "DOT"
+    ],
+    "duration": "2 weeks",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+    "published": 1798702155
+  },
+  {
+    "id": "f4af78d87593",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+    "summary": "Bitcoin dev defends Waystone despite NSA warning.\nSecurity controversy persists.",
+    "why": "Continued debate over a potential vulnerability undermines confidence in BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798693747
+  },
+  {
+    "id": "76b0e6eb2135",
+    "direction": "bullish",
+    "confidence": 88,
+    "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+    "summary": "Bitcoin spikes above $51,000; ZEC and DASH gain attention.\nPrice rally observed.",
+    "why": "Strong price action lifts market sentiment, especially for BTC.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 day",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+    "published": 1798691991
+  },
+  {
     "id": "0a71b62a7b3a",
     "direction": "bullish",
     "confidence": 70,
@@ -3022,35 +3133,5 @@
     "source": "Decrypt",
     "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
     "published": 1797859668
-  },
-  {
-    "id": "9d69a5bf985c",
-    "direction": "bearish",
-    "confidence": 85,
-    "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
-    "summary": "Dogecoin bridge hack loses $5 million.\nAttacker minted 2 septillion fake DOGE.",
-    "why": "Security breach erodes confidence in DOGE and bridge tech, likely triggering sell‑offs.",
-    "coins": [
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
-    "published": 1797831266
-  },
-  {
-    "id": "f26fa920fae3",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
-    "summary": "Bitcoin's quantum‑risk exposure drops by 1.56 M BTC.\nQuantum‑attack mitigation progress reported.",
-    "why": "Reduces fear of future quantum attacks, supporting BTC sentiment.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 week",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
-    "published": 1797830201
   }
 ]
