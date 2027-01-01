@@ -1,5 +1,109 @@
 [
   {
+    "id": "c619545bf968",
+    "direction": "bearish",
+    "confidence": 60,
+    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+    "summary": "Trump says no imminent strike on Iran.\nGeopolitical tension spikes risk‑off sentiment.",
+    "why": "Trump statements are medium‑impact but can trigger short‑term flight to safety, pressuring crypto prices.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "12 hours",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "published": 1798836728
+  },
+  {
+    "id": "d1dd238eaa1f",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+    "summary": "New Congress members may tighten crypto regulation.\nPotential crackdown on digital assets.",
+    "why": "Regulatory pressure is a high‑impact factor that can depress prices across the sector.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "DOT"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+    "published": 1798826462
+  },
+  {
+    "id": "4ce0a03cd28b",
+    "direction": "bullish",
+    "confidence": 65,
+    "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+    "summary": "Bitcoin mining difficulty falls as AI improves efficiency.\nFirst annual decline recorded.",
+    "why": "Lower difficulty may attract new miners and improve network health, supporting BTC sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798820053
+  },
+  {
+    "id": "a3890da44cd1",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+    "summary": "Senate Banking Committee eyes stricter crypto oversight.\nGatekeeping could limit market growth.",
+    "why": "Regulatory tightening is a high‑impact risk, likely to weigh on major tokens.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "UNI",
+      "ADA",
+      "LINK",
+      "DOGE",
+      "DOT",
+      "SUI"
+    ],
+    "duration": "10 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+    "published": 1798819996
+  },
+  {
+    "id": "79ab5f6a641a",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+    "summary": "Quantum computing threat to Bitcoin security.\nPotential vulnerability highlighted.",
+    "why": "Security fears from quantum advances can cause short‑term sell‑off in BTC and related assets.",
+    "coins": [
+      "BTC",
+      "ENA"
+    ],
+    "duration": "1 week",
+    "source": "Decrypt",
+    "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+    "published": 1798819264
+  },
+  {
+    "id": "c12833144108",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Prediction market mania: Where do they go from here?",
+    "summary": "Prediction markets face regulatory disputes.\nLiquidity gaps persist into 2027.",
+    "why": "Ongoing regulatory uncertainty dampens confidence in related crypto projects.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "UNI"
+    ],
+    "duration": "2 weeks",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+    "published": 1798815662
+  },
+  {
     "id": "ace00271d1c6",
     "direction": "bearish",
     "confidence": 80,
@@ -2897,156 +3001,5 @@
     "source": "The Block",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
     "published": 1797974707
-  },
-  {
-    "id": "0155d2bec08c",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "What we know about Ukraine's new ballistic missile",
-    "summary": "Ukraine claims first successful strike with a new ballistic missile.\nEscalation raises geopolitical risk.",
-    "why": "Major war escalation triggers risk‑off sentiment, prompting investors to pull from volatile assets like crypto.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "published": 1797969843
-  },
-  {
-    "id": "2466cba0784b",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-    "summary": "Nomura freezes crypto trading amid internal issues.\nStaff reportedly turn to padel courts.",
-    "why": "A major financial institution halting crypto activity signals operational risk, hurting market confidence.",
-    "coins": [
-      "BTC",
-      "ETH",
-      "ADA"
-    ],
-    "duration": "4 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797968713
-  },
-  {
-    "id": "ac984aed554e",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-    "summary": "VanEck joins the race for stablecoin reserves ahead of the GENIUS Act.\nRegulatory clarity improves market outlook.",
-    "why": "Proactive compliance with upcoming stablecoin regulation reassures investors, supporting broader crypto sentiment.",
-    "coins": [
-      "BTC",
-      "LINK"
-    ],
-    "duration": "5 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797966584
-  },
-  {
-    "id": "c846a505d4b7",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-    "summary": "Agentic AI emerges as 2026 tech trend.\nAI could reshape digital money interactions.",
-    "why": "AI advances boost demand for programmable finance and smart‑contract platforms.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "ADA",
-      "SUI"
-    ],
-    "duration": "1 week",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-    "published": 1797958863
-  },
-  {
-    "id": "23b40966e811",
-    "direction": "bullish",
-    "confidence": 75,
-    "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-    "summary": "Circle invests $300M in crypto‑style trading of stocks and oil.\nNew Variational deal announced.",
-    "why": "Institutional money flowing into crypto‑linked products signals broader adoption.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "UNI",
-      "ADA"
-    ],
-    "duration": "2 weeks",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-    "published": 1797956919
-  },
-  {
-    "id": "234009210205",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
-    "summary": "CFTC sues California over Kalshi lawsuit.\nWarns of potential liquidity crisis.",
-    "why": "Regulatory clash could tighten crypto‑derivatives markets and scare investors.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "LINK"
-    ],
-    "duration": "1 week",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-    "published": 1797956612
-  },
-  {
-    "id": "1dd5515ff5d8",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-    "summary": "Swedish prosecutors target VPN‑friendly crypto casino Rainbet.\nInvestigation follows media expose.",
-    "why": "Crackdown on crypto gambling may hurt related tokens and user sentiment.",
-    "coins": [
-      "DOGE",
-      "ENA"
-    ],
-    "duration": "3 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-    "published": 1797955262
-  },
-  {
-    "id": "a9770dea2824",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "summary": "Russia and Ukraine intensify bridge attacks before ceasefire.\nUkraine showcases new missile.",
-    "why": "Escalating war heightens risk‑off sentiment, pressuring crypto prices.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-    "published": 1797952707
-  },
-  {
-    "id": "b78c72211b8e",
-    "direction": "bearish",
-    "confidence": 60,
-    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-    "summary": "New Israeli PM Eisenkot to meet Trump; Iran on agenda.\nTrip may affect Middle‑East geopolitics.",
-    "why": "Geopolitical tension can trigger risk‑off moves across crypto markets.",
-    "coins": [
-      "BTC",
-      "XRP"
-    ],
-    "duration": "3 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-    "published": 1797948468
   }
 ]
