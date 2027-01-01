@@ -1,5 +1,70 @@
 [
   {
+    "id": "ace00271d1c6",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+    "summary": "US Bitcoin ETFs see $7.3B net outflows. First annual outflow signals waning demand.",
+    "why": "ETF withdrawals reflect reduced institutional interest, pressuring BTC price and sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "2 days",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798810383
+  },
+  {
+    "id": "34c064e4a902",
+    "direction": "bearish",
+    "confidence": 70,
+    "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+    "summary": "Bitcoin opens 2027 below $50K after economist warns of familiar risks.",
+    "why": "Price dip and negative commentary on macro risks dampen short‑term BTC sentiment.",
+    "coins": [
+      "BTC"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798806041
+  },
+  {
+    "id": "fca83c9586ad",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+    "summary": "Relay exchange halts services after a suspected $11M exploit.",
+    "why": "Security breach on a major platform triggers risk‑off sentiment across crypto markets.",
+    "coins": [
+      "BTC",
+      "LINK",
+      "DOGE",
+      "DOT"
+    ],
+    "duration": "1 week",
+    "source": "Cointelegraph",
+    "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": 1798803793
+  },
+  {
+    "id": "7d7192c04cf7",
+    "direction": "bearish",
+    "confidence": 75,
+    "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+    "summary": "Israeli strikes in Gaza intensify; daily attacks raise geopolitical tension.",
+    "why": "Escalating conflict fuels risk aversion, pulling investors away from volatile assets like crypto.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "published": 1798801409
+  },
+  {
     "id": "79c02075a56a",
     "direction": "bearish",
     "confidence": 80,
@@ -2983,120 +3048,5 @@
     "source": "BBC World",
     "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
     "published": 1797948468
-  },
-  {
-    "id": "bf5bccaf0e3f",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-    "summary": "Kraken parent launches tokenization platform with Abra, Virgo.\nFirst firms to raise capital this way.",
-    "why": "Tokenization expands crypto financing tools, encouraging investor inflows.",
-    "coins": [
-      "BTC",
-      "UNI",
-      "ADA",
-      "LINK"
-    ],
-    "duration": "2 weeks",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
-    "published": 1797946969
-  },
-  {
-    "id": "e77a4ce95298",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-    "summary": "Bitcoin climbs above $45K.\nAsian stocks dip on US chip bill.",
-    "why": "The price rebound shows buying pressure despite broader market weakness, indicating short‑term optimism for BTC.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 day",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797934455
-  },
-  {
-    "id": "8664ca5e16af",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-    "summary": "DOJ seizes 48 domains linked to a crypto Ponzi.\nRegulators crack down on fraud.",
-    "why": "High‑profile enforcement heightens fear of scams, hurting overall market sentiment and risk appetite.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "DOT"
-    ],
-    "duration": "3 days",
-    "source": "Decrypt",
-    "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-    "published": 1797933907
-  },
-  {
-    "id": "54f330babbc2",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-    "summary": "Ether ETFs log 3‑day inflow streak.\nBitcoin sees outflows.",
-    "why": "Capital shifting from BTC to ETH‑related products signals short‑term weakness for Bitcoin.",
-    "coins": [
-      "BTC",
-      "LINK",
-      "ADA"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797931676
-  },
-  {
-    "id": "5aa50866cd50",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-    "summary": "U.S. seizes domains tied to PO Wealth Sharing scam.\nAnother crypto‑linked Ponzi targeted.",
-    "why": "Regulatory action reinforces negative sentiment and raises caution among investors.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "DOT"
-    ],
-    "duration": "3 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-    "published": 1797927047
-  },
-  {
-    "id": "47b5099883ef",
-    "direction": "bearish",
-    "confidence": 65,
-    "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
-    "summary": "Korea's Bitmax stock jumps 30%.\nCompany plans to sell all BTC holdings.",
-    "why": "Large BTC sell‑off from a major exchange could add short‑term downward pressure on price.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 day",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
-    "published": 1797926126
-  },
-  {
-    "id": "8ddcd3149966",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-    "summary": "Early Ethereum investor turns $31.6K into $155M.\nHuge ETH move after six years.",
-    "why": "A spectacular success story boosts confidence in Ethereum‑based assets, lifting related tokens.",
-    "coins": [
-      "LINK",
-      "ADA"
-    ],
-    "duration": "2 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-    "published": 1797917285
   }
 ]
