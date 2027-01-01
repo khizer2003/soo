@@ -3098,52 +3098,5 @@
     "source": "CoinDesk",
     "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
     "published": 1797917285
-  },
-  {
-    "id": "f882a70b33ce",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-    "summary": "Saylor warns against rushing Bitcoin quantum upgrade.\nEthereum OG moves $152M in ETH.",
-    "why": "Reassurance about Bitcoin’s security timeline reduces fear, supporting short‑term BTC sentiment.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "1 day",
-    "source": "The Block",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-    "published": 1797914700
-  },
-  {
-    "id": "461878c57163",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "US passes bill to ban prediction market bets on death and war",
-    "summary": "US passes bill banning death/war prediction markets.\nRegulators tighten betting platforms.",
-    "why": "Increased regulatory scrutiny on prediction markets may spill over to DeFi and oracle services.",
-    "coins": [
-      "LINK",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-    "published": 1797908157
-  },
-  {
-    "id": "86fad4b22ed7",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-    "summary": "Casa reports a data breach and warns users of phishing attacks. Customer information may have been exposed.",
-    "why": "Security breach at a Bitcoin wallet provider raises safety concerns, prompting short‑term sell pressure.",
-    "coins": [
-      "BTC",
-      "DOGE"
-    ],
-    "duration": "2 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797899154
   }
 ]
