@@ -1,5 +1,69 @@
 [
   {
+    "id": "4b00f80bd9ff",
+    "direction": "bearish",
+    "confidence": 85,
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "summary": "US drops massive bomb on Iran. Escalation raises geopolitical risk.",
+    "why": "Major war action triggers risk‑off sentiment, hurting crypto demand.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "published": 1798878197
+  },
+  {
+    "id": "94cbe5ba2b44",
+    "direction": "bearish",
+    "confidence": 80,
+    "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+    "summary": "US and Israel launch missile strikes on Iran. Conflict intensifies.",
+    "why": "Heightened war risk pushes investors to safe assets, reducing crypto buying.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+    "published": 1798872792
+  },
+  {
+    "id": "ce8930b502e2",
+    "direction": "bearish",
+    "confidence": 78,
+    "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "summary": "Trump frames Iran war as a fight with Congress. Political tension spikes.",
+    "why": "Trump's aggressive stance adds uncertainty, prompting market sell‑off.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "published": 1798860533
+  },
+  {
+    "id": "51b32a1a3b0c",
+    "direction": "bearish",
+    "confidence": 88,
+    "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+    "summary": "Bitcoin drops to $47k as US attacks Iran. Crypto reacts to war news.",
+    "why": "Direct link between war headlines and BTC price shows risk‑off pressure.",
+    "coins": [
+      "BTC",
+      "DOGE"
+    ],
+    "duration": "3 days",
+    "source": "CoinDesk",
+    "link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+    "published": 1798856708
+  },
+  {
     "id": "755658ad1f59",
     "direction": "bearish",
     "confidence": 65,
@@ -2847,109 +2911,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1798016417
-  },
-  {
-    "id": "5aeb7527e353",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-    "summary": "US lawmakers urge financial and crypto firms to prepare for quantum threats.\nAI and quantum computing highlighted as risk factors.",
-    "why": "High‑profile regulatory warning raises security concerns for all blockchain protocols, especially those lacking quantum‑resistant upgrades.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "ADA",
-      "LINK",
-      "DOT"
-    ],
-    "duration": "3 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-    "published": 1798011107
-  },
-  {
-    "id": "3a15f60ae4e6",
-    "direction": "bearish",
-    "confidence": 75,
-    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-    "summary": "Russian strikes kill at least 10 in Ukraine ahead of a Christmas ceasefire.\nEscalation of the conflict raises geopolitical risk.",
-    "why": "Major war activity dampens risk‑on assets, including cryptocurrencies, as investors seek safety.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "ADA",
-      "DOT",
-      "DOGE"
-    ],
-    "duration": "1 week",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "published": 1798010486
-  },
-  {
-    "id": "76b957ab2ddd",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-    "summary": "Claude’s review uncovers gaps in Bitcoin’s quantum defenses.\nPotential vulnerabilities highlighted.",
-    "why": "Security doubts about Bitcoin’s long‑term resilience can trigger short‑term sell pressure across the market.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "4 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-    "published": 1798008182
-  },
-  {
-    "id": "b55fc6c42a08",
-    "direction": "bullish",
-    "confidence": 60,
-    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-    "summary": "Trump says no further military action in Iran after meeting with Israeli PM.\nDe‑escalation reduces geopolitical tension.",
-    "why": "Reduced risk of Middle‑East conflict lifts risk‑on sentiment, benefiting crypto as an alternative asset.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "DOGE"
-    ],
-    "duration": "3 days",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-    "published": 1798006528
-  },
-  {
-    "id": "3ffebecdfd88",
-    "direction": "bullish",
-    "confidence": 65,
-    "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-    "summary": "Anthropic’s cryptography research lifts Zcash and Bitcoin.\nCircle invests $300 M in on‑chain derivatives.",
-    "why": "Breakthroughs in cryptography boost confidence in privacy coins and broader crypto infrastructure, nudging BTC higher.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "3 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-    "published": 1798005600
-  },
-  {
-    "id": "50d5638740eb",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "Governments take services offline as AI hackers threaten Christmas",
-    "summary": "Governments shut down services as AI hackers threaten Christmas.\nAI‑driven cyber threats raise security alarms.",
-    "why": "High‑profile AI hacking warnings increase fear of systemic vulnerabilities, pressuring crypto prices.",
-    "coins": [
-      "BTC",
-      "XRP",
-      "ADA",
-      "LINK",
-      "DOT"
-    ],
-    "duration": "4 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797998843
   }
 ]
