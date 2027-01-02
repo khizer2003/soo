@@ -1,5 +1,22 @@
 [
   {
+    "id": "755658ad1f59",
+    "direction": "bearish",
+    "confidence": 65,
+    "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+    "summary": "South Korea's crypto bill faces delays, unlikely to be active before 2027. Analysts express cautious pessimism.",
+    "why": "Regulatory uncertainty in a major market dampens investor sentiment and may curb inflows to crypto assets.",
+    "coins": [
+      "BTC",
+      "XRP",
+      "DOGE"
+    ],
+    "duration": "2 days",
+    "source": "The Block",
+    "link": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+    "published": 1798844462
+  },
+  {
     "id": "c619545bf968",
     "direction": "bearish",
     "confidence": 60,
@@ -2934,72 +2951,5 @@
     "source": "Cointelegraph",
     "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": 1797998843
-  },
-  {
-    "id": "e12bb1abebbd",
-    "direction": "bearish",
-    "confidence": 70,
-    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-    "summary": "US lawmakers push post‑quantum standards for crypto and banks. Quantum‑security concerns rise.\nPotential regulatory pressure could slow adoption.",
-    "why": "A high‑profile quantum‑security warning signals future risk, prompting investors to reassess exposure and regulators to consider stricter rules.",
-    "coins": [
-      "BTC",
-      "ADA",
-      "LINK",
-      "ENA",
-      "WIF"
-    ],
-    "duration": "3 days",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797987318
-  },
-  {
-    "id": "8fa0d835e684",
-    "direction": "bearish",
-    "confidence": 80,
-    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-    "summary": "Paribu freezes withdrawals after a hot‑wallet breach. Users scramble to protect funds.\nExchange‑related panic spreads to broader market.",
-    "why": "Exchange security incidents are high‑impact events that erode confidence, trigger sell‑offs, and can spill over to other platforms.",
-    "coins": [
-      "BTC",
-      "DOGE",
-      "DOT"
-    ],
-    "duration": "12 hours",
-    "source": "Cointelegraph",
-    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": 1797980548
-  },
-  {
-    "id": "541f48312746",
-    "direction": "bullish",
-    "confidence": 70,
-    "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-    "summary": "Anthropic's Claude praises crypto‑friendly cryptography upgrades.\nBitcoin spikes to $48,000 on the news.",
-    "why": "Positive AI endorsement of security upgrades reduces fear of quantum threats, boosting confidence in Bitcoin and other cryptos.",
-    "coins": [
-      "BTC"
-    ],
-    "duration": "2 days",
-    "source": "CoinDesk",
-    "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-    "published": 1797977069
-  },
-  {
-    "id": "12636e945af8",
-    "direction": "bullish",
-    "confidence": 80,
-    "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-    "summary": "Anthropic releases post‑quantum research notes.\nZcash jumps 25% and Bitcoin edges higher.",
-    "why": "High‑profile post‑quantum research eases long‑term security concerns, lifting ZEC and spilling over to BTC.",
-    "coins": [
-      "ZEC",
-      "BTC"
-    ],
-    "duration": "3 days",
-    "source": "The Block",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-    "published": 1797974707
   }
 ]
